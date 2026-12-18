@@ -2,6 +2,7 @@
 
 :root {
   --color-main: #2c3639f7;
+  --color-mute: #4e5b5b;
   --color-light: #dcd7c9;
   --brown-1: #a27b5c42;
   --brown-2: #a27b5c;
@@ -9,6 +10,7 @@
   --brown-4: #c9c2b3;
   --dark-1: #20282a;
   --light-1: #c1c4bc;
+  --light-2: #d2dbd2;
   --font-display: "Baloo 2", system-ui, sans-serif;
   --font-body: "Space Grotesk", system-ui, sans-serif;
   --font-mono: "Cascadia Mono", ui-monospace, Consolas, monospace;

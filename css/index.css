@@ -51,10 +51,6 @@ header > div:first-child {
   gap: 28px;
 }
 
-/* header > div:first-child button{
-  display: inline-block;
-} */
-
 header h1 {
   font-weight: 800;
   font-size: 70px;
@@ -94,13 +90,182 @@ header .caption-cards div {
   background-color: color-mix(in srgb, var(--light-1), transparent 94%);
   padding: 11px 16px;
   border: 1px solid color-mix(in srgb, var(--light-1), transparent 84%);
-  border-radius: 12px;
+  border-radius: 16px;
+}
+
+/* MAIN */
+main {
+  background-color: var(--color-main);
+  font-family: var(--font-display);
+  padding: 18px 42px;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  padding-bottom: 62px;
+}
+
+main > section > h2 {
+  font-size: 38px;
+  line-height: 43px;
+  color: var(--color-light);
+  letter-spacing: 0.2px;
+}
+
+main > section > p {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 24px;
+  color: var(--light-1);
+  letter-spacing: 0;
+  margin-bottom: 22px;
+}
+
+main > section > p.sub-with-button {
+  display: flex;
+  justify-content: space-between;
+}
+
+main .instruction-cards {
+  display: flex;
+  gap: 18px;
+}
+
+main .instruction-cards > div {
+  flex: 1;
+  background-color: var(--color-light);
+  padding: 22px;
+  border-radius: 16px;
+}
+
+main .instruction-cards h3 {
+  font-size: 19px;
+  line-height: 22px;
+  letter-spacing: 0.1px;
+  font-weight: 700;
+  color: var(--color-main);
+  margin-bottom: 10px;
+}
+
+main .instruction-cards p {
+  font-size: 16px;
+  line-height: 25px;
+  letter-spacing: 0;
+  color: var(--color-mute);
+}
+
+main .movie-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+}
+
+main .movie-cards > section {
+  background-color: var(--color-light);
+  border-radius: 16px;
+}
+
+main .movie-cards .card-header {
+  position: relative;
+  span {
+    position: absolute;
+  }
+
+  span:first-child {
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 14px;
+    letter-spacing: 0.4px;
+    padding: 4px 10px;
+    background-color: var(--color-light);
+    top: 12px;
+    right: 12px;
+    border-radius: 20px;
+  }
+
+  span:last-child {
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 14px;
+    letter-spacing: 0;
+    padding: 4px 10px;
+    color: var(--color-light);
+    background-color: var(--dark-1);
+    bottom: 12px;
+    left: 12px;
+    border-radius: 20px;
+  }
+
+  img {
+    width: 100%;
+    border-radius: 16px 16px 0 0;
+  }
+}
+
+main .card-main {
+  padding: 17px;
+}
+
+main .card-main h3 {
+  font-size: 20px;
+  line-height: 22px;
+  letter-spacing: 0.1px;
+  font-weight: 700;
+  color: var(--color-main);
+  margin-top: 8.5px;
+  margin-bottom: 31px;
+}
+
+main .card-main span {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 12.5px;
+  line-height: 20px;
+  letter-spacing: 0;
+  color: var(--color-mute);
+}
+
+main .card-main p {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0;
+  color: var(--color-mute);
+}
+
+main .card-footer {
+  padding: 17px;
+  display: flex;
+  justify-content: space-between;
+}
+
+main .card-footer > div {
+  display: flex;
+  flex-direction: column;
+
+  span:first-child {
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 11px;
+    line-height: 12px;
+    letter-spacing: 0.85px;
+    text-transform: uppercase;
+  }
+
+  span:last-child {
+    font-weight: 700;
+    font-size: 17px;
+    line-height: 20px;
+    letter-spacing: 0;
+  }
 }
 
 /* FOOTER */
 footer {
   font-family: var(--font-body);
-  background-color: var(--color-main);
+  background-color: var(--dark-1);
   color: var(--light-1);
   height: 284px;
   padding: 45px 43px;
@@ -139,8 +304,6 @@ footer .footer-menu {
   display: flex;
   flex-direction: column;
   width: 100%;
-  /* flex-column w-100
-flex-column w-100 */
 }
 
 footer .copyright {

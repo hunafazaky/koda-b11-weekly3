@@ -50,6 +50,19 @@
   font-size: 12px;
 }
 
+.btn-xs {
+  cursor: pointer;
+  height: 24px;
+  line-height: 14px;
+  padding: 4px 9px;
+  border: 1px solid color-mix(in srgb, var(--color-main), transparent 84%);
+  border-radius: 30px;
+  background-color: transparent;
+  color: var(--color-main);
+  font-weight: 600;
+  font-size: 12px;
+}
+
 .bg-brown-1 {
   background-color: var(--brown-1);
 }
@@ -64,6 +77,10 @@
 
 .bg-brown-4 {
   background-color: var(--brown-4);
+}
+
+.bg-light-2 {
+  background-color: var(--light-2);
 }
 
 .ff-body {
