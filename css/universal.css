@@ -111,3 +111,33 @@
 .text-brown-3 {
   color: var(--brown-3);
 }
+
+.gradient-blue {
+  background: linear-gradient(rgba(62, 139, 255, 1), rgba(124, 92, 252, 1));
+}
+
+.gradient-yellow {
+  background: linear-gradient(rgba(255, 122, 162, 1), rgba(255, 197, 49, 1));
+}
+
+.gradient-orange {
+  background: linear-gradient(rgba(255, 138, 61, 1), rgba(255, 77, 109, 1));
+}
+
+.gradient-purple {
+  background: linear-gradient(rgba(36, 23, 54, 1), rgba(124, 92, 252, 1));
+}
+
+.float-rating {
+  position: absolute;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 14px;
+  letter-spacing: 0.4px;
+  padding: 4px 10px;
+  background-color: var(--color-light);
+  top: 12px;
+  right: 12px;
+  border-radius: 20px;
+}

@@ -179,24 +179,9 @@ main .movie-cards > section {
 
 main .movie-cards .card-header {
   position: relative;
-  span {
-    position: absolute;
-  }
-
-  span:first-child {
-    font-family: var(--font-body);
-    font-size: 12px;
-    font-weight: 700;
-    line-height: 14px;
-    letter-spacing: 0.4px;
-    padding: 4px 10px;
-    background-color: var(--color-light);
-    top: 12px;
-    right: 12px;
-    border-radius: 20px;
-  }
 
   span:last-child {
+    position: absolute;
     font-family: var(--font-body);
     font-size: 11px;
     font-weight: 600;
@@ -370,8 +355,13 @@ header.detail > div {
   gap: 36px;
 }
 
+header.detail .movie-poster {
+  position: relative;
+}
+
 header.detail img {
-  width: 280px;
+  max-width: 280px;
+  object-fit: contain;
   border-radius: 20px;
 }
 
@@ -386,6 +376,7 @@ header.detail article > span {
   font-size: 13px;
   line-height: 21px;
   letter-spacing: 0;
+  display: block;
   margin-bottom: 14px;
 }
 
@@ -425,6 +416,12 @@ header.detail p {
   line-height: 26px;
   letter-spacing: 0;
   margin-bottom: 24px;
+  padding-right: 10%;
+}
+
+header.detail .action {
+  display: flex;
+  gap: 10px;
 }
 
 .date-card {
@@ -550,20 +547,4 @@ header.detail p {
   span:nth-child(3) {
     color: var(--brown-3);
   }
-}
-
-.gradient-blue {
-  background: linear-gradient(rgba(62, 139, 255, 1), rgba(124, 92, 252, 1));
-}
-
-.gradient-yellow {
-  background: linear-gradient(rgba(255, 122, 162, 1), rgba(255, 197, 49, 1));
-}
-
-.gradient-orange {
-  background: linear-gradient(rgba(255, 138, 61, 1), rgba(255, 77, 109, 1));
-}
-
-.gradient-purple {
-  background: linear-gradient(rgba(36, 23, 54, 1), rgba(124, 92, 252, 1));
 }
