@@ -46,9 +46,20 @@ header {
 }
 
 header > div:first-child {
+  flex: 1;
   display: flex;
   flex-direction: column;
   gap: 28px;
+}
+
+header > div:last-child {
+  flex: 1;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  img {
+    width: 92%;
+  }
 }
 
 header h1 {
@@ -64,6 +75,7 @@ header .caption-text {
   font-size: 18px;
   line-height: 27px;
   color: var(--light-1);
+  padding-right: 46px;
 }
 
 header .caption-cards {
@@ -214,7 +226,8 @@ main .card-main h3 {
   font-weight: 700;
   color: var(--color-main);
   margin-top: 8.5px;
-  margin-bottom: 31px;
+  /* margin-bottom: 31px; */
+  min-height: 52px;
 }
 
 main .card-main span {
