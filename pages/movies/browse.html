@@ -15,75 +15,32 @@
       <span>CinePop</span>
     </a>
     <div class="nav-menu">
-      <button class="btn-xl bg-brown-1">Now Showing</button>
-      <button class="btn-xl ">Search movies</button>
+      <button class="btn-xl">Now Showing</button>
+      <a href="/pages/movies/browse.html" class="btn-xl bg-brown-1">Search movies</a>
       <button class="btn-xl">Log In</button>
       <button class="btn-md bg-brown-2">Sign Up</button>
     </div>
   </nav>
-  <header class="home">
-    <div>
-      <div>
-        <button class="btn-sm bg-brown-1">NOW SHOWING IN TOWN</button>
-      </div>
-      <h1>Big screen. <span class="text-brown-3">Bigger</span> <br> <span class="text-brown-2">popcorn.</span></h1>
-      <p class="caption-text">Pick tonight's movie, choose your favorite seat from a live seat map, and walk in with a
-        ticket that's already in your pocket.</p>
-      <div>
-        <button class="btn-lg bg-brown-2">Browse Movies</button>
-        <button class="btn-lg bg-brown-4">How it works</button>
-      </div>
-      <div class="caption-cards">
-        <div>
-          <span>50</span>
-          <p>movies on the marquee</p>
-        </div>
-        <div>
-          <span>38</span>
-          <p>upcoming showtimes</p>
-        </div>
-        <div>
-          <span>2</span>
-          <p>screens ready</p>
-        </div>
-      </div>
-    </div>
-    <div>
-      <img src="/assets/images/hero.png" alt="hero-image">
-    </div>
-  </header>
   <main>
     <section>
-      <h2>Three taps to showtime</h2>
-      <p>No queues, no printing, no stress.</p>
-      <div class="instruction-cards">
-        <div>
-          <h3>Find your film</h3>
-          <p>Browse what's showing, filter by genre, and
-            open a movie page to see every upcoming
-            showtime.</p>
-        </div>
-        <div>
-          <h3>Pick your seats</h3>
-          <p>Choose a showtime, then tap seats on the
-            studio map. Taken seats are blocked in real
-            time.</p>
-        </div>
-        <div>
-          <h3>Show your ticket</h3>
-          <p>Apply a promo code, confirm your booking,
-            and keep the digital ticket in My Tickets.</p>
-        </div>
-      </div>
-    </section>
-    <section>
-      <h2>Now Showing</h2>
-      <p class="sub-with-button">
-        <span>Fresh picks on the marquee. Tap a movie for details and showtimes.</span>
-        <button class="btn-sm">Show all movies</button>
+      <h2>Browse all movies</h2>
+      <p class="sub-extra">
+        <span>Search every film in the catalog, combine filters, and sort the results. Pick a <br>
+          movie to see its showtimes.</span>
+        <button class="btn-md bg-transparent-1 text-color-light">Clear filters</button>
       </p>
-      <div class="movie-cards">
-        <section>
+      <div class="movie-collections">
+        <div class="movie-filter-box">
+          <div class="info-card">
+            <div>
+              <h3>Filters</h3>
+              <button class="btn-sm bg-light-3 text-color-main-bold">Collapse</button>
+            </div>
+            <p>All active movies are included. Hidden movies
+              never appear.</p>
+          </div>
+        </div>
+        <section class="movie-card">
           <div class="card-header">
             <span class="float-rating">PG-13</span>
             <img src="/assets/images/avengers-doomsday.jpg" alt="movie-1">
@@ -111,7 +68,7 @@
             <button class="btn-md bg-brown-2">Get tickets</button>
           </div>
         </section>
-        <section>
+        <section class="movie-card">
           <div class="card-header">
             <span class="float-rating">PG-13</span>
             <img src="/assets/images/dune-part-three.jpg" alt="movie-1">
@@ -138,7 +95,7 @@
             <button class="btn-md bg-brown-2">Get tickets</button>
           </div>
         </section>
-        <section>
+        <section class="movie-card">
           <div class="card-header">
             <span class="float-rating">PG-13</span>
             <img src="/assets/images/spider-man-brand-new-day.jpg" alt="movie-1">
@@ -167,7 +124,7 @@
             <button class="btn-md bg-brown-2">Get tickets</button>
           </div>
         </section>
-        <section>
+        <section class="movie-card">
           <div class="card-header">
             <span class="float-rating">PG-13</span>
             <img src="/assets/images/project-hail-mary.jpg" alt="movie-1">

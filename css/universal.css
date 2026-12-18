@@ -83,6 +83,10 @@
   background-color: var(--light-2);
 }
 
+.bg-light-3 {
+  background-color: var(--light-3);
+}
+
 .bg-transparent-1 {
   background-color: rgba(220, 215, 201, 0.08);
   border-radius: 1px solid rgba(220, 215, 201, 0.28);
@@ -92,8 +96,8 @@
   color: var(--color-light);
 }
 
-.text-color-main {
-  color: var(--color-main);
+.text-color-main-bold {
+  color: var(--color-main-bold);
 }
 
 .text-dark-1 {
