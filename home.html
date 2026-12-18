@@ -10,7 +10,7 @@
 
 <body>
   <nav>
-    <a href="/home.html" id="brand-logo">
+    <a href="/home.html" class="brand-logo">
       <img src="/assets/icons/logo-header.svg" alt="logo">
       <span>CinePop</span>
     </a>
@@ -189,28 +189,33 @@
     </section>
   </main>
   <footer>
-    <div>
-      <div>
-        <a href="/home.html">CinePop</a>
-        <p>Pick tonight's movie, choose your seat, and walk in
+    <div class="flex justify-between w-100 gap-14">
+      <div class="flex-1 flex-column gap-14">
+        <a href="/home.html" class="brand-logo">
+          <img src="/assets/icons/logo-header.svg" alt="logo">
+          <span>CinePop</span>
+        </a>
+        <p>Pick tonight's movie, choose your seat, and walk in <br>
           with a ticket already in your pocket.</p>
       </div>
-      <div>
-        <h4>EXPLORE</h4>
-        <a href="">Now Showing</a>
-        <a href="">Browse all movies</a>
-        <a href="">Log In</a>
-        <a href="">Sign Up</a>
-      </div>
-      <div>
-        <h4>BOX OFFICE</h4>
-        <a href="">Admin Panel</a>
-        <a href="">Schedules</a>
+      <div class="flex-1 flex gap-14">
+        <div class="flex-column w-100">
+          <h4>EXPLORE</h4>
+          <a href="">Now Showing</a>
+          <a href="">Browse all movies</a>
+          <a href="">Log In</a>
+          <a href="">Sign Up</a>
+        </div>
+        <div class="flex-column w-100">
+          <h4>BOX OFFICE</h4>
+          <a href="">Admin Panel</a>
+          <a href="">Schedules</a>
+        </div>
       </div>
     </div>
-    <div>
+    <span>
       @ 2026 CinePop.
-    </div>
+    </span>
   </footer>
 </body>
 

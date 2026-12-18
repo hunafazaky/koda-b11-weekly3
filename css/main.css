@@ -2,20 +2,22 @@
 @import url(./reset.css);
 
 :root {
-  --main-color: #2c3639f7;
-  --text-color: #dcd7c9;
+  --color-dark: #2c3639f7;
+  --color-light: #dcd7c9;
   --brown-1: #a27b5c42;
   --brown-2: #a27b5c;
   --brown-3: #d9c8b5;
   --dark-1: #20282a;
+  --light-1: #c1c4bc;
   --font-display: "Baloo 2", system-ui, sans-serif;
   --font-body: "Space Grotesk", system-ui, sans-serif;
   --font-mono: "Cascadia Mono", ui-monospace, Consolas, monospace;
 }
 
+/* NAV */
 nav {
   font-family: var(--font-display);
-  background-color: var(--main-color);
+  background-color: var(--color-dark);
   height: 72px;
   padding: 0 42px;
   display: flex;
@@ -23,27 +25,108 @@ nav {
   align-items: center;
 }
 
-#brand-logo {
+.brand-logo {
+  font-family: var(--font-display);
   display: flex;
   gap: 10px;
   align-items: center;
   text-decoration: none;
-  color: var(--text-color);
+  color: var(--color-light);
   font-weight: 800;
   font-size: 23px;
 }
 
-#brand-logo img {
+.brand-logo img {
   width: 40px;
   aspect-ratio: 1/1;
 }
 
+/* FOOTER */
+footer {
+  font-family: var(--font-body);
+  background-color: var(--color-dark);
+  color: var(--light-1);
+  height: 284px;
+  padding: 45px 43px;
+  padding-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  gap: 18px;
+}
+
+footer .brand-logo {
+  font-size: 22px;
+  img {
+    width: 38px;
+  }
+}
+
+footer > div {
+  height: 100%;
+  border-bottom: 1px solid var(--color-light);
+}
+
+footer > span {
+  display: flex;
+  width: 100%;
+  justify-content: start;
+  align-items: center;
+}
+
+footer h4 {
+  font-weight: 700;
+  font-size: 11px;
+  color: var(--brown-3);
+}
+
+footer a {
+  text-decoration: none;
+  color: var(--light-1);
+}
+
+footer > div > div:last-child a:hover {
+  text-decoration: underline;
+}
+
+/* REUSABLE CLASS */
 .flex {
   display: flex;
 }
 
-.gap {
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.gap-8 {
   gap: 8px;
+}
+
+.gap-14 {
+  gap: 14px;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.flex-2 {
+  flex: 2;
 }
 
 .btn-lg {
@@ -76,4 +159,16 @@ nav {
 
 .bg-brown-2 {
   background-color: var(--brown-2);
+}
+
+.ff-body {
+  font-family: var(--font-body);
+}
+
+.fs-14 {
+  font-size: 14px;
+}
+
+.text-light-1 {
+  color: var(--light-1);
 }
