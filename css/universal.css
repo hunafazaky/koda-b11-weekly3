@@ -141,3 +141,9 @@
   right: 12px;
   border-radius: 20px;
 }
+
+.icon-circle {
+  background-color: var(--brown-2);
+  padding: 17px;
+  border-radius: 50%;
+}

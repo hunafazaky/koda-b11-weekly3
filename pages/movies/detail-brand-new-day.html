@@ -23,7 +23,10 @@
   </nav>
   <header class="detail">
     <div>
-      <img src="/assets/images/avengers-doomsday.jpg" alt="movie-poster">
+      <div class="movie-poster">
+        <span class="float-rating">PG-13</span>
+        <img src="/assets/images/spider-man-brand-new-day.jpg" alt="movie-poster">
+      </div>
       <article>
         <span>Now Showing</span>
         <div>
@@ -32,19 +35,20 @@
           <button class="btn-xs text-color-light"
             style="background-color: rgba(220, 215, 201, 0.12);">Adventure</button>
         </div>
-        <h1>Avengers: Doomsday</h1>
+        <h1>Spider-Man: Brand New Day</h1>
         <div class="info">
           <span>Rated PG-13</span>
-          <span>2h 32m</span>
-          <span>1 upcoming showtime</span>
-          <span>From Rp 40.000</span>
+          <span>2h 25m</span>
+          <span>0 upcoming showtime</span>
         </div>
-        <p>Beloved heroes from three distinct universes are set on a deadly collision
-          course and face an existential threat unlike anything they've ever
-          encountered.</p>
-        <div>
-          <button class="btn-lg bg-brown-2 text-dark-1">Pick a showtime</button>
-          <button class="btn-lg bg-transparent-1 text-color-light ">All movies</button>
+        <p>Fighting crime full-time as Spider-Man in a world that doesn't remember
+          him-and the pressure of seeing his old friends move on without him-sparks
+          a change in Peter Parker he may not have the power to control. But that
+          transformation might also be the only thing that can stop a shocking new
+          threat to the city and those he loves - a powerful villain no one can even
+          see.</p>
+        <div class="action">
+          <button class="btn-lg bg-brown-2 text-dark-1">Browse movies</button>
         </div>
       </article>
     </div>
@@ -52,12 +56,16 @@
   <main>
     <section>
       <h2>Showtimes</h2>
-      <p class="sub-extra">
-        <span>Pick a date, then choose a showtime.</span>
-        <span>1 showtime</span>
-      </p>
+      <p>Upcoming screenings for this film.</p>
       <div class="instruction-cards">
-        <div>
+        <div class="no-showtime">
+          <img class="icon-circle" src="/assets/icons/calendar.svg" alt="callendar-icon">
+          <h3>No upcoming showtimes</h3>
+          <p>This movie has no scheduled screenings right now. <br>
+            Check back soon or explore another film.</p>
+          <button class="btn-xl bg-brown-2 text-dark-1">Browse movies</button>
+        </div>
+        <!-- <div>
           <div class="date-card">
             <span>Tuesday</span>
             <span>Tue, 22 Dec</span>
@@ -71,13 +79,23 @@
             </span>
           </div>
           <p>Pick a showtime and you will be asked to log in before choosing seats.</p>
-        </div>
+        </div> -->
       </div>
     </section>
     <section>
       <h2>More on the marquee</h2>
       <p>Other films playing at the palace.</p>
       <div class="movie-cards-compact">
+        <section>
+          <div class="gradient-purple">
+            <img src="/assets/images/avengers-doomsday.jpg" alt="movie-poster-small">
+          </div>
+          <div>
+            <h3>Avengers: Doomsday</h3>
+            <span>2h 32m · PG-13 · From Rp 40.000</span>
+            <span>View film</span>
+          </div>
+        </section>
         <section>
           <div class="gradient-blue">
             <img src="/assets/images/avengers-infinity-war.jpg" alt="movie-poster-small">
@@ -106,16 +124,6 @@
             <h3>The Fantastic 4: First
               Steps</h3>
             <span>1h 55m · PG-13 · From Rp 50.000</span>
-            <span>View film</span>
-          </div>
-        </section>
-        <section>
-          <div class="gradient-purple">
-            <img src="/assets/images/avengers-endgame.jpg" alt="movie-poster-small">
-          </div>
-          <div>
-            <h3>Avengers: Endgame</h3>
-            <span>3h 1m · PG-13 · No showtimes</span>
             <span>View film</span>
           </div>
         </section>
