@@ -1,4 +1,79 @@
-/* --main-color: #2c3639f7;
+@import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap");
+@import url(./reset.css);
+
+:root {
+  --main-color: #2c3639f7;
+  --text-color: #dcd7c9;
+  --brown-1: #a27b5c42;
+  --brown-2: #a27b5c;
+  --brown-3: #d9c8b5;
+  --dark-1: #20282a;
   --font-display: "Baloo 2", system-ui, sans-serif;
   --font-body: "Space Grotesk", system-ui, sans-serif;
-  --font-mono: "Cascadia Mono", ui-monospace, Consolas, monospace; */
+  --font-mono: "Cascadia Mono", ui-monospace, Consolas, monospace;
+}
+
+nav {
+  font-family: var(--font-display);
+  background-color: var(--main-color);
+  height: 72px;
+  padding: 0 42px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#brand-logo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 800;
+  font-size: 23px;
+}
+
+#brand-logo img {
+  width: 40px;
+  aspect-ratio: 1/1;
+}
+
+.flex {
+  display: flex;
+}
+
+.gap {
+  gap: 8px;
+}
+
+.btn-lg {
+  height: 40px;
+  line-height: 20px;
+  padding: 11px 12px;
+  border: none;
+  border-radius: 40px;
+  background-color: transparent;
+  color: var(--brown-3);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.btn-md {
+  height: 30px;
+  line-height: 15px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 30px;
+  background-color: transparent;
+  color: var(--dark-1);
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.bg-brown-1 {
+  background-color: var(--brown-1);
+}
+
+.bg-brown-2 {
+  background-color: var(--brown-2);
+}

@@ -4,19 +4,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/main.css">
   <title>CinePop</title>
 </head>
 
 <body>
   <nav>
-    <div>
-      <a href="/home.html">CinePop</a>
-    </div>
-    <div>
-      <a href="">Now Showing</a>
-      <input type="search" name="search-movies" id="search-movies">
-      <button>Log In</button>
-      <button>Sign Up</button>
+    <a href="/home.html" id="brand-logo">
+      <img src="/assets/icons/logo-header.svg" alt="logo">
+      <span>CinePop</span>
+    </a>
+    <div class="flex gap-8">
+      <div class="flex gap-8">
+        <button class="btn-lg bg-brown-1">Now Showing</button>
+        <button class="btn-lg ">Search movies</button>
+      </div>
+      <div>
+        <button class="btn-lg">Log In</button>
+        <button class="btn-md bg-brown-2">Sign Up</button>
+      </div>
     </div>
   </nav>
   <header>
