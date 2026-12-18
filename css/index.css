@@ -551,6 +551,12 @@ header.detail .action {
   }
 }
 
+.instruction-cards .with-showtime {
+  p {
+    padding-top: 14px;
+    border-top: 1px dashed rgba(44, 54, 57, 0.22);
+  }
+}
 .instruction-cards .no-showtime {
   /* text-align: center; */
   display: flex;
