@@ -236,6 +236,8 @@ main .card-main p {
   line-height: 21px;
   letter-spacing: 0;
   color: var(--color-mute);
+  overflow: hidden;
+  height: 60px;
 }
 
 main .card-footer {
