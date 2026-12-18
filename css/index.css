@@ -1,5 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap");
 @import url(./reset.css);
+@import url(./universal.css);
 
 :root {
   --color-main: #2c3639f7;
@@ -7,6 +8,7 @@
   --brown-1: #a27b5c42;
   --brown-2: #a27b5c;
   --brown-3: #d9c8b5;
+  --brown-4: #c9c2b3;
   --dark-1: #20282a;
   --light-1: #c1c4bc;
   --font-display: "Baloo 2", system-ui, sans-serif;
@@ -63,6 +65,13 @@ header h1 {
   line-height: 70px;
   letter-spacing: 0;
   color: var(--color-light);
+}
+
+header p {
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 27px;
+  color: var(--light-1);
 }
 
 /* FOOTER */
@@ -176,75 +185,4 @@ footer > div > div:last-child a:hover {
 
 .flex-2 {
   flex: 2;
-}
-
-.btn-lg {
-  cursor: pointer;
-  height: 40px;
-  line-height: 20px;
-  padding: 11px 12px;
-  border: none;
-  border-radius: 40px;
-  background-color: transparent;
-  color: var(--brown-3);
-  font-weight: 600;
-  font-size: 14px;
-}
-
-.btn-md {
-  cursor: pointer;
-  height: 30px;
-  line-height: 15px;
-  padding: 8px 12px;
-  border: none;
-  border-radius: 30px;
-  background-color: transparent;
-  color: var(--dark-1);
-  font-weight: 600;
-  font-size: 13px;
-}
-
-.btn-sm {
-  cursor: pointer;
-  height: 28px;
-  line-height: 14px;
-  padding: 6px 28px;
-  border: 1px solid var(--brown-2);
-  border-radius: 30px;
-  background-color: transparent;
-  color: var(--brown-3);
-  font-weight: 600;
-  font-size: 12px;
-}
-
-.bg-brown-1 {
-  background-color: var(--brown-1);
-}
-
-.bg-brown-2 {
-  background-color: var(--brown-2);
-}
-
-.ff-body {
-  font-family: var(--font-body);
-}
-
-.fs-14 {
-  font-size: 14px;
-}
-
-.text-light-1 {
-  color: var(--light-1);
-}
-
-.text-brown-1 {
-  color: var(--brown-1);
-}
-
-.text-brown-2 {
-  color: var(--brown-2);
-}
-
-.text-brown-3 {
-  color: var(--brown-3);
 }

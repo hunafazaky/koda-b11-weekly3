@@ -1,0 +1,91 @@
+.btn-lg {
+  cursor: pointer;
+  height: 50px;
+  line-height: 20px;
+  padding: 14px 23px;
+  border: none;
+  border-radius: 40px;
+  background-color: transparent;
+  color: var(--dark-1);
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.btn-xl {
+  cursor: pointer;
+  height: 40px;
+  line-height: 20px;
+  padding: 11px 12px;
+  border: none;
+  border-radius: 40px;
+  background-color: transparent;
+  color: var(--brown-3);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.btn-md {
+  cursor: pointer;
+  height: 30px;
+  line-height: 15px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 30px;
+  background-color: transparent;
+  color: var(--dark-1);
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.btn-sm {
+  cursor: pointer;
+  height: 28px;
+  line-height: 14px;
+  padding: 6px 28px;
+  border: 1px solid var(--brown-2);
+  border-radius: 30px;
+  background-color: transparent;
+  color: var(--brown-3);
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.bg-brown-1 {
+  background-color: var(--brown-1);
+}
+
+.bg-brown-2 {
+  background-color: var(--brown-2);
+}
+
+.bg-brown-3 {
+  background-color: var(--brown-3);
+}
+
+.bg-brown-4 {
+  background-color: var(--brown-4);
+}
+
+.ff-body {
+  font-family: var(--font-body);
+}
+
+.fs-14 {
+  font-size: 14px;
+}
+
+.text-light-1 {
+  color: var(--light-1);
+}
+
+.text-brown-1 {
+  color: var(--brown-1);
+}
+
+.text-brown-2 {
+  color: var(--brown-2);
+}
+
+.text-brown-3 {
+  color: var(--brown-3);
+}
