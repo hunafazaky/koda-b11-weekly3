@@ -83,14 +83,6 @@
   background-color: var(--light-2);
 }
 
-.ff-body {
-  font-family: var(--font-body);
-}
-
-.fs-14 {
-  font-size: 14px;
-}
-
 .text-light-1 {
   color: var(--light-1);
 }
