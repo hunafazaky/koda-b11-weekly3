@@ -226,8 +226,8 @@ main .card-main h3 {
   font-weight: 700;
   color: var(--color-main);
   margin-top: 8.5px;
-  /* margin-bottom: 31px; */
-  min-height: 52px;
+  height: 46px;
+  overflow: hidden;
 }
 
 main .card-main span {
