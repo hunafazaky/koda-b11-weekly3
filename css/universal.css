@@ -1,7 +1,7 @@
 .btn-lg {
   cursor: pointer;
   height: 50px;
-  line-height: 20px;
+  line-height: 25px;
   padding: 14px 23px;
   border: none;
   border-radius: 40px;
@@ -53,7 +53,7 @@
 .btn-xs {
   cursor: pointer;
   height: 24px;
-  line-height: 14px;
+  line-height: 12px;
   padding: 4px 9px;
   border: 1px solid color-mix(in srgb, var(--color-main), transparent 84%);
   border-radius: 30px;
@@ -100,6 +100,10 @@
   color: var(--color-main-bold);
 }
 
+.text-color-mute {
+  color: var(--color-mute);
+}
+
 .bg-color-main-bold {
   background-color: var(--color-main-bold);
 }
@@ -120,8 +124,17 @@
   color: var(--brown-3);
 }
 
+.text-green-1 {
+  color: var(--green-1);
+  font-weight: 700;
+}
+
 .gradient-blue {
   background: linear-gradient(rgba(62, 139, 255, 1), rgba(124, 92, 252, 1));
+}
+
+.gradient-gray {
+  background: linear-gradient(rgba(63, 78, 79, 1), rgba(44, 54, 57, 1));
 }
 
 .gradient-yellow {
