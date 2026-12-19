@@ -1,0 +1,26 @@
+/* MAIN */
+main {
+  background-color: var(--color-main);
+  font-family: var(--font-display);
+  padding: 18px 42px;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  padding-bottom: 62px;
+}
+
+main > section > h2 {
+  font-size: 38px;
+  line-height: 43px;
+  color: var(--color-light);
+  letter-spacing: 0.2px;
+}
+
+main > section > p {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 24px;
+  color: var(--light-1);
+  letter-spacing: 0;
+  margin-bottom: 22px;
+}
