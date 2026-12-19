@@ -593,14 +593,14 @@ header.detail .action {
   }
 }
 
-.movie-collections {
+.movies-browser {
   display: grid;
   gap: 22px;
   grid-template-columns: repeat(4, 1fr);
   grid-template-rows: repeat(2, 1fr);
 }
 
-.movie-collections form.filter-details {
+.movies-browser form.filter-details {
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -671,11 +671,11 @@ header.detail .action {
   }
 }
 
-/* .movie-collections .filter-genres {
+/* .movies-browser .filter-genres {
   border: 1px solid rgba(44, 54, 57, 0.22);
 } */
 
-.movie-collections > div:first-child {
+.movies-browser > div:first-child {
   font-family: var(--font-body);
   grid-row: 1 / 3;
 
