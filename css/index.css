@@ -6,24 +6,24 @@
 @import url(./main.css);
 @import url(./footer.css);
 
-p.sub-extra {
+.flex-between {
   display: flex;
   justify-content: space-between;
 }
 
-.instruction-cards {
+.card-box-light {
   display: flex;
   gap: 18px;
 }
 
-.instruction-cards > div {
+.card-box-light > div {
   flex: 1;
   background-color: var(--color-light);
   padding: 22px;
   border-radius: 16px;
 }
 
-.info-card {
+/* .info-card {
   flex: 1;
   background-color: var(--color-light);
   padding: 22px;
@@ -35,9 +35,9 @@ p.sub-extra {
     line-height: 23px;
     letter-spacing: 0.1px;
   }
-}
+} */
 
-.instruction-cards h3 {
+.card-box-light h3 {
   font-size: 19px;
   line-height: 22px;
   letter-spacing: 0.1px;
@@ -46,7 +46,7 @@ p.sub-extra {
   margin-bottom: 10px;
 }
 
-.instruction-cards p {
+.card-box-light p {
   font-family: var(--font-body);
   font-size: 16px;
   line-height: 25px;
@@ -155,7 +155,7 @@ p.sub-extra {
   }
 }
 
-.instruction-cards .date-card {
+.card-box-light .date-card {
   display: flex;
   flex-direction: column;
   width: fit-content;
@@ -179,7 +179,7 @@ p.sub-extra {
   }
 }
 
-.instruction-cards .time-card {
+.card-box-light .time-card {
   display: flex;
   flex-direction: column;
   width: 30%;
@@ -280,13 +280,13 @@ p.sub-extra {
   }
 }
 
-.instruction-cards .with-showtime {
+.card-box-light .with-showtime {
   p {
     padding-top: 14px;
     border-top: 1px dashed rgba(44, 54, 57, 0.22);
   }
 }
-.instruction-cards .no-showtime {
+.card-box-light .no-showtime {
   /* text-align: center; */
   display: flex;
   flex-direction: column;
@@ -394,9 +394,8 @@ form.filter-details {
 
 .movies-browser > div:first-child {
   font-family: var(--font-body);
-  /* grid-row: 1 / 3; */
 
-  .info-card > div:first-child {
+  /* .info-card > div:first-child {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -409,7 +408,7 @@ form.filter-details {
     button {
       padding: 8px 12px;
     }
-  }
+  } */
 
   p {
     color: var(--color-mute);
