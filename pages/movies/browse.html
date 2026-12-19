@@ -30,7 +30,7 @@
         <button class="btn-md bg-transparent-1 text-color-light">Clear filters</button>
       </p>
       <div class="movie-collections">
-        <div class="movie-filter-box">
+        <div>
           <div class="info-card">
             <div>
               <h3>Filters</h3>
@@ -38,6 +38,102 @@
             </div>
             <p>All active movies are included. Hidden movies
               never appear.</p>
+            <form action="" class="filter-details">
+              <div>
+                <label for="search-movie">Search movies</label>
+                <input type="search" name="search-movie" id="search-movie" placeholder="Title, genre, or rating">
+              </div>
+              <div>
+                <label for="filter-age-rating">Age rating</label>
+                <select name="filter-age-rating" id="filter-age-rating">
+                  <option value="">All ratings</option>
+                  <option value="">b</option>
+                  <option value="">c</option>
+                </select>
+              </div>
+              <div>
+                <label for="filter-runtime">Runtime</label>
+                <select name="filter-runtime" id="filter-runtime">
+                  <option value="">Any runtime</option>
+                  <option value="">b</option>
+                  <option value="">c</option>
+                </select>
+              </div>
+              <div>
+                <label for="filter-availability">Availability</label>
+                <select name="filter-availability" id="filter-availability">
+                  <option value="">Any availability</option>
+                  <option value="">b</option>
+                  <option value="">c</option>
+                </select>
+              </div>
+              <div>
+                <label for="filter-max-price">Max price</label>
+                <select name="filter-max-price" id="filter-max-price">
+                  <option value="">Any price</option>
+                  <option value="">b</option>
+                  <option value="">c</option>
+                </select>
+              </div>
+              <div>
+                <label for="filter-sort-by">Sort by</label>
+                <select name="filter-sort-by" id="filter-sort-by">
+                  <option value="">Featured</option>
+                  <option value="">b</option>
+                  <option value="">c</option>
+                </select>
+              </div>
+              <fieldset>
+                <legend>Genres</legend>
+                <div class="genre-option btn-sm bg-color-main-bold">
+                  <input type="checkbox" name="genres" id="genre-all">
+                  <label for="genre-all">All genres</label>
+                </div>
+                <div class="genre-option btn-sm bg-light-3 text-color-main-bold">
+                  <input type="checkbox" name="genres" id="genre-action">
+                  <label for="genre-action">Action</label>
+                </div>
+                <div class="genre-option btn-sm bg-light-3 text-color-main-bold">
+                  <input type="checkbox" name="genres" id="genre-comedy">
+                  <label for="genre-comedy">Comedy</label>
+                </div>
+                <div class="genre-option btn-sm bg-light-3 text-color-main-bold">
+                  <input type="checkbox" name="genres" id="genre-scifi">
+                  <label for="genre-scifi">Sci-Fi</label>
+                </div>
+                <div class="genre-option btn-sm bg-light-3 text-color-main-bold">
+                  <input type="checkbox" name="genres" id="genre-drama">
+                  <label for="genre-drama">Drama</label>
+                </div>
+                <div class="genre-option btn-sm bg-light-3 text-color-main-bold">
+                  <input type="checkbox" name="genres" id="genre-horror">
+                  <label for="genre-horror">Horror</label>
+                </div>
+                <div class="genre-option btn-sm bg-light-3 text-color-main-bold">
+                  <input type="checkbox" name="genres" id="genre-animation">
+                  <label for="genre-animation">Animation</label>
+                </div>
+                <div class="genre-option btn-sm bg-light-3 text-color-main-bold">
+                  <input type="checkbox" name="genres" id="genre-adventure">
+                  <label for="genre-adventure">Adventure</label>
+                </div>
+                <div class="genre-option btn-sm bg-light-3 text-color-main-bold">
+                  <input type="checkbox" name="genres" id="genre-romance">
+                  <label for="genre-romance">Romance</label>
+                </div>
+                <div class="genre-option btn-sm bg-light-3 text-color-main-bold">
+                  <input type="checkbox" name="genres" id="genre-thriller">
+                  <label for="genre-thriller">Thriller</label>
+                </div>
+                <div class="genre-option btn-sm bg-light-3 text-color-main-bold">
+                  <input type="checkbox" name="genres" id="genre-crime">
+                  <label for="genre-crime">Crime</label>
+                </div>
+                <p>Select one or more genres. Results
+                  include movies that match any selected
+                  genre.</p>
+              </fieldset>
+            </form>
           </div>
         </div>
         <section class="movie-card">

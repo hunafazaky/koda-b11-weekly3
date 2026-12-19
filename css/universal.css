@@ -100,6 +100,10 @@
   color: var(--color-main-bold);
 }
 
+.bg-color-main-bold {
+  background-color: var(--color-main-bold);
+}
+
 .text-dark-1 {
   color: var(--dark-1);
 }
