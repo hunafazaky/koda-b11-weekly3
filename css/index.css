@@ -429,3 +429,35 @@ form.filter-details {
     margin-bottom: 18px;
   }
 }
+
+.pagination {
+  grid-column: 2 / 4;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.pagination span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  aspect-ratio: 1/1;
+  background-color: rgba(220, 215, 201, 0.07);
+  border: 1px solid rgba(220, 215, 201, 0.24);
+  padding: 15px;
+  line-height: 0;
+  border-radius: 100px;
+
+  /* font-family: Space Grotesk; */
+  color: var(--color-light);
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 13px;
+  letter-spacing: 0;
+  text-align: center;
+}
+
+.pagination .pagination-active {
+  background-color: var(--brown-2);
+  color: var(--dark-1);
+}
