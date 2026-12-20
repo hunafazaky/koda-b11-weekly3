@@ -137,6 +137,10 @@
   background: linear-gradient(rgba(63, 78, 79, 1), rgba(44, 54, 57, 1));
 }
 
+.gradient-white {
+  background: linear-gradient(rgba(201, 194, 179, 1), rgba(201, 194, 179, 1));
+}
+
 .gradient-yellow {
   background: linear-gradient(rgba(255, 122, 162, 1), rgba(255, 197, 49, 1));
 }
