@@ -892,6 +892,15 @@ form .promo-offer {
   border-bottom: 1px solid rgba(44, 54, 57, 0.32);
 }
 
+.seat-selected-list {
+  margin-bottom: 10px;
+  font-family: var(--font-body);
+}
+
+.seat-selected-list > span {
+  padding: 5px 10px;
+}
+
 /* Large */
 @media (width < 1024px) {
   main {
