@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/index.css">
+  <title>CinePop</title>
+</head>
+
+<body>
+  <nav>
+    <a href="/index.html" class="brand-logo">
+      <img src="/assets/icons/logo-header.svg" alt="logo">
+      <span>CinePop</span>
+    </a>
+    <div class="nav-menu">
+      <a href="/index.html" class="btn-xl bg-brown-1 icon-film">Now Showing</a>
+      <a href="/pages/movies/browse.html" class="btn-xl text-light-1 icon-search">Search movies</a>
+      <a href="/pages/movies/browse.html" class="btn-xl text-light-1 icon-tag">My Tickets</a>
+      <a class="btn-user">
+        <div>B</div>
+        <div>
+          <span class="text-light-main">Bruce</span>
+          <span class="text-brown-3">CUSTOMER</span>
+        </div>
+        <div class="text-light-1">
+          <img src="/assets/icons/point-down.svg" alt="icon">
+        </div>
+      </a>
+    </div>
+  </nav>
+  <main>
+    <section>
+      <div class="seat-selection">
+        <div>
+          <div class="ticket-picker card bg-light-main">
+            <button class="btn-md icon-arrow-left">Movie</button>
+            <div class="movie-poster gradient-gray">
+              <img src="/assets/images/avengers-doomsday.jpg" alt="movie-poster">
+            </div>
+            <div class="movie-description">
+              <div>
+                <span class="btn-xs no-pointer bg-brown-3 text-color-main-bold icon-calendar-sm">Tue, 22
+                  Dec</span>
+                <span class="btn-xs no-pointer bg-brown-4 text-color-mute icon-clock-sm">12:30</span>
+                <span class="btn-xs no-pointer bg-brown-4 text-color-mute">PG-13</span>
+              </div>
+              <h1>Avengers: Doomsday</h1>
+              <p>
+                <span class="icon-tv">Studio 2 - Velvet Room</span>
+                <span class="icon-clock">2h 32m</span>
+                <span class="icon-card">Rp 40.000 / seat</span>
+              </p>
+            </div>
+          </div>
+          <div class="ticket-picker card bg-dark-main">
+            <div>
+              <span>
+                <span class="seat seat-icon"></span>
+                <span>Available</span>
+              </span>
+              <span>
+                <span class="seat seat-icon selected"></span>
+                <span>Selected</span>
+              </span>
+              <span>
+                <span class="seat seat-icon taken">x</span>
+                <span>Taken</span>
+              </span>
+              <span>
+                <span>
+                  <img src="/assets/icons/seat-icon-max.svg" alt="seat-icon-max">
+                </span>
+                <span>Max 8 seats</span>
+              </span>
+            </div>
+            <div class="gradient-white">
+              <p>SCREEN</p>
+            </div>
+            <div class="seat-layout">
+              <div>
+                <div class="seat-row-tag">A</div>
+                <div class="seat-row-tag">B</div>
+                <div class="seat-row-tag">C</div>
+                <div class="seat-row-tag">D</div>
+                <div class="seat-row-tag">E</div>
+                <div class="seat-row-tag">F</div>
+                <div class="seat" id="a1">1</div>
+                <div class="seat" id="b1">1</div>
+                <div class="seat" id="c1">1</div>
+                <div class="seat" id="d1">1</div>
+                <div class="seat" id="e1">1</div>
+                <div class="seat" id="f1">1</div>
+                <div class="seat" id="a2">2</div>
+                <div class="seat" id="b2">2</div>
+                <div class="seat" id="c2">2</div>
+                <div class="seat" id="d2">2</div>
+                <div class="seat" id="e2">2</div>
+                <div class="seat" id="f2">2</div>
+                <div class="seat" id="a3">3</div>
+                <div class="seat" id="b3">3</div>
+                <div class="seat" id="c3">3</div>
+                <div class="seat" id="d3">3</div>
+                <div class="seat" id="e3">3</div>
+                <div class="seat" id="f3">3</div>
+                <div class="seat" id="a4">4</div>
+                <div class="seat" id="b4">4</div>
+                <div class="seat" id="c4">4</div>
+                <a href="/pages/users/seat-selection.html" class="seat selected" id="d4">4</a>
+                <div class="seat" id="e4">4</div>
+                <div class="seat" id="f4">4</div>
+                <div class="seat taken" id="a5">x</div>
+                <div class="seat" id="b5">5</div>
+                <div class="seat" id="c5">5</div>
+                <a href="/pages/users/seat-selection-selected.html" class="seat selected" id="d5">5</a>
+                <div class="seat" id="e5">5</div>
+                <div class="seat" id="f5">5</div>
+              </div>
+              <div>
+                <div class="seat taken" id="a6">x</div>
+                <div class="seat" id="b6">6</div>
+                <div class="seat" id="c6">6</div>
+                <div class="seat" id="d6">6</div>
+                <div class="seat" id="e6">6</div>
+                <div class="seat" id="f6">6</div>
+                <div class="seat" id="a7">7</div>
+                <div class="seat" id="b7">7</div>
+                <div class="seat" id="c7">7</div>
+                <div class="seat" id="d7">7</div>
+                <div class="seat" id="e7">7</div>
+                <div class="seat" id="f7">7</div>
+                <div class="seat" id="a8">8</div>
+                <div class="seat" id="b8">8</div>
+                <div class="seat" id="c8">8</div>
+                <div class="seat" id="d8">8</div>
+                <div class="seat" id="e8">8</div>
+                <div class="seat" id="f8">8</div>
+                <div class="seat" id="a9">9</div>
+                <div class="seat" id="b9">9</div>
+                <div class="seat" id="c9">9</div>
+                <div class="seat" id="d9">9</div>
+                <div class="seat" id="e9">9</div>
+                <div class="seat" id="f9">9</div>
+                <div class="seat" id="a10">10</div>
+                <div class="seat" id="b10">10</div>
+                <div class="seat" id="c10">10</div>
+                <div class="seat" id="d10">10</div>
+                <div class="seat" id="e10">10</div>
+                <div class="seat" id="f10">10</div>
+              </div>
+            </div>
+            <p>2 of 8 seats selected. Prices are per seat.</p>
+          </div>
+        </div>
+        <div>
+          <div class="payment-detail card bg-light-main" style="position: sticky; top: 0;">
+            <p class="title-sm icon-tag-md">
+              Your order
+            </p>
+            <div class="seat-selected-list">
+              <span class="btn-xs bg-color-main-bold text-light-main">D4</span>
+              <span class="btn-xs bg-color-main-bold text-light-main">D5</span>
+            </div>
+            <p class="flex-between order-seat-info">
+              <span>Seats (2 × Rp 40.000)</span>
+              <span>Rp 80.000</span>
+            </p>
+            <p class="flex-between order-seat-info">
+              <span>Promo discount</span>
+              <span class="text-green-1">- Rp 15.000</span>
+            </p>
+            <p class="flex-between order-seat-total">
+              <span>Total</span>
+              <span>Rp 65.000</span>
+            </p>
+            <form action="">
+              <div class="input-promo">
+                <input type="text" name="promo-code" id="promo-code" placeholder="Promo Code" value="HEMAT15">
+                <button>Apply</button>
+              </div>
+              <p class="promo-offer">
+                <span>Try:</span>
+                <span class="promo-tag icon-percent">POPCORN10</span>
+                <a href="/pages/users/seat-selection-selected-2.html" class="promo-tag icon-tag-sm">HEMAT15</a>
+              </p>
+              <p class="promo-applied-notice">
+                <span class="icon-circle-check">
+                  <span>HEMAT15</span> applied, saving Rp 15.000
+                </span>
+                <a href="/pages/users/seat-selection-selected-2.html">
+                  <img src="/assets/icons/cross.svg" alt="close">
+                </a>
+              </p>
+              <button class="btn-lg bg-brown-2 payment-btn icon-card-md">
+                Continue to payment</button>
+              <p class="payment-notice">
+                <img src="/assets/icons/shield.svg" alt="icon">
+                <span>Payment comes next: choose a payment method on the payment page.</span>
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="info">
+      <div>
+        <a href="/index.html" class="brand-logo">
+          <img src="/assets/icons/logo-header.svg" alt="logo">
+          <span>CinePop</span>
+        </a>
+        <p>Pick tonight's movie, choose your seat, and walk in <br>
+          with a ticket already in your pocket.</p>
+      </div>
+      <div>
+        <div class="footer-menu">
+          <h4>EXPLORE</h4>
+          <a href="">Now Showing</a>
+          <a href="">Browse all movies</a>
+          <a href="">Log In</a>
+          <a href="">Sign Up</a>
+        </div>
+        <div class="footer-menu">
+          <h4>BOX OFFICE</h4>
+          <a href="">Admin Panel</a>
+          <a href="">Schedules</a>
+        </div>
+      </div>
+    </div>
+    <span class="copyright">
+      @ 2026 CinePop.
+    </span>
+  </footer>
+</body>
+
+</html>

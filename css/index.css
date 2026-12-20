@@ -484,6 +484,14 @@ form .input-promo input {
   border-radius: 50px;
   height: 36px;
   flex: auto;
+
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 13.4px;
+  line-height: 100%;
+  letter-spacing: 0.54px;
+  vertical-align: middle;
+  text-transform: uppercase;
 }
 
 form .input-promo button {
@@ -508,11 +516,42 @@ form .promo-offer {
   margin-bottom: 2px;
 }
 
+.icon-circle-check::before {
+  content: url(/assets/icons/circle-check.svg);
+  position: relative;
+  top: 3px;
+  margin-right: 4px;
+}
+
+.promo-applied-notice {
+  font-family: var(--font-body);
+  background-color: var(--light-2);
+  height: 36px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+  border-left: 3px solid var(--green-1);
+  padding: 14px;
+
+  font-weight: 600;
+  font-size: 12.5px;
+  line-height: 19.34px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+
+  span > span {
+    font-weight: 800;
+    margin-right: 2px;
+  }
+}
+
 .muted {
   opacity: 50%;
 }
 
 .promo-tag {
+  color: var(--color-main-bold);
   font-weight: 600;
   font-size: 11px;
   letter-spacing: 0;
@@ -523,6 +562,7 @@ form .promo-offer {
   display: flex;
   align-items: center;
   gap: 5px;
+  cursor: pointer;
 }
 
 /* =================================================== */
@@ -540,7 +580,7 @@ form .promo-offer {
   display: grid;
   width: 100%;
   gap: 20px;
-  grid-template-columns: 3fr 1fr;
+  grid-template-columns: 2.5fr 1fr;
 }
 
 .movie-poster {
