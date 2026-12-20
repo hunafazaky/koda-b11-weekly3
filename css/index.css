@@ -512,7 +512,7 @@ form .promo-offer {
   opacity: 50%;
 }
 
-.promo-offer .promo-tag {
+.promo-tag {
   font-weight: 600;
   font-size: 11px;
   letter-spacing: 0;
@@ -520,6 +520,9 @@ form .promo-offer {
   padding: 5px 11px;
   border: 1px dashed rgba(44, 54, 57, 0.32);
   border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
 }
 
 /* =================================================== */
@@ -592,6 +595,13 @@ form .promo-offer {
   line-height: 20px;
   letter-spacing: 0%;
   vertical-align: middle;
+
+  > span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+  }
 }
 
 .ticket-picker.card.bg-dark-main > div:nth-child(2) {
@@ -677,10 +687,22 @@ form .promo-offer {
   cursor: pointer;
 }
 
+.seat-icon {
+  width: 17px;
+  aspect-ratio: 1/1;
+  border-radius: 5px 5px 3px 3px;
+}
+
 .seat.taken {
   color: rgba(220, 215, 201, 0.32);
   background-color: transparent;
   border: 1px dashed rgba(220, 215, 201, 0.18);
+}
+
+.seat.selected {
+  color: rgba(32, 40, 42, 1);
+  background-color: rgba(162, 123, 92, 1);
+  border: 1px solid rgba(162, 123, 92, 1);
 }
 
 .movie-description h1 {
@@ -726,6 +748,9 @@ form .promo-offer {
   vertical-align: middle;
 
   margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .caption-sm {
@@ -738,12 +763,108 @@ form .promo-offer {
   margin-bottom: 13px;
 }
 
-.caption-xs {
+.payment-notice {
   color: rgba(78, 91, 91, 1);
   font-size: 12.2px;
   line-height: 18.85px;
   letter-spacing: 0%;
   vertical-align: middle;
+
+  display: flex;
+  align-items: start;
+  gap: 8px;
+
+  img {
+    padding-top: 4px;
+  }
+}
+
+.icon-percent::before {
+  content: url(/assets/icons/percent.svg);
+  padding-top: 4px;
+}
+
+.icon-tag-sm::before {
+  content: url(/assets/icons/tag-sm.svg);
+  padding-top: 4px;
+}
+
+.icon-tag-md::before {
+  content: url(/assets/icons/tag-md.svg);
+  padding-top: 6px;
+}
+
+.icon-film::before {
+  content: url(/assets/icons/film.svg);
+  padding-top: 6px;
+}
+
+.icon-search::before {
+  content: url(/assets/icons/search.svg);
+  padding-top: 6px;
+}
+
+.icon-tag::before {
+  content: url(/assets/icons/tag.svg);
+  padding-top: 6px;
+}
+
+.icon-calendar-sm::before {
+  content: url(/assets/icons/calendar-sm.svg);
+  position: relative;
+  top: 2px;
+  margin-right: 4px;
+}
+
+.icon-arrow-left::before {
+  content: url(/assets/icons/arrow-left.svg);
+}
+
+.icon-clock-sm::before {
+  content: url(/assets/icons/clock-sm.svg);
+  position: relative;
+  top: 2px;
+  margin-right: 4px;
+}
+
+.icon-tv::before {
+  content: url(/assets/icons/tv.svg);
+  position: relative;
+  top: 5px;
+  margin-right: 5px;
+}
+
+.icon-clock::before {
+  content: url(/assets/icons/clock.svg);
+  position: relative;
+  top: 5px;
+  margin-right: 5px;
+}
+
+.icon-card::before {
+  content: url(/assets/icons/card.svg);
+  position: relative;
+  top: 5px;
+  margin-right: 5px;
+}
+
+.icon-card-md::before {
+  content: url(/assets/icons/card-md.svg);
+  padding-top: 6px;
+}
+
+/* Icon */
+.payment-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.iconed-text {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .order-seat-info {
@@ -798,6 +919,11 @@ form .promo-offer {
     gap: 18px;
     padding: 20px 72px;
   }
+
+  nav,
+  footer {
+    padding: 20px;
+  }
 }
 
 /* Medium */
@@ -805,7 +931,19 @@ form .promo-offer {
   .seat-selection {
     grid-template-columns: 1fr;
     gap: 12px;
-    width: 92%;
+  }
+
+  footer {
+    height: 360px;
+  }
+
+  nav,
+  footer .info {
+    flex-direction: column;
+    height: fit-content;
+    align-items: start;
+    gap: 20px;
+    padding-bottom: 20px;
   }
 }
 

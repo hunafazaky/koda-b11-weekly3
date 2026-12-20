@@ -71,6 +71,10 @@
   color: var(--brown-3);
   font-weight: 600;
   font-size: 14px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .btn-md {
@@ -84,6 +88,13 @@
   color: var(--dark-main);
   font-weight: 600;
   font-size: 13px;
+
+  display: flex;
+  gap: 8px;
+}
+
+.no-pointer {
+  cursor: default !important;
 }
 
 .btn-sm {

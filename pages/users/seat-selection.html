@@ -15,16 +15,18 @@
       <span>CinePop</span>
     </a>
     <div class="nav-menu">
-      <a href="/index.html" class="btn-xl bg-brown-1">Now Showing</a>
-      <a href="/pages/movies/browse.html" class="btn-xl text-light-1">Search movies</a>
-      <a href="/pages/movies/browse.html" class="btn-xl text-light-1">My Tickets</a>
+      <a href="/index.html" class="btn-xl bg-brown-1 icon-film">Now Showing</a>
+      <a href="/pages/movies/browse.html" class="btn-xl text-light-1 icon-search">Search movies</a>
+      <a href="/pages/movies/browse.html" class="btn-xl text-light-1 icon-tag">My Tickets</a>
       <a class="btn-user">
         <div>B</div>
         <div>
           <span class="text-light-main">Bruce</span>
           <span class="text-brown-3">CUSTOMER</span>
         </div>
-        <div class="text-light-1">v</div>
+        <div class="text-light-1">
+          <img src="/assets/icons/point-down.svg" alt="icon">
+        </div>
       </a>
     </div>
   </nav>
@@ -33,41 +35,43 @@
       <div class="seat-selection">
         <div>
           <div class="ticket-picker card bg-light-main">
-            <button class="btn-md">Movie</button>
+            <button class="btn-md icon-arrow-left">Movie</button>
             <div class="movie-poster gradient-gray">
               <img src="/assets/images/avengers-doomsday.jpg" alt="movie-poster">
             </div>
             <div class="movie-description">
               <div>
-                <button class="btn-xs bg-brown-3 text-color-main-bold">Tue, 22
-                  Dec</button>
-                <button class="btn-xs bg-brown-4 text-color-mute">12:30</button>
-                <button class="btn-xs bg-brown-4 text-color-mute">PG-13</button>
+                <span class="btn-xs no-pointer bg-brown-3 text-color-main-bold icon-calendar-sm">Tue, 22
+                  Dec</span>
+                <span class="btn-xs no-pointer bg-brown-4 text-color-mute icon-clock-sm">12:30</span>
+                <span class="btn-xs no-pointer bg-brown-4 text-color-mute">PG-13</span>
               </div>
               <h1>Avengers: Doomsday</h1>
               <p>
-                <span>Studio 2 - Velvet Room</span>
-                <span>2h 32m</span>
-                <span>Rp 40.000 / seat</span>
+                <span class="icon-tv">Studio 2 - Velvet Room</span>
+                <span class="icon-clock">2h 32m</span>
+                <span class="icon-card">Rp 40.000 / seat</span>
               </p>
             </div>
           </div>
           <div class="ticket-picker card bg-dark-main">
             <div>
               <span>
-                <span>1</span>
+                <span class="seat seat-icon"></span>
                 <span>Available</span>
               </span>
               <span>
-                <span>1</span>
+                <span class="seat seat-icon selected"></span>
                 <span>Selected</span>
               </span>
               <span>
-                <span>1</span>
+                <span class="seat seat-icon taken">x</span>
                 <span>Taken</span>
               </span>
               <span>
-                <span>1</span>
+                <span>
+                  <img src="/assets/icons/seat-icon-max.svg" alt="seat-icon-max">
+                </span>
                 <span>Max 8 seats</span>
               </span>
             </div>
@@ -103,7 +107,7 @@
                 <div class="seat" id="a4">4</div>
                 <div class="seat" id="b4">4</div>
                 <div class="seat" id="c4">4</div>
-                <div class="seat" id="d4">4</div>
+                <a href="/pages/users/seat-selection-selected.html" class="seat" id="d4">4</a>
                 <div class="seat" id="e4">4</div>
                 <div class="seat" id="f4">4</div>
                 <div class="seat taken" id="a5">x</div>
@@ -151,7 +155,9 @@
         </div>
         <div>
           <div class="payment-detail card bg-light-main" style="position: sticky; top: 0;">
-            <p class="title-sm">Your order</p>
+            <p class="title-sm icon-tag-md">
+              Your order
+            </p>
             <p class="caption-sm">No seats picked yet</p>
             <p class="flex-between order-seat-info">
               <span>Seats (0 × Rp 40.000)</span>
@@ -172,11 +178,15 @@
               </div>
               <p class="promo-offer">
                 <span>Try:</span>
-                <span class="promo-tag">POPCORN10</span>
-                <span class="promo-tag">HEMAT15</span>
+                <span class="promo-tag icon-percent">POPCORN10</span>
+                <span class="promo-tag icon-tag-sm">HEMAT15</span>
               </p>
-              <button class="btn-lg bg-brown-2 muted">Select seats to continue</button>
-              <p class="caption-xs">Payment comes next: choose a payment method on the payment page.</p>
+              <button class="btn-lg bg-brown-2 muted payment-btn icon-card-md">
+                Select seats to continue</button>
+              <p class="payment-notice">
+                <img src="/assets/icons/shield.svg" alt="icon">
+                <span>Payment comes next: choose a payment method on the payment page.</span>
+              </p>
             </form>
           </div>
         </div>
