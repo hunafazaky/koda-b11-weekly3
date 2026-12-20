@@ -17,6 +17,7 @@ main > section {
 }
 
 main > section > h2 {
+  width: 100%;
   font-size: 38px;
   line-height: 43px;
   color: var(--light-main);
@@ -24,6 +25,7 @@ main > section > h2 {
 }
 
 main > section > p {
+  width: 100%;
   font-family: var(--font-body);
   font-size: 15px;
   line-height: 24px;
