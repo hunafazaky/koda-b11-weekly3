@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/index.css">
+  <title>CinePop</title>
+</head>
+
+<body>
+  <nav>
+    <a href="/index.html" class="brand-logo">
+      <img src="/assets/icons/logo-header.svg" alt="logo">
+      <span>CinePop</span>
+    </a>
+    <div class="nav-menu">
+      <a href="/index.html" class="btn-xl bg-brown-1 icon-film">Now Showing</a>
+      <a href="/pages/movies/browse.html" class="btn-xl text-light-1 icon-search">Search movies</a>
+      <a href="/pages/movies/browse.html" class="btn-xl text-light-1 icon-tag">My Tickets</a>
+      <a class="btn-user">
+        <div>B</div>
+        <div>
+          <span class="text-light-main">Bruce</span>
+          <span class="text-brown-3">CUSTOMER</span>
+        </div>
+        <div class="text-light-1">
+          <img src="/assets/icons/point-down.svg" alt="icon">
+        </div>
+      </a>
+    </div>
+  </nav>
+  <main>
+    <section>
+      <div class="seat-selection">
+        <div>
+          <div class="ticket-picker card bg-light-main">
+            <button class="btn-md icon-arrow-left">Movie</button>
+            <div class="movie-poster gradient-gray">
+              <img src="/assets/images/avengers-doomsday.jpg" alt="movie-poster">
+            </div>
+            <div class="movie-description">
+              <div>
+                <span class="btn-xs no-pointer bg-brown-3 text-color-main-bold icon-calendar-sm">Tue, 22
+                  Dec</span>
+                <span class="btn-xs no-pointer bg-brown-4 text-color-mute icon-clock-sm">12:30</span>
+                <span class="btn-xs no-pointer bg-brown-4 text-color-mute">PG-13</span>
+              </div>
+              <h1>Avengers: Doomsday</h1>
+              <p>
+                <span class="icon-tv">Studio 2 - Velvet Room</span>
+                <span class="icon-clock">2h 32m</span>
+                <span class="icon-card">Rp 40.000 / seat</span>
+              </p>
+            </div>
+          </div>
+          <div class="payment-picker card bg-light-main">
+            <div>
+              <h2>Choose a payment method</h2>
+              <p class="main-caption">Select how you want to pay for these seats.</p>
+              <form class="payment-option">
+                <div>
+                  <input type="radio" name="payment-method" id="card" checked>
+                  <label for="card">
+                    <div>
+                      <img src="/assets/icons/card.svg" alt="">
+                    </div>
+                    <div>
+                      <p>Card</p>
+                      <p>Debit or credit card</p>
+                    </div>
+                  </label>
+                </div>
+                <div>
+                  <input type="radio" name="payment-method" id="bank-transfer">
+                  <label for="bank-transfer">
+                    <div>a</div>
+                    <div>
+                      <p>Bank transfer</p>
+                      <p>Transfer from your bank app</p>
+                    </div>
+                  </label>
+                </div>
+                <div>
+                  <input type="radio" name="payment-method" id="qris">
+                  <label for="qris">
+                    <div>a</div>
+                    <div>
+                      <p>QRIS</p>
+                      <p>Scan with any QRIS-enabled app</p>
+                    </div>
+                  </label>
+                </div>
+                <div>
+                  <input type="radio" name="payment-method" id="e-wallet">
+                  <label for="e-wallet">
+                    <div>a</div>
+                    <div>
+                      <p>E-wallet</p>
+                      <p>GoPay, OVO, DANA, or ShopeePay</p>
+                    </div>
+                  </label>
+                </div>
+              </form>
+              <p class="payment-notice">
+                <img src="/assets/icons/shield.svg" alt="icon">
+                <span>Payment is secured</span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="payment-detail card bg-light-main" style="position: sticky; top: 0;">
+            <p class="title-sm icon-tag-md">
+              Your order
+            </p>
+            <div class="seat-selected-list">
+              <span class="btn-xs bg-color-main-bold text-light-main">D4</span>
+              <span class="btn-xs bg-color-main-bold text-light-main">D5</span>
+            </div>
+            <p class="flex-between order-seat-info">
+              <span>Seats (2 × Rp 40.000)</span>
+              <span>Rp 80.000</span>
+            </p>
+            <p class="flex-between order-seat-info">
+              <span>Promo discount</span>
+              <span class="text-green-1">- Rp 8.000</span>
+            </p>
+            <p class="flex-between order-seat-total">
+              <span>Total</span>
+              <span>Rp 72.000</span>
+            </p>
+            <form action="">
+              <p class="promo-applied-notice">
+                <span class="icon-circle-check">
+                  <span>POPCORN10</span> applied, saving Rp 8.000
+                </span>
+              </p>
+              <a href="/pages/users/payment.html" class="btn-lg bg-brown-2 payment-btn icon-card-md">
+                Confirm payment</a>
+              <a href="/pages/users/seat-selection.html" class="btn-lg payment-btn-cancel icon-arrow-left-md">
+                Back to seats</a>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="info">
+      <div>
+        <a href="/index.html" class="brand-logo">
+          <img src="/assets/icons/logo-header.svg" alt="logo">
+          <span>CinePop</span>
+        </a>
+        <p>Pick tonight's movie, choose your seat, and walk in <br>
+          with a ticket already in your pocket.</p>
+      </div>
+      <div>
+        <div class="footer-menu">
+          <h4>EXPLORE</h4>
+          <a href="">Now Showing</a>
+          <a href="">Browse all movies</a>
+          <a href="">Log In</a>
+          <a href="">Sign Up</a>
+        </div>
+        <div class="footer-menu">
+          <h4>BOX OFFICE</h4>
+          <a href="">Admin Panel</a>
+          <a href="">Schedules</a>
+        </div>
+      </div>
+    </div>
+    <span class="copyright">
+      @ 2026 CinePop.
+    </span>
+  </footer>
+</body>
+
+</html>

@@ -580,7 +580,7 @@ form .promo-offer {
   display: grid;
   width: 100%;
   gap: 20px;
-  grid-template-columns: 2.5fr 1fr;
+  grid-template-columns: 2.4fr 1fr;
 }
 
 .movie-poster {
@@ -614,6 +614,32 @@ form .promo-offer {
   display: flex;
   align-items: center;
   gap: 18px;
+}
+
+.payment-picker.card.bg-light-main {
+  display: flex;
+  flex-direction: column;
+}
+
+.payment-picker.card.bg-light-main h2 {
+  color: var(--color-main-bold);
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+  letter-spacing: 0.1px;
+  vertical-align: middle;
+  margin-bottom: 4px;
+}
+
+.main-caption {
+  color: var(--color-mute);
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  margin-bottom: 14px;
 }
 
 .ticket-picker.card.bg-dark-main {
@@ -804,9 +830,10 @@ form .promo-offer {
 }
 
 .payment-notice {
-  color: rgba(78, 91, 91, 1);
-  font-size: 12.2px;
-  line-height: 18.85px;
+  font-family: var(--font-body);
+  color: var(--color-mute);
+  font-size: 12px;
+  line-height: 18px;
   letter-spacing: 0%;
   vertical-align: middle;
 
@@ -815,7 +842,7 @@ form .promo-offer {
   gap: 8px;
 
   img {
-    padding-top: 4px;
+    padding-top: 3px;
   }
 }
 
@@ -860,6 +887,13 @@ form .promo-offer {
   content: url(/assets/icons/arrow-left.svg);
 }
 
+.icon-arrow-left-md::before {
+  content: url(/assets/icons/arrow-left-md.svg);
+  position: relative;
+  top: 4px;
+  /* margin-right: 4px; */
+}
+
 .icon-clock-sm::before {
   content: url(/assets/icons/clock-sm.svg);
   position: relative;
@@ -895,10 +929,20 @@ form .promo-offer {
 
 /* Icon */
 .payment-btn {
+  font-family: var(--font-body);
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 8px;
+}
+
+.payment-btn-cancel {
+  font-family: var(--font-body);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(44, 54, 57, 0.24);
 }
 
 .iconed-text {
@@ -1001,5 +1045,67 @@ form .promo-offer {
   .ticket-picker.card.bg-dark-main {
     gap: 8px;
     padding: 12px;
+  }
+}
+
+form.payment-option {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-bottom: 16px;
+}
+
+form.payment-option > div:has(input:checked) {
+  background-color: var(--brown-3);
+  border-color: rgba(111, 82, 58, 1);
+}
+
+form.payment-option > div {
+  display: flex;
+  flex-direction: row;
+  background: var(--light-3);
+  border: 1px solid rgba(44, 54, 57, 0.22);
+  border-radius: 14px;
+  padding: 14px;
+
+  label {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+
+  label > div:first-child {
+    width: 38px;
+    aspect-ratio: 1/1;
+    background-color: var(--light-main);
+    justify-content: center;
+    align-items: center;
+  }
+
+  label > div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  label > div:last-child > p {
+    font-family: var(--font-body);
+    color: var(--color-main-bold);
+    letter-spacing: 0%;
+    vertical-align: middle;
+  }
+
+  label > div:last-child > p:first-child {
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 18px;
+  }
+
+  label > div:last-child > p:last-child {
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  input[type="radio"] {
+    accent-color: rgba(111, 82, 58, 1);
   }
 }
