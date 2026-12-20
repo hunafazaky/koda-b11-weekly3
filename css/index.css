@@ -27,7 +27,7 @@ body {
 
 .card-box-light > div {
   flex: 1;
-  background-color: var(--color-light);
+  background-color: var(--light-main);
   padding: 20px;
   border-radius: 16px;
 }
@@ -56,7 +56,7 @@ body {
 }
 
 .movie-card {
-  background-color: var(--color-light);
+  background-color: var(--light-main);
   border-radius: 16px;
 }
 
@@ -71,8 +71,8 @@ body {
     line-height: 14px;
     letter-spacing: 0;
     padding: 4px 10px;
-    color: var(--color-light);
-    background-color: var(--dark-1);
+    color: var(--light-main);
+    background-color: var(--dark-main);
     bottom: 12px;
     left: 12px;
     border-radius: 20px;
@@ -154,8 +154,8 @@ body {
   display: flex;
   flex-direction: column;
   width: fit-content;
-  background-color: var(--dark-1);
-  color: var(--color-light);
+  background-color: var(--dark-main);
+  color: var(--light-main);
   border-radius: 16px;
   padding: 10px 15px;
   margin-bottom: 18px;
@@ -179,7 +179,7 @@ body {
   flex-direction: column;
   width: 30%;
   background-color: var(--light-3);
-  color: var(--color-light);
+  color: var(--light-main);
   border: 1px solid rgba(44, 54, 57, 0.16);
   border-radius: 16px;
   padding: 10px 15px;
@@ -247,7 +247,7 @@ body {
 }
 
 .movie-cards-compact div:last-child {
-  color: var(--color-light);
+  color: var(--light-main);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -396,7 +396,7 @@ form {
 
 .movie-filters > div:first-child {
   flex: 1;
-  background-color: var(--color-light);
+  background-color: var(--light-main);
   padding: 20px;
   border-radius: 16px;
 
@@ -449,7 +449,7 @@ form {
   align-items: center;
   width: 38px;
   aspect-ratio: 1/1;
-  color: var(--color-light);
+  color: var(--light-main);
   background-color: rgba(220, 215, 201, 0.07);
   border: 1px solid rgba(220, 215, 201, 0.24);
   border-radius: 100px;
@@ -459,7 +459,7 @@ form {
 
 .pagination .pagination-active {
   background-color: var(--brown-2);
-  color: var(--dark-1);
+  color: var(--dark-main);
 }
 
 .pagination .pagination-elipse {
@@ -533,47 +533,47 @@ form .promo-offer {
 /* =================================================== */
 /* =================================================== */
 
-.seat-order-menu {
+.seat-selection {
   display: grid;
   width: 100%;
   gap: 20px;
   grid-template-columns: 3fr 1fr;
 }
 
-.seat-order-info .movie-poster {
+.movie-poster {
   width: 86px;
   aspect-ratio: 86 / 128;
   border-radius: 14px;
   border: 1px solid rgba(44, 54, 57, 0.16);
 }
 
-.seat-order-info .movie-description {
+.movie-description {
   display: flex;
   flex-direction: column;
   gap: 6px;
 }
 
-.seat-order-info .movie-poster img {
+.movie-poster img {
   top: 1px;
   left: 1px;
   object-fit: contain;
   border-radius: 14px;
 }
 
-.seat-order-info {
+.seat-selection > div:first-child {
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
 
-.seat-order-info .card-light {
+.ticket-picker.card.bg-light-main {
   position: relative;
   display: flex;
   align-items: center;
   gap: 18px;
 }
 
-.seat-order-info .card-dark {
+.ticket-picker.card.bg-dark-main {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -581,7 +581,7 @@ form .promo-offer {
   padding: 36px 140px;
 }
 
-.seat-order-info .card-dark > div:nth-child(1) {
+.ticket-picker.card.bg-dark-main > div:nth-child(1) {
   display: flex;
   align-items: center;
   gap: 16px;
@@ -594,7 +594,7 @@ form .promo-offer {
   vertical-align: middle;
 }
 
-.seat-order-info .card-dark > div:nth-child(2) {
+.ticket-picker.card.bg-dark-main > div:nth-child(2) {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -605,7 +605,7 @@ form .promo-offer {
 
   p {
     font-family: var(--font-body);
-    color: var(--dark-1);
+    color: var(--dark-main);
     font-weight: 700;
     font-size: 10px;
     line-height: 16px;
@@ -615,7 +615,7 @@ form .promo-offer {
   }
 }
 
-.seat-order-info .card-dark > p:last-child {
+.ticket-picker.card.bg-dark-main > p:last-child {
   color: rgba(157, 165, 160, 1);
   font-family: var(--font-body);
   font-weight: 500;
@@ -683,7 +683,7 @@ form .promo-offer {
   border: 1px dashed rgba(220, 215, 201, 0.18);
 }
 
-.seat-order-info h1 {
+.movie-description h1 {
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 26.4px;
@@ -692,7 +692,7 @@ form .promo-offer {
   vertical-align: middle;
 }
 
-.seat-order-info .card-light p {
+.ticket-picker.card.bg-light-main p {
   color: var(--color-mute);
   font-weight: 500;
   font-size: 13.4px;
@@ -704,23 +704,15 @@ form .promo-offer {
   gap: 8px;
 }
 
-.seat-order-info .btn-md {
+.ticket-picker.card.bg-light-main > button:first-child {
   border: 1px solid rgba(44, 54, 57, 0.24);
   position: absolute;
   top: 20px;
   right: 20px;
 }
 
-.card-light {
+.card {
   flex: 1;
-  background-color: var(--color-light);
-  padding: 20px;
-  border-radius: 20px;
-}
-
-.card-dark {
-  flex: 1;
-  background-color: var(--dark-1);
   padding: 20px;
   border-radius: 20px;
 }
@@ -777,4 +769,50 @@ form .promo-offer {
   padding: 13px 0;
   border-top: 1px dashed rgba(44, 54, 57, 0.32);
   border-bottom: 1px solid rgba(44, 54, 57, 0.32);
+}
+
+/* Large */
+@media (width < 1024px) {
+  main {
+    font-family: var(--font-display);
+    padding: 18px 20px;
+    gap: 40px;
+    padding-bottom: 32px;
+  }
+
+  .card {
+    padding: 12px;
+    border-radius: 12px;
+  }
+
+  .seat-selection {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .seat-selection > div:first-child {
+    gap: 12px;
+  }
+
+  .ticket-picker.card.bg-dark-main {
+    gap: 18px;
+    padding: 20px 72px;
+  }
+}
+
+/* Medium */
+@media (width < 768px) {
+  .seat-selection {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    width: 92%;
+  }
+}
+
+/* Small */
+@media (width < 640px) {
+  .ticket-picker.card.bg-dark-main {
+    gap: 8px;
+    padding: 12px;
+  }
 }

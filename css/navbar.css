@@ -23,7 +23,7 @@ nav .nav-menu {
   gap: 10px;
   align-items: center;
   text-decoration: none;
-  color: var(--color-light);
+  color: var(--light-main);
   font-weight: 800;
   font-size: 23px;
 }

@@ -9,10 +9,17 @@ main {
   padding-bottom: 62px;
 }
 
+main > section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
 main > section > h2 {
   font-size: 38px;
   line-height: 43px;
-  color: var(--color-light);
+  color: var(--light-main);
   letter-spacing: 0.2px;
 }
 
