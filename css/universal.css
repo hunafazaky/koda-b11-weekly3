@@ -11,6 +11,55 @@
   font-size: 16px;
 }
 
+.btn-user {
+  cursor: pointer;
+  height: 44px;
+  padding: 5px 6px;
+  background-color: rgba(220, 215, 201, 0.06);
+  border: 1px solid rgba(220, 215, 201, 0.16);
+  border-radius: 44px;
+  font-family: var(--font-body);
+
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.btn-user > div:first-child {
+  width: 34px;
+  aspect-ratio: 1/1;
+  background-color: rgba(162, 123, 92, 1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 16px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.btn-user > div:nth-child(2) {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  vertical-align: middle;
+
+  span:first-child {
+    font-size: 13px;
+    line-height: 16.13px;
+    letter-spacing: 0%;
+  }
+  span:last-child {
+    font-size: 10px;
+    line-height: 10.24px;
+    letter-spacing: 0.82px;
+  }
+}
+
 .btn-xl {
   cursor: pointer;
   height: 40px;
@@ -94,6 +143,10 @@
 
 .text-color-light {
   color: var(--color-light);
+}
+
+.text-light-1 {
+  color: var(--light-1);
 }
 
 .text-color-main-bold {

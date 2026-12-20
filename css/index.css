@@ -540,14 +540,20 @@ form .promo-offer {
   grid-template-columns: 3fr 1fr;
 }
 
-.seat-order-menu .movie-poster {
+.seat-order-info .movie-poster {
   width: 86px;
   aspect-ratio: 86 / 128;
   border-radius: 14px;
   border: 1px solid rgba(44, 54, 57, 0.16);
 }
 
-.seat-order-menu .movie-poster img {
+.seat-order-info .movie-description {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.seat-order-info .movie-poster img {
   top: 1px;
   left: 1px;
   object-fit: contain;
@@ -618,6 +624,7 @@ form .promo-offer {
   letter-spacing: 0%;
   text-align: center;
   vertical-align: middle;
+  padding-left: 20px;
 }
 
 .seat-layout {
