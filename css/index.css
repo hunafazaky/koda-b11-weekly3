@@ -16,12 +16,17 @@ body {
 }
 
 .flex-between {
+  width: 100%;
   display: flex;
   justify-content: space-between;
 }
 
 .flex-align-end {
   align-items: end;
+}
+
+.flex-align-center {
+  align-items: center;
 }
 
 .card-box-light {
@@ -875,9 +880,58 @@ form .promo-offer {
   padding-top: 6px;
 }
 
+.icon-tag-light::before {
+  content: url(/assets/icons/tag-light.svg);
+  padding-top: 6px;
+}
+
 .icon-tag::before {
   content: url(/assets/icons/tag.svg);
-  padding-top: 6px;
+  position: relative;
+  top: 3px;
+  left: 3px;
+}
+
+.icon-tag-xs::before {
+  position: relative;
+  top: 2px;
+  margin-right: 4px;
+  content: url(/assets/icons/tag-xs.svg);
+}
+
+.icon-calendar-xs::before {
+  position: relative;
+  top: 2px;
+  margin-right: 4px;
+  content: url(/assets/icons/calendar-xs.svg);
+}
+
+.icon-tv-xs::before {
+  position: relative;
+  top: 2px;
+  margin-right: 4px;
+  content: url(/assets/icons/tv-xs.svg);
+}
+
+.icon-card-xs::before {
+  position: relative;
+  top: 2px;
+  margin-right: 4px;
+  content: url(/assets/icons/card-xs.svg);
+}
+
+.icon-seat-xs::before {
+  position: relative;
+  top: 2px;
+  margin-right: 4px;
+  content: url(/assets/icons/seat-xs.svg);
+}
+
+.icon-clock-xs::before {
+  position: relative;
+  top: 2px;
+  margin-right: 4px;
+  content: url(/assets/icons/clock-xs.svg);
 }
 
 .icon-calendar-sm::before {
@@ -895,7 +949,19 @@ form .promo-offer {
   content: url(/assets/icons/arrow-left-md.svg);
   position: relative;
   top: 4px;
-  /* margin-right: 4px; */
+}
+
+.icon-arrow-left-light::before {
+  content: url(/assets/icons/arrow-left-light.svg);
+  position: relative;
+  top: 4px;
+}
+
+.icon-print::before {
+  content: url(/assets/icons/print.svg);
+  position: relative;
+  top: 2px;
+  left: 2px;
 }
 
 .icon-clock-sm::before {
@@ -989,6 +1055,138 @@ form .promo-offer {
   padding: 5px 10px;
 }
 
+.payment-receipt {
+  display: flex;
+  justify-self: center;
+  align-self: center;
+  width: 50%;
+}
+
+.payment-receipt .text-mono {
+  margin-bottom: 16px;
+}
+
+.payment-receipt .card {
+  width: 100%;
+  padding: 18px 22px;
+}
+
+.payment-receipt .card.bg-green-light {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(220, 215, 201, 0.16);
+  corner-bottom-left-shape: scoop;
+  corner-bottom-right-shape: scoop;
+}
+
+.payment-receipt .card.bg-light-main {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+  border-top: 2px dashed rgba(44, 54, 57, 0.35);
+  corner-top-left-shape: scoop;
+  corner-top-right-shape: scoop;
+
+  .icon-tag-sm {
+    color: var(--color-mute);
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 10px;
+    line-height: 16px;
+    letter-spacing: 0.96px;
+    text-transform: uppercase;
+  }
+}
+
+.payment-receipt .check-icon {
+  padding: 20px;
+  background-color: var(--brown-2);
+  border-radius: 50%;
+}
+
+.payment-receipt .barcode {
+  width: 100%;
+  padding-top: 16px;
+  padding-bottom: 8px;
+}
+
+.receipt-info {
+  display: grid;
+  row-gap: 16px;
+  column-gap: 62px;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  grid-auto-flow: column;
+}
+
+.receipt-total {
+  height: 40px;
+  border-top: 1px dashed rgba(44, 54, 57, 0.28);
+}
+
+.receipt-actions {
+  margin-top: 22px;
+  display: flex;
+  gap: 10px;
+}
+
+.payment-receipt h1,
+h2 {
+  color: var(--light-main);
+  font-weight: 700;
+  vertical-align: middle;
+}
+
+.text-d36-light {
+  font-family: var(--font-display);
+  font-size: 36px;
+  color: var(--light-main);
+}
+
+.payment-receipt h2 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 24px;
+  letter-spacing: 0.1px;
+}
+
+.text-b16 {
+  font-family: var(--font-body);
+  font-size: 16px;
+  color: var(--light-1);
+}
+
+.text-center {
+  width: 100%;
+  text-align: center;
+}
+
+.payment-receipt p.date {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0.95px;
+  text-transform: uppercase;
+  text-align: start;
+}
+
+.payment-receipt div.confirmed-pill {
+  background-color: var(--light-2);
+  padding: 3px 10px;
+  border-radius: 50px;
+
+  color: var(--green-1);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 14px;
+  letter-spacing: 0.35px;
+  vertical-align: middle;
+}
+
 /* Large */
 @media (width < 1024px) {
   main {
@@ -1021,6 +1219,10 @@ form .promo-offer {
   footer {
     padding: 20px;
   }
+
+  .payment-receipt {
+    width: 70%;
+  }
 }
 
 /* Medium */
@@ -1042,6 +1244,10 @@ form .promo-offer {
     gap: 20px;
     padding-bottom: 20px;
   }
+
+  .payment-receipt {
+    width: 90%;
+  }
 }
 
 /* Small */
@@ -1049,6 +1255,10 @@ form .promo-offer {
   .ticket-picker.card.bg-dark-main {
     gap: 8px;
     padding: 12px;
+  }
+
+  .payment-receipt {
+    width: 100%;
   }
 }
 
