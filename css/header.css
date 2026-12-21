@@ -27,12 +27,12 @@ header.home .header-navigation {
   gap: 12px;
 }
 
-header.home .header-minicard-box {
+.header-minicard-box {
   display: flex;
   gap: 12px;
 }
 
-header.home .header-minicard-box div {
+.header-minicard-box div {
   display: flex;
   flex-direction: column;
   background-color: rgba(220, 215, 201, 0.06);
@@ -41,13 +41,13 @@ header.home .header-minicard-box div {
   border-radius: 14px;
 }
 
-header.home .header-minicard-box span {
+.header-minicard-box span {
   font-size: 24px;
   color: var(--brown-3);
   font-weight: 700;
 }
 
-header.home .header-minicard-box p {
+.header-minicard-box p {
   font-size: 12px;
   color: var(--light-1);
   font-weight: 500;
@@ -154,4 +154,46 @@ header.detail p {
 header.detail .action {
   display: flex;
   gap: 10px;
+}
+
+@media (width < 1024px) {
+  header.home {
+    padding: 12px;
+  }
+
+  header.home > div:nth-child(2) img {
+    width: 100%;
+  }
+
+  header.home > div:nth-child(2) {
+    flex: 0.9;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    padding-top: 60px;
+  }
+
+  header.home h1 {
+    font-size: 42px;
+  }
+
+  header.home .header-caption {
+    font-size: 14px;
+  }
+}
+
+@media (width < 768px) {
+  header.home > div:nth-child(2) {
+    position: absolute;
+    left: 0;
+    right: 0;
+    z-index: -1;
+    bottom: 25%;
+  }
+
+  .header-minicard-box,
+  .header-minicard-box div {
+    width: 100%;
+    justify-content: stretch;
+  }
 }

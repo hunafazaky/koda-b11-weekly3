@@ -880,6 +880,16 @@ form .promo-offer {
   padding-top: 6px;
 }
 
+.icon-login::before {
+  content: url(/assets/icons/login.svg);
+  padding-top: 6px;
+}
+
+.icon-signup::before {
+  content: url(/assets/icons/signup.svg);
+  padding-top: 4px;
+}
+
 .icon-tag-light::before {
   content: url(/assets/icons/tag-light.svg);
   padding-top: 6px;
