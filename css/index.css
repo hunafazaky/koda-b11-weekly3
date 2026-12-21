@@ -932,6 +932,13 @@ form .promo-offer {
   content: url(/assets/icons/tv-xs.svg);
 }
 
+.icon-percent-xs::before {
+  position: relative;
+  top: 2px;
+  margin-right: 4px;
+  content: url(/assets/icons/percent.svg);
+}
+
 .icon-card-xs::before {
   position: relative;
   top: 2px;
@@ -1196,20 +1203,6 @@ h2 {
   letter-spacing: 0.95px;
   text-transform: uppercase;
   text-align: start;
-}
-
-.payment-receipt div.confirmed-pill {
-  background-color: var(--light-2);
-  padding: 3px 10px;
-  border-radius: 50px;
-
-  color: var(--green-1);
-  font-family: var(--font-body);
-  font-weight: 700;
-  font-size: 12px;
-  line-height: 14px;
-  letter-spacing: 0.35px;
-  vertical-align: middle;
 }
 
 form.payment-option {
