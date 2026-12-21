@@ -17,6 +17,30 @@
   margin-top: 2px;
 }
 
+.user-tickets-header .filter-tickets {
+  display: flex;
+  gap: 0;
+}
+
+.user-tickets-header .filter-tickets > button {
+  border: 1px solid rgba(220, 215, 201, 0.22);
+  height: 36px;
+  padding: 8px 16px;
+}
+
+.user-tickets-header .filter-tickets > button:nth-child(1) {
+  border-radius: 50px 0 0 50px;
+}
+
+.user-tickets-header .filter-tickets > button:nth-child(2) {
+  background-color: rgba(220, 215, 201, 0.07);
+}
+
+.user-tickets-header .filter-tickets > button:nth-child(3) {
+  background-color: rgba(220, 215, 201, 0.07);
+  border-radius: 0 50px 50px 0;
+}
+
 .user-tickets-main {
   width: 100%;
 }
