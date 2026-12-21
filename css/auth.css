@@ -8,16 +8,16 @@
   border: 1px solid rgba(162, 123, 92, 0.44);
 }
 
-.login-container {
+.auth-container {
   display: flex;
   flex-direction: row;
+  align-items: stretch;
   justify-self: center;
   align-self: center;
-  height: 480px;
   width: 100%;
 }
 
-.login-container .welcome-btn {
+.auth-container .welcome-btn {
   display: flex;
   width: fit-content;
   gap: 8px;
@@ -26,39 +26,42 @@
   align-items: center;
 }
 
-.login-container .welcome-btn img {
+.auth-container .welcome-btn img {
   width: 13px;
 }
 
-.login-container .card {
+.auth-container .card {
   border-radius: 0;
-  height: 100%;
+  /* height: ; */
   padding: 40px;
 }
 
-.login-container .card.bg-green-light {
+.auth-container .card.bg-green-light {
   border-radius: 28px 0 0 28px;
   border-left: 8px solid var(--brown-2);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
-.login-container .card.bg-light-main {
+.auth-container .card.bg-light-main {
   border-radius: 0 28px 28px 0;
 }
 
-.login-container .login-promise {
+.auth-container .login-promise {
   display: flex;
   flex-direction: column;
   align-items: start;
   gap: 10px;
 }
 
-.login-container .login-promise > div {
+.auth-container .login-promise > div {
   display: flex;
   gap: 10px;
   align-items: center;
 }
 
-.login-container .icon-box {
+.auth-container .icon-box {
   width: 30px;
   height: 30px;
   display: flex;
@@ -73,13 +76,15 @@
 
 img[alt="movie-ticket"] {
   margin: 24px 0;
+  width: 360px;
+  height: auto;
 }
 
-.login-container form {
+.auth-container form {
   margin: 20px 0;
 }
 
-.login-container form label {
+.auth-container form label {
   font-family: var(--font-body);
   font-weight: 600;
   font-size: 13px;
@@ -87,7 +92,7 @@ img[alt="movie-ticket"] {
   color: var(--color-main-bold);
 }
 
-.login-container .btn-login {
+.auth-container .btn-login {
   height: 44px;
   border: 1px solid black;
   border-radius: 50px;
@@ -96,8 +101,16 @@ img[alt="movie-ticket"] {
   margin-top: 20px;
 }
 
-.login-container .goto-sign-up {
+.auth-container .goto-sign-up {
   text-decoration: underline;
+}
+
+img[alt="show-password-icon"] {
+  width: 14px;
+  position: relative;
+  bottom: 34px;
+  left: 94%;
+  cursor: pointer;
 }
 
 /* 
@@ -107,28 +120,28 @@ MEDIA QUERY
 */
 
 @media (width < 1024px) {
-  .login-container .card {
+  .auth-container .card {
     padding: 18px;
   }
 }
 
 @media (width < 768px) {
-  .login-container {
+  .auth-container {
     flex-direction: column;
     height: auto;
   }
 
-  .login-container .card {
+  .auth-container .card {
     width: 100%;
   }
 
-  .login-container .card.bg-green-light {
+  .auth-container .card.bg-green-light {
     border-radius: 28px 28px 0 0;
     border-left: none;
     border-top: 8px solid var(--brown-2);
   }
 
-  .login-container .card.bg-light-main {
+  .auth-container .card.bg-light-main {
     border-radius: 0 0 28px 28px;
   }
 }

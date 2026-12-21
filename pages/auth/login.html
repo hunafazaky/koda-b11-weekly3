@@ -20,7 +20,7 @@
     </div>
   </nav>
   <main>
-    <section class="login-container">
+    <section class="auth-container">
       <div class="card bg-green-light">
         <div class="welcome-btn text-body fw-600 size-12 text-brown-3 uppercase btn-sm bg-blur-2">
           <img src="/assets/icons/film.svg" alt="film-icon">
@@ -59,11 +59,11 @@
         <form action="/index.html">
           <div>
             <label for="email">Email address</label>
-            <input type="email" name="email" id="email">
+            <input type="email" name="email" id="email" placeholder="you@example.com">
           </div>
           <div>
             <label for="password">Password</label>
-            <input type="password" name="password" id="password">
+            <input type="password" name="password" id="password" placeholder="Your password">
           </div>
           <div>
             <button class="btn btn-login text-body fw-600 size-16" type="submit">Log in</button>
@@ -71,7 +71,7 @@
         </form>
         <p class="text-body size-14 text-mute text-center">
           New to CinePop?
-          <a href="" class="goto-sign-up fw-700 text-brown-5">Create a free account</a>
+          <a href="/pages/auth/register.html" class="goto-sign-up fw-700 text-brown-5">Create a free account</a>
         </p>
       </div>
     </section>

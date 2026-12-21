@@ -20,17 +20,18 @@
     </div>
   </nav>
   <main>
-    <section class="login-container">
+    <section class="auth-container">
       <div class="card bg-green-light">
-        <div class="welcome-btn text-body fw-600 size-12 text-brown-3 uppercase btn-sm bg-blur-2">
-          <img src="/assets/icons/film.svg" alt="film-icon">
-          <p>Welcome back</p>
+        <div>
+          <div class="welcome-btn text-body fw-600 size-12 text-brown-3 uppercase btn-sm bg-blur-2">
+            <img src="/assets/icons/film.svg" alt="film-icon">
+            <p>Join Cinepop</p>
+          </div>
+          <p class="text-display fw-700 size-38 text-light-main">Join the front row.</p>
+          <p class="text-body size-14 text-light-1">Create a free account and turn every movie night into a two-click
+            ritual.</p>
         </div>
-        <p class="text-display fw-700 size-38 text-light-main">Your seat is still warm.</p>
-        <p class="text-body size-14 text-light-1">Log in to grab tickets, pick your favorite spot, and keep every show
-          in
-          one place.</p>
-        <img src="/assets/images/movie-ticket.png" alt="movie-ticket">
+        <img src="/assets/images/movie-ticket-b2.png" alt="movie-ticket">
         <div class="login-promise">
           <div>
             <div class="icon-box">
@@ -53,25 +54,35 @@
         </div>
       </div>
       <div class="card bg-light-main">
-        <p class="text-body fw-700 size-10 text-brown-5 uppercase">Member access</p>
-        <p class="text-display fw-700 size-34 text-color-main-bold">Log in</p>
-        <p class="text-body size-14 text-mute">Good to see you again. Enter your details to continue.</p>
+        <p class="text-body fw-700 size-10 text-brown-5 uppercase">New membership</p>
+        <p class="text-display fw-700 size-34 text-color-main-bold">Create your account</p>
+        <p class="text-body size-14 text-mute">It takes less than a minute. No credit card needed.</p>
         <form action="/index.html">
           <div>
+            <label for="text">Full Name</label>
+            <input type="full-name" name="full-name" id="full-name" placeholder="e.g. Maya Putri">
+          </div>
+          <div>
             <label for="email">Email address</label>
-            <input type="email" name="email" id="email">
+            <input type="email" name="email" id="email" placeholder="you@example.com">
           </div>
           <div>
             <label for="password">Password</label>
-            <input type="password" name="password" id="password">
+            <input type="password" name="password" id="password" placeholder="At least 6 characters">
+            <img src="/assets/icons/password-eye.svg" alt="show-password-icon">
+            <p class="input-note text-body size-12 text-mute">Use at least 6 characters.</p>
           </div>
           <div>
-            <button class="btn-login" type="submit">Log in</button>
+            <label for="password-confirm">Password</label>
+            <input type="password" name="password" id="password-confirm" placeholder="Repeat your password">
+          </div>
+          <div>
+            <button class="btn btn-login text-body fw-600 size-16" type="submit">Create account</button>
           </div>
         </form>
         <p class="text-body size-14 text-mute text-center">
-          New to CinePop?
-          <a href="" class="goto-sign-up fw-700 text-brown-5">Create a free account</a>
+          Already have an account?
+          <a href="/pages/auth/login.html" class="goto-sign-up fw-700 text-brown-5">Log in instead</a>
         </p>
       </div>
     </section>
