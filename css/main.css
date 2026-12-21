@@ -38,6 +38,10 @@ main > section > p {
   .movie-gallery.repeat-4 {
     grid-template-columns: repeat(3, 1fr);
   }
+
+  .movie-gallery.repeat-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 @media (width < 768px) {
@@ -48,6 +52,10 @@ main > section > p {
 
   .movie-gallery.repeat-4 {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .movie-gallery.repeat-3 {
+    grid-template-columns: 1fr;
   }
 }
 

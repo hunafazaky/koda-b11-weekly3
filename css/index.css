@@ -446,6 +446,13 @@ form {
 
 /* Pagination */
 .pagination {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 1fr 3fr;
+  margin: 28px 0;
+}
+
+.pagination div {
   grid-column: 2 / 4;
   display: flex;
   gap: 8px;
@@ -1307,6 +1314,14 @@ MEDIA QUERY
   .payment-receipt {
     width: 70%;
   }
+
+  .pagination {
+    grid-template-columns: 1fr 2fr;
+  }
+
+  .pagination div {
+    grid-column: 2/3;
+  }
 }
 
 /* Medium */
@@ -1332,6 +1347,14 @@ MEDIA QUERY
   .payment-receipt {
     width: 90%;
   }
+
+  .pagination {
+    grid-template-columns: 1fr 2fr;
+  }
+
+  .pagination div {
+    grid-column: 2;
+  }
 }
 
 /* Small */
@@ -1343,5 +1366,20 @@ MEDIA QUERY
 
   .payment-receipt {
     width: 100%;
+  }
+
+  .movies-browser {
+    display: grid;
+    width: 100%;
+    gap: 20px;
+    grid-template-columns: 1fr;
+  }
+
+  .pagination {
+    grid-template-columns: 1fr;
+  }
+
+  .pagination div {
+    grid-column: 1;
   }
 }
