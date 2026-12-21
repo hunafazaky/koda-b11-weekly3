@@ -76,7 +76,13 @@ header.home > div:nth-child(2) img {
   width: 92%;
 }
 
-header.detail > div {
+.header-detail {
+  background-color: var(--color-main);
+  padding: 30px 42px;
+  display: flex;
+}
+
+.header-detail > div {
   padding: 36px;
   width: 100%;
   background-color: var(--dark-main);
@@ -87,22 +93,33 @@ header.detail > div {
   gap: 36px;
 }
 
-header.detail .movie-poster {
+.header-detail > div > div {
+  width: 280px;
+}
+
+.header-detail > div > article {
+  flex: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 70%;
+}
+
+.header-detail .movie-poster {
   position: relative;
 }
 
-header.detail img {
-  max-width: 280px;
+.header-detail img {
   object-fit: contain;
   border-radius: 20px;
 }
 
-header.detail article {
+.header-detail article {
   flex: auto;
   font-family: var(--font-body);
 }
 
-header.detail article > span {
+.header-detail article > span {
   color: var(--brown-3);
   font-weight: 600;
   font-size: 13px;
@@ -112,12 +129,12 @@ header.detail article > span {
   margin-bottom: 14px;
 }
 
-header.detail .btn-xs {
+.header-detail .btn-xs {
   border: 1px solid color-mix(in srgb, var(--light-main), transparent 80%);
   margin-bottom: 12px;
 }
 
-header.detail h1 {
+.header-detail h1 {
   font-family: var(--font-display);
   color: var(--light-main);
   font-weight: 700;
@@ -127,7 +144,7 @@ header.detail h1 {
   margin-bottom: 14px;
 }
 
-header.detail .info {
+.header-detail .info {
   margin-bottom: 18px;
   span {
     color: var(--light-main);
@@ -142,7 +159,7 @@ header.detail .info {
   }
 }
 
-header.detail p {
+.header-detail p {
   color: var(--light-1);
   font-size: 16px;
   line-height: 26px;
@@ -151,7 +168,7 @@ header.detail p {
   padding-right: 10%;
 }
 
-header.detail .action {
+.header-detail .action {
   display: flex;
   gap: 10px;
 }
