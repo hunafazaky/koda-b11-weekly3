@@ -1193,6 +1193,74 @@ h2 {
   vertical-align: middle;
 }
 
+form.payment-option {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-bottom: 16px;
+}
+
+form.payment-option > div:has(input:checked) {
+  background-color: var(--brown-3);
+  border-color: rgba(111, 82, 58, 1);
+}
+
+form.payment-option > div {
+  display: flex;
+  flex-direction: row;
+  background: var(--light-3);
+  border: 1px solid rgba(44, 54, 57, 0.22);
+  border-radius: 14px;
+  padding: 14px;
+
+  label {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+
+  label > div:first-child {
+    width: 38px;
+    aspect-ratio: 1/1;
+    background-color: var(--light-main);
+    justify-content: center;
+    align-items: center;
+  }
+
+  label > div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  label > div:last-child > p {
+    font-family: var(--font-body);
+    color: var(--color-main-bold);
+    letter-spacing: 0%;
+    vertical-align: middle;
+  }
+
+  label > div:last-child > p:first-child {
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 18px;
+  }
+
+  label > div:last-child > p:last-child {
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  input[type="radio"] {
+    accent-color: rgba(111, 82, 58, 1);
+  }
+}
+
+/* 
+
+MEDIA QUERY
+
+*/
+
 /* Large */
 @media (width < 1024px) {
   main {
@@ -1265,67 +1333,5 @@ h2 {
 
   .payment-receipt {
     width: 100%;
-  }
-}
-
-form.payment-option {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  margin-bottom: 16px;
-}
-
-form.payment-option > div:has(input:checked) {
-  background-color: var(--brown-3);
-  border-color: rgba(111, 82, 58, 1);
-}
-
-form.payment-option > div {
-  display: flex;
-  flex-direction: row;
-  background: var(--light-3);
-  border: 1px solid rgba(44, 54, 57, 0.22);
-  border-radius: 14px;
-  padding: 14px;
-
-  label {
-    display: flex;
-    gap: 12px;
-    align-items: center;
-  }
-
-  label > div:first-child {
-    width: 38px;
-    aspect-ratio: 1/1;
-    background-color: var(--light-main);
-    justify-content: center;
-    align-items: center;
-  }
-
-  label > div:last-child {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-  }
-
-  label > div:last-child > p {
-    font-family: var(--font-body);
-    color: var(--color-main-bold);
-    letter-spacing: 0%;
-    vertical-align: middle;
-  }
-
-  label > div:last-child > p:first-child {
-    font-weight: 700;
-    font-size: 15px;
-    line-height: 18px;
-  }
-
-  label > div:last-child > p:last-child {
-    font-size: 12px;
-    line-height: 16px;
-  }
-
-  input[type="radio"] {
-    accent-color: rgba(111, 82, 58, 1);
   }
 }

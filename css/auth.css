@@ -33,18 +33,16 @@
 .login-container .card {
   border-radius: 0;
   height: 100%;
-  padding: 18px 22px;
+  padding: 40px;
 }
 
 .login-container .card.bg-green-light {
   border-radius: 28px 0 0 28px;
   border-left: 8px solid var(--brown-2);
-  padding: 40px;
 }
 
 .login-container .card.bg-light-main {
   border-radius: 0 28px 28px 0;
-  padding: 40px;
 }
 
 .login-container .login-promise {
@@ -100,4 +98,37 @@ img[alt="movie-ticket"] {
 
 .login-container .goto-sign-up {
   text-decoration: underline;
+}
+
+/* 
+
+MEDIA QUERY
+
+*/
+
+@media (width < 1024px) {
+  .login-container .card {
+    padding: 18px;
+  }
+}
+
+@media (width < 768px) {
+  .login-container {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .login-container .card {
+    width: 100%;
+  }
+
+  .login-container .card.bg-green-light {
+    border-radius: 28px 28px 0 0;
+    border-left: none;
+    border-top: 8px solid var(--brown-2);
+  }
+
+  .login-container .card.bg-light-main {
+    border-radius: 0 0 28px 28px;
+  }
 }

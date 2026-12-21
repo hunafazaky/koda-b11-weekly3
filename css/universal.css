@@ -1,3 +1,10 @@
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
 .btn-lg {
   cursor: pointer;
   height: 50px;
