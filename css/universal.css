@@ -200,6 +200,10 @@
   color: var(--brown-3);
 }
 
+.text-brown-5 {
+  color: var(--brown-5);
+}
+
 .text-green-1 {
   color: var(--green-1);
   font-weight: 700;
@@ -261,8 +265,16 @@
   font-family: var(--font-mono);
 }
 
+.size-38 {
+  font-size: 38px;
+}
+
 .size-36 {
   font-size: 36px;
+}
+
+.size-34 {
+  font-size: 34px;
 }
 
 .size-22 {
