@@ -957,6 +957,12 @@ form .promo-offer {
   top: 4px;
 }
 
+.icon-arrow-left-light-md::before {
+  content: url(/assets/icons/arrow-left-light-md.svg);
+  position: relative;
+  top: 2px;
+}
+
 .icon-print::before {
   content: url(/assets/icons/print.svg);
   position: relative;
