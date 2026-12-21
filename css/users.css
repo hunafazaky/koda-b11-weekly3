@@ -134,3 +134,34 @@
     align-items: start;
   }
 }
+
+.profile-popup {
+  background: var(--dark-main);
+  height: 84px;
+  width: 210px;
+  position: absolute;
+  top: 66px;
+  right: 42px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 0 16px;
+
+  border-radius: 14px;
+  border: 1px solid rgba(220, 215, 201, 0.16);
+  box-shadow: 0 8px 20px 0 rgba(32, 40, 42, 0.22);
+}
+
+.icon-profile::before {
+  content: url(/assets/icons/profile-popup-profile.svg);
+  position: relative;
+  top: 3px;
+  margin-right: 8px;
+}
+
+.icon-logout::before {
+  content: url(/assets/icons/profile-popup-logout.svg);
+  position: relative;
+  top: 3px;
+  margin-right: 8px;
+}
