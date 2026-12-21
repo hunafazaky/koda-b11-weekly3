@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/index.css">
+  <link rel="stylesheet" href="/css/users.css">
+  <title>CinePop</title>
+</head>
+
+<body>
+  <nav>
+    <a href="/index.html" class="brand-logo">
+      <img src="/assets/icons/logo-header.svg" alt="logo">
+      <span>CinePop</span>
+    </a>
+    <div class="nav-menu">
+      <a href="/index.html" class="btn-xl text-light-1">Now Showing</a>
+      <a href="/pages/movies/browse.html" class="btn-xl text-light-1 icon-search">Search movies</a>
+      <a href="/pages/users/tickets.html" class="btn-xl bg-brown-1 icon-tag-light">My Tickets</a>
+      <a href="/pages/users/nav-profile-popup.html" class="btn-user">
+        <div class="text-color-main-bold">B</div>
+        <div>
+          <span class="text-light-main">Bruce</span>
+          <span class="text-brown-3">CUSTOMER</span>
+        </div>
+        <div class="text-light-1">
+          <img src="/assets/icons/point-down.svg" alt="icon">
+        </div>
+      </a>
+    </div>
+  </nav>
+  <div class="ticket-popup">
+    <div>
+      <div class="popup-header card bg-light-main">
+        <p class="text-display fw-700 size-20 text-color-main-bold icon-tag">Your ticket</p>
+        <a href="/pages/users/tickets.html" class="btn exit-popup bg-brown-4">
+          <img src="/assets/icons/cross.svg" alt="close">
+        </a>
+      </div>
+      <div class="popup-main card bg-light-main">
+        <div class="payment-receipt">
+          <div class="card bg-green-light">
+            <div>
+              <p class="text-display text-light-main size-22 fw-700">Avengers: Doomsday</p>
+              <p class="text-body text-light-main size-12 fw-500">Tue, 22 Dec · 12:30</p>
+            </div>
+            <div class="confirmed-pill icon-circle-check">Confirmed</div>
+          </div>
+          <div class="card bg-light-main">
+            <p class="text-body text-mute size-10 fw-600 uppercase icon-tag-xs">Booking code</p>
+            <p class="text-mono fw-700 size-22 text-color-main-bold">CP-DNKMN9</p>
+            <div class="receipt-info">
+
+              <div>
+                <p class="text-body text-mute size-10 fw-600 uppercase icon-calendar-xs">Date</p>
+                <p class="text-body fw-600 size-16 text-color-main-bold">Tuesday, 22 December 2026</p>
+              </div>
+              <div>
+                <p class="text-body text-mute size-10 fw-600 uppercase icon-tv-xs">Studio</p>
+                <p class="text-body fw-600 size-16 text-color-main-bold">Studio 2 - Velvet Room</p>
+              </div>
+              <div>
+                <p class="text-body text-mute size-10 fw-600 uppercase icon-card-xs">Payment method</p>
+                <p class="text-body fw-600 size-16 text-color-main-bold">Card</p>
+              </div>
+              <div>
+                <p class="text-body text-mute size-10 fw-600 uppercase icon-seat-xs">Seats</p>
+                <div class="seat-selected-list">
+                  <span class="btn-xs bg-color-main-bold text-light-main">D4</span>
+                  <span class="btn-xs bg-color-main-bold text-light-main">D5</span>
+                </div>
+              </div>
+              <div>
+                <p class="text-body text-mute size-10 fw-600 uppercase icon-clock-xs">Showtime</p>
+                <p class="text-body fw-600 size-16 text-color-main-bold">12:30</p>
+              </div>
+              <div>
+                <p class="text-body text-mute size-10 fw-600 uppercase icon-card-xs">Total Paid</p>
+                <p class="text-body fw-600 size-16 text-color-main-bold">Rp 72.000</p>
+              </div>
+            </div>
+            <p class="receipt-total flex-between flex-align-center">
+              <span class="text-body size-14">
+                <span class="fw-600 text-color-main-bold">2 seats × Rp 40.000 ·</span>
+                <span class="fw-700 text-green-1">POPCORN10 - Rp 8.000</span>
+              </span>
+              <span class="text-display fw-900 size-20 text-color-main-bold">Rp 72.000</span>
+            </p>
+            <img class="barcode" src="/assets/images/barcode.png" alt="barcode">
+            <p class="text-body size-12 text-color-mute text-center">Show this code at the door and arrive 10 minutes
+              before
+              showtime.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="popup-footer card bg-light-3">
+        <a class="btn bg-brown-4 text-body fw-600 size-14 text-color-main-bold"
+          href="/pages/users/tickets.html">Close</a>
+        <a class="btn bg-brown-2 text-body fw-600 size-14 text-dark-main" href="">Print ticket</a>
+      </div>
+    </div>
+  </div>
+  <main>
+    <section>
+      <div class="user-tickets-header">
+        <div>
+          <div class="welcome-btn text-body fw-600 size-12 text-brown-3 uppercase btn-sm bg-blur-2">
+            <img src="/assets/icons/tag-login.svg" alt="tag-icon">
+            <p>My Tickets</p>
+          </div>
+          <h1 class="text-display fw-700 size-42 text-light-main">My Tickets</h1>
+          <p class="text-body size-14 text-light-1">Every booking you have made: view the ticket, print it, or cancel an
+            upcoming show.</p>
+        </div>
+        <div class="filter-tickets">
+          <button class="text-body fw-600 size-12 text-dark-main bg-brown-2">All</button>
+          <button class="text-body fw-600 size-12 text-light-1">Confirmed</button>
+          <button class="text-body fw-600 size-12 text-light-1">Cancelled</button>
+        </div>
+      </div>
+      <div class="user-tickets-main">
+        <p class="text-body size-14 text-light-1">4 bookings · 4 confirmed · 0 cancelled · Rp 362.000 spent</p>
+        <div class="ticket-list">
+          <div>
+            <div class="card bg-green-light">
+              <p class="text-mono fw-700 size-14 text-light-main">CP-DNKMN9</p>
+              <div class="confirmed-pill icon-circle-check">Confirmed</div>
+            </div>
+            <div class="card bg-light-main">
+              <h2 class="text-display fw-700 size-20 text-color-main-bold">Avengers: Doomsday</h2>
+              <p class="text-body fw-500 size-14 text-mute icon-calendar-xs">Tue, 22 Dec 2026 · 12:30</p>
+              <p class="text-body fw-500 size-14 text-mute icon-tv-xs">Studio 2 - Velvet Room</p>
+              <p class="text-body fw-500 size-14 text-mute icon-percent-xs">Promo POPCORN10 · saved Rp 8.000</p>
+              <div class="seat-selected-list">
+                <span class="btn-xs bg-color-main-bold text-light-main">D4</span>
+                <span class="btn-xs bg-color-main-bold text-light-main">D5</span>
+              </div>
+              <div class="action">
+                <div>
+                  <p class="text-body fw-600 size-10 text-mute uppercase">total paid</p>
+                  <p class="text-display fw-700 size-18 text-color-main-bold">Rp 72.000</p>
+                </div>
+                <div>
+                  <a class="btn bg-brown-4 text-body fw-600 size-14 text-color-main-bold icon-ticket-view" href="">View
+                    ticket</a>
+                  <a class="btn bg-red-1 text-body fw-600 size-14 text-light-main icon-ticket-cancel" href="">Cancel</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="card bg-green-light">
+              <p class="text-mono fw-700 size-14 text-light-main">CP-86EWNG</p>
+              <div class="confirmed-pill icon-circle-check">Confirmed</div>
+            </div>
+            <div class="card bg-light-main">
+              <h2 class="text-display fw-700 size-20 text-color-main-bold">Project Hail Mary</h2>
+              <p class="text-body fw-500 size-14 text-mute icon-calendar-xs">Tue, 22 Dec 2026 · 19:30</p>
+              <p class="text-body fw-500 size-14 text-mute icon-tv-xs">Studio 2 - Velvet Room</p>
+              <p class="text-body fw-500 size-14 text-mute icon-percent-xs">Promo POPCORN10 · saved Rp 10.000</p>
+              <div class="seat-selected-list">
+                <span class="btn-xs bg-color-main-bold text-light-main">E7</span>
+                <span class="btn-xs bg-color-main-bold text-light-main">E8</span>
+              </div>
+              <div class="action">
+                <div>
+                  <p class="text-body fw-600 size-10 text-mute uppercase">total paid</p>
+                  <p class="text-display fw-700 size-18 text-color-main-bold">Rp 90.000</p>
+                </div>
+                <div>
+                  <a class="btn bg-brown-4 text-body fw-600 size-14 text-color-main-bold icon-ticket-view" href="">View
+                    ticket</a>
+                  <a class="btn bg-red-1 text-body fw-600 size-14 text-light-main icon-ticket-cancel" href="">Cancel</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="card bg-green-light">
+              <p class="text-mono fw-700 size-14 text-light-main">CP-69V36P</p>
+              <div class="confirmed-pill icon-circle-check">Confirmed</div>
+            </div>
+            <div class="card bg-light-main">
+              <h2 class="text-display fw-700 size-20 text-color-main-bold">Dune: Part Three</h2>
+              <p class="text-body fw-500 size-14 text-mute icon-calendar-xs">Tue, 22 Dec 2026 · 16:00</p>
+              <p class="text-body fw-500 size-14 text-mute icon-tv-xs">Studio 2 - Velvet Room</p>
+              <div class="seat-selected-list">
+                <span class="btn-xs bg-color-main-bold text-light-main">B4</span>
+                <span class="btn-xs bg-color-main-bold text-light-main">B5</span>
+                <span class="btn-xs bg-color-main-bold text-light-main">C4</span>
+              </div>
+              <div class="action">
+                <div>
+                  <p class="text-body fw-600 size-10 text-mute uppercase">total paid</p>
+                  <p class="text-display fw-700 size-18 text-color-main-bold">Rp 120.000</p>
+                </div>
+                <div>
+                  <a class="btn bg-brown-4 text-body fw-600 size-14 text-color-main-bold icon-ticket-view" href="">View
+                    ticket</a>
+                  <a class="btn bg-red-1 text-body fw-600 size-14 text-light-main icon-ticket-cancel" href="">Cancel</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="card bg-green-light">
+              <p class="text-mono fw-700 size-14 text-light-main">CP-KDZPUK</p>
+              <div class="confirmed-pill icon-circle-check">Confirmed</div>
+            </div>
+            <div class="card bg-light-main">
+              <h2 class="text-display fw-700 size-20 text-color-main-bold">Avengers: Doomsday</h2>
+              <p class="text-body fw-500 size-14 text-mute icon-calendar-xs">Tue, 22 Dec 2026 · 12:30</p>
+              <p class="text-body fw-500 size-14 text-mute icon-tv-xs">Studio 2 - Velvet Room</p>
+              <div class="seat-selected-list">
+                <span class="btn-xs bg-color-main-bold text-light-main">A5</span>
+                <span class="btn-xs bg-color-main-bold text-light-main">A6</span>
+              </div>
+              <div class="action">
+                <div>
+                  <p class="text-body fw-600 size-10 text-mute uppercase">total paid</p>
+                  <p class="text-display fw-700 size-18 text-color-main-bold">Rp 80.000</p>
+                </div>
+                <div>
+                  <a class="btn bg-brown-4 text-body fw-600 size-14 text-color-main-bold icon-ticket-view" href="">View
+                    ticket</a>
+                  <a class="btn bg-red-1 text-body fw-600 size-14 text-light-main icon-ticket-cancel" href="">Cancel</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="info">
+      <div>
+        <a href="/index.html" class="brand-logo">
+          <img src="/assets/icons/logo-header.svg" alt="logo">
+          <span>CinePop</span>
+        </a>
+        <p>Pick tonight's movie, choose your seat, and walk in <br>
+          with a ticket already in your pocket.</p>
+      </div>
+      <div>
+        <div class="footer-menu">
+          <h4>EXPLORE</h4>
+          <a href="">Now Showing</a>
+          <a href="">Browse all movies</a>
+          <a href="">Log In</a>
+          <a href="">Sign Up</a>
+        </div>
+        <div class="footer-menu">
+          <h4>BOX OFFICE</h4>
+          <a href="">Admin Panel</a>
+          <a href="">Schedules</a>
+        </div>
+      </div>
+    </div>
+    <span class="copyright">
+      @ 2026 CinePop.
+    </span>
+  </footer>
+</body>
+
+</html>
