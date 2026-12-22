@@ -25,7 +25,7 @@
   background-color: rgba(220, 215, 201, 0.06);
   border: 1px solid rgba(220, 215, 201, 0.16);
   border-radius: 44px;
-  font-family: var(--font-body);
+  font-family: var(--font-space);
 
   display: flex;
   gap: 8px;
@@ -147,6 +147,10 @@
   background-color: var(--brown-4);
 }
 
+.bg-green-2 {
+  background-color: var(--green-2);
+}
+
 .bg-light-2 {
   background-color: var(--light-2);
 }
@@ -177,19 +181,19 @@
 }
 
 .text-color-main-bold {
-  color: var(--color-main-bold);
+  color: var(--2C3);
 }
 
 .text-color-mute {
-  color: var(--color-mute);
+  color: var(--4E5);
 }
 
 .text-mute-2 {
-  color: var(--mute-2);
+  color: var(--6F7);
 }
 
 .bg-color-main-bold {
-  background-color: var(--color-main-bold);
+  background-color: var(--2C3);
 }
 
 .bg-red-1 {
@@ -251,7 +255,7 @@
 
 .float-rating {
   position: absolute;
-  font-family: var(--font-body);
+  font-family: var(--font-space);
   font-size: 12px;
   font-weight: 700;
   line-height: 14px;
@@ -284,11 +288,11 @@
 }
 
 .text-display {
-  font-family: var(--font-display);
+  font-family: var(--font-baloo);
 }
 
 .text-body {
-  font-family: var(--font-body);
+  font-family: var(--font-space);
 }
 
 .text-mono {
@@ -396,7 +400,7 @@
   padding: 3px 10px;
   border-radius: 50px;
   color: var(--green-1);
-  font-family: var(--font-body);
+  font-family: var(--font-space);
   font-weight: 700;
   font-size: 12px;
 

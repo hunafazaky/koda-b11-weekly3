@@ -61,11 +61,11 @@
 }
 
 .auth-container form label {
-  font-family: var(--font-body);
+  font-family: var(--font-space);
   font-weight: 600;
   font-size: 13px;
 
-  color: var(--color-main-bold);
+  color: var(--2C3);
 }
 
 .auth-container .btn-login {

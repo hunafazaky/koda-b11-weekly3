@@ -1,6 +1,6 @@
 /* MAIN */
 main {
-  font-family: var(--font-display);
+  font-family: var(--font-baloo);
   padding: 18px 42px;
   display: flex;
   flex-direction: column;
@@ -23,7 +23,7 @@ main > section > h2 {
 
 main > section > p {
   width: 100%;
-  font-family: var(--font-body);
+  font-family: var(--font-space);
   font-size: 15px;
   line-height: 24px;
   color: var(--light-1);

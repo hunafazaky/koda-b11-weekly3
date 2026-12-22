@@ -7,8 +7,8 @@
 @import url(./footer.css);
 
 body {
-  font-family: var(--font-body);
-  background-color: var(--color-main-bold);
+  font-family: var(--font-space);
+  background-color: var(--2C3);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -52,11 +52,11 @@ body {
 }
 
 .card-box-light p {
-  font-family: var(--font-body);
+  font-family: var(--font-space);
   font-size: 16px;
   line-height: 25px;
   letter-spacing: 0;
-  color: var(--color-mute);
+  color: var(--4E5);
 }
 
 .movie-cards {
@@ -75,7 +75,7 @@ body {
 
   span:last-child {
     position: absolute;
-    font-family: var(--font-body);
+    font-family: var(--font-space);
     font-size: 11px;
     font-weight: 600;
     line-height: 14px;
@@ -114,21 +114,21 @@ body {
 }
 
 .movie-card .card-main span {
-  font-family: var(--font-body);
+  font-family: var(--font-space);
   font-weight: 500;
   font-size: 12.5px;
   line-height: 20px;
   letter-spacing: 0;
-  color: var(--color-mute);
+  color: var(--4E5);
 }
 
 .movie-card .card-main p {
-  font-family: var(--font-body);
+  font-family: var(--font-space);
   font-weight: 600;
   font-size: 14px;
   line-height: 21px;
   letter-spacing: 0;
-  color: var(--color-mute);
+  color: var(--4E5);
   overflow: hidden;
   height: 60px;
 }
@@ -144,7 +144,7 @@ body {
   flex-direction: column;
 
   span:first-child {
-    font-family: var(--font-body);
+    font-family: var(--font-space);
     font-weight: 600;
     font-size: 11px;
     line-height: 12px;
@@ -196,7 +196,7 @@ body {
   margin-bottom: 18px;
 
   > span:first-child {
-    font-family: var(--font-display);
+    font-family: var(--font-baloo);
     color: var(--color-main);
     font-weight: 700;
     font-size: 23px;
@@ -205,7 +205,7 @@ body {
   }
 
   > span:nth-child(2) {
-    color: var(--color-mute);
+    color: var(--4E5);
     font-weight: 400;
     font-size: 13px;
     letter-spacing: 0;
@@ -270,7 +270,7 @@ body {
   }
 
   span {
-    font-family: var(--font-body);
+    font-family: var(--font-space);
     font-weight: 600;
     font-size: 11.5px;
     line-height: 18px;
@@ -374,7 +374,7 @@ form {
   }
 
   label {
-    font-family: var(--font-body);
+    font-family: var(--font-space);
     font-weight: 600;
     font-size: 14px;
     line-height: 21px;
@@ -420,7 +420,7 @@ form {
 }
 
 .movies-browser > .movie-filters {
-  font-family: var(--font-body);
+  font-family: var(--font-space);
 
   div:first-child > div:first-child {
     display: flex;
@@ -429,7 +429,7 @@ form {
     margin-bottom: 9.5px;
 
     h3 {
-      font-family: var(--font-display);
+      font-family: var(--font-baloo);
     }
 
     button {
@@ -438,7 +438,7 @@ form {
   }
 
   p {
-    color: var(--color-mute);
+    color: var(--4E5);
     font-size: 12px;
     line-height: 20px;
     letter-spacing: 0;
@@ -503,7 +503,7 @@ form .input-promo input {
   height: 36px;
   flex: auto;
 
-  font-family: var(--font-body);
+  font-family: var(--font-space);
   font-weight: 600;
   font-size: 13.4px;
   line-height: 100%;
@@ -542,7 +542,7 @@ form .promo-offer {
 }
 
 .promo-applied-notice {
-  font-family: var(--font-body);
+  font-family: var(--font-space);
   background-color: var(--light-2);
   height: 36px;
   display: flex;
@@ -569,7 +569,7 @@ form .promo-offer {
 }
 
 .promo-tag {
-  color: var(--color-main-bold);
+  color: var(--2C3);
   font-weight: 600;
   font-size: 11px;
   letter-spacing: 0;
@@ -640,7 +640,7 @@ form .promo-offer {
 }
 
 .payment-picker.card.bg-light-main h2 {
-  color: var(--color-main-bold);
+  color: var(--2C3);
   font-weight: 700;
   font-size: 20px;
   line-height: 24px;
@@ -650,8 +650,8 @@ form .promo-offer {
 }
 
 .main-caption {
-  color: var(--color-mute);
-  font-family: var(--font-body);
+  color: var(--4E5);
+  font-family: var(--font-space);
   font-weight: 400;
   font-size: 14px;
   line-height: 22px;
@@ -698,7 +698,7 @@ form .promo-offer {
   border-radius: 15px 15px 0 0;
 
   p {
-    font-family: var(--font-body);
+    font-family: var(--font-space);
     color: var(--dark-main);
     font-weight: 700;
     font-size: 10px;
@@ -711,7 +711,7 @@ form .promo-offer {
 
 .ticket-picker.card.bg-dark-main > p:last-child {
   color: rgba(157, 165, 160, 1);
-  font-family: var(--font-body);
+  font-family: var(--font-space);
   font-weight: 500;
   font-size: 12.5px;
   line-height: 20px;
@@ -739,7 +739,7 @@ form .promo-offer {
 
 .seat-row-tag {
   color: rgba(157, 165, 160, 1);
-  font-family: var(--font-body);
+  font-family: var(--font-space);
   font-weight: 600;
   font-size: 12px;
   line-height: 18px;
@@ -753,7 +753,7 @@ form .promo-offer {
 }
 
 .seat {
-  font-family: var(--font-body);
+  font-family: var(--font-space);
   font-weight: 600;
   font-size: 10px;
   letter-spacing: 0;
@@ -790,7 +790,7 @@ form .promo-offer {
 }
 
 .movie-description h1 {
-  font-family: var(--font-display);
+  font-family: var(--font-baloo);
   font-weight: 700;
   font-size: 26.4px;
   line-height: 30.36px;
@@ -799,7 +799,7 @@ form .promo-offer {
 }
 
 .ticket-picker.card.bg-light-main p {
-  color: var(--color-mute);
+  color: var(--4E5);
   font-weight: 500;
   font-size: 13.4px;
   line-height: 20.83px;
@@ -824,7 +824,7 @@ form .promo-offer {
 }
 
 .title-sm {
-  font-family: var(--font-display);
+  font-family: var(--font-baloo);
   font-weight: 700;
   font-size: 17.6px;
   line-height: 20.24px;
@@ -848,8 +848,8 @@ form .promo-offer {
 }
 
 .payment-notice {
-  font-family: var(--font-body);
-  color: var(--color-mute);
+  font-family: var(--font-space);
+  color: var(--4E5);
   font-size: 12px;
   line-height: 18px;
   letter-spacing: 0%;
@@ -1031,7 +1031,7 @@ form .promo-offer {
 
 /* Icon */
 .payment-btn {
-  font-family: var(--font-body);
+  font-family: var(--font-space);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -1039,7 +1039,7 @@ form .promo-offer {
 }
 
 .payment-btn-cancel {
-  font-family: var(--font-body);
+  font-family: var(--font-space);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -1064,7 +1064,7 @@ form .promo-offer {
 }
 
 .order-seat-total {
-  font-family: var(--font-display);
+  font-family: var(--font-baloo);
   font-weight: 700;
   font-size: 19.5px;
   line-height: 30.26px;
@@ -1080,7 +1080,7 @@ form .promo-offer {
 
 .seat-selected-list {
   margin-bottom: 10px;
-  font-family: var(--font-body);
+  font-family: var(--font-space);
 }
 
 .seat-selected-list > span {
@@ -1123,8 +1123,8 @@ form .promo-offer {
   corner-top-right-shape: scoop;
 
   .icon-tag-sm {
-    color: var(--color-mute);
-    font-family: var(--font-body);
+    color: var(--4E5);
+    font-family: var(--font-space);
     font-weight: 600;
     font-size: 10px;
     line-height: 16px;
@@ -1173,20 +1173,20 @@ h2 {
 }
 
 .text-d36-light {
-  font-family: var(--font-display);
+  font-family: var(--font-baloo);
   font-size: 36px;
   color: var(--light-main);
 }
 
 .payment-receipt h2 {
-  font-family: var(--font-display);
+  font-family: var(--font-baloo);
   font-size: 22px;
   line-height: 24px;
   letter-spacing: 0.1px;
 }
 
 .text-b16 {
-  font-family: var(--font-body);
+  font-family: var(--font-space);
   font-size: 16px;
   color: var(--light-1);
 }
@@ -1197,7 +1197,7 @@ h2 {
 }
 
 .payment-receipt p.date {
-  font-family: var(--font-body);
+  font-family: var(--font-space);
   font-weight: 500;
   font-size: 12px;
   line-height: 18px;
@@ -1246,8 +1246,8 @@ form.payment-option > div {
   }
 
   label > div:last-child > p {
-    font-family: var(--font-body);
-    color: var(--color-main-bold);
+    font-family: var(--font-space);
+    color: var(--2C3);
     letter-spacing: 0%;
     vertical-align: middle;
   }
@@ -1277,7 +1277,7 @@ MEDIA QUERY
 /* Large */
 @media (width < 1024px) {
   main {
-    font-family: var(--font-display);
+    font-family: var(--font-baloo);
     padding: 18px 20px;
     gap: 40px;
     padding-bottom: 32px;
