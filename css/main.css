@@ -18,9 +18,7 @@ main > section {
 main > section > h2 {
   width: 100%;
   font-size: 38px;
-  line-height: 43px;
   color: var(--light-main);
-  letter-spacing: 0.2px;
 }
 
 main > section > p {

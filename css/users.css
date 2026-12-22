@@ -86,7 +86,8 @@
   margin: 10px 0;
 }
 
-.user-tickets-main .action {
+.user-tickets-main .action,
+.user-profile-main .action {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -94,7 +95,8 @@
   border-top: 1px dashed rgba(44, 54, 57, 0.24);
 }
 
-.user-tickets-main .action p {
+.user-tickets-main .action p,
+.user-profile-main .action p {
   text-wrap: nowrap;
 }
 
@@ -242,4 +244,99 @@
   width: 38px;
   height: 38px;
   border-radius: 50%;
+}
+
+.user-profile-main {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 4fr 9fr;
+  gap: 24px;
+}
+
+.user-profile-main > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.user-profile-main .personal-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.user-profile-main .personal-info {
+  gap: 20px;
+}
+
+.user-profile-main .action {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 4px;
+}
+
+.icon-profile::before {
+  content: url(/assets/icons/profile.svg);
+  top: 2px;
+}
+
+.icon-profile {
+  height: 22px;
+  padding: 0 10px;
+  background-color: var(--brown-3);
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-picture-manager {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  justify-content: start;
+  padding: 26px 16px;
+  background-color: var(--light-3);
+  border: 1px solid rgba(44, 54, 57, 0.16);
+  border-radius: 16px;
+  margin: 18px 0;
+}
+
+.profile-picture-manager > div {
+  flex: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.flex-row {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  padding: 12px 0;
+}
+
+form input[disabled] {
+  background-color: var(--brown-4);
+}
+
+.personal-info img[alt="show-password-icon"] {
+  left: 96%;
+}
+
+@media (width < 1024px) {
+  .user-profile-main {
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+  }
+}
+
+@media (width < 768px) {
+  .user-profile-main {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
 }

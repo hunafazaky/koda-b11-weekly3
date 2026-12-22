@@ -81,14 +81,6 @@
   text-decoration: underline;
 }
 
-.auth-container img[alt="show-password-icon"] {
-  width: 14px;
-  position: relative;
-  bottom: 34px;
-  left: 94%;
-  cursor: pointer;
-}
-
 /* 
 
 MEDIA QUERY

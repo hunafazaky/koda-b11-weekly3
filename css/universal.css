@@ -5,7 +5,7 @@
   cursor: pointer;
 }
 
-.btn-lg {
+.btn-50 {
   cursor: pointer;
   height: 50px;
   line-height: 25px;
@@ -67,7 +67,7 @@
   }
 }
 
-.btn-xl {
+.btn-40 {
   cursor: pointer;
   height: 40px;
   line-height: 20px;
@@ -84,7 +84,7 @@
   gap: 8px;
 }
 
-.btn-md {
+.btn-30 {
   cursor: pointer;
   height: 30px;
   line-height: 15px;
@@ -105,7 +105,7 @@
   cursor: default !important;
 }
 
-.btn-sm {
+.btn-28 {
   cursor: pointer;
   height: 28px;
   line-height: 14px;
@@ -118,7 +118,7 @@
   font-size: 12px;
 }
 
-.btn-xs {
+.btn-24 {
   cursor: pointer;
   height: 24px;
   line-height: 12px;
@@ -182,6 +182,10 @@
 
 .text-color-mute {
   color: var(--color-mute);
+}
+
+.text-mute-2 {
+  color: var(--mute-2);
 }
 
 .bg-color-main-bold {
@@ -307,6 +311,10 @@
   font-size: 34px;
 }
 
+.size-24 {
+  font-size: 24px;
+}
+
 .size-22 {
   font-size: 22px;
 }
@@ -391,4 +399,31 @@
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+.mb-18 {
+  margin-bottom: 18px;
+}
+
+*:has(> svg) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+svg[width="22"] {
+  position: relative;
+  bottom: 2px;
+}
+
+img[alt="show-password-icon"] {
+  width: 14px;
+  position: relative;
+  bottom: 34px;
+  left: 94%;
+  cursor: pointer;
+}
+
+.p-12-20 {
+  padding: 12px 20px;
 }

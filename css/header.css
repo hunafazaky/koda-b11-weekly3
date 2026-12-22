@@ -129,7 +129,7 @@ header.home > div:nth-child(2) img {
   margin-bottom: 14px;
 }
 
-.header-detail .btn-xs {
+.header-detail .btn-24 {
   border: 1px solid color-mix(in srgb, var(--light-main), transparent 80%);
   margin-bottom: 12px;
 }
