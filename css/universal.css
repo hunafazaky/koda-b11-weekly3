@@ -435,3 +435,7 @@ img[alt="show-password-icon"] {
 .rounded {
   border-radius: 50px;
 }
+
+.bg-brown-2-blur-24 {
+  background-color: rgba(162, 123, 92, 0.24);
+}

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/index.css">
+  <link rel="stylesheet" href="/css/users.css">
+  <title>CinePop</title>
+</head>
+
+<body>
+  <nav>
+    <a href="/index.html" class="brand-logo">
+      <img src="/assets/icons/logo-header.svg" alt="logo">
+      <span>CinePop</span>
+    </a>
+    <div class="nav-menu">
+      <a href="/index.html" class="btn-40 text-light-1">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M2.63317 1.25977H12.4864C13.2449 1.25977 13.8598 1.87466 13.8598 2.63317V12.4864C13.8598 13.2449 13.2449 13.8598 12.4864 13.8598H2.63317C1.87466 13.8598 1.25977 13.2449 1.25977 12.4864V2.63317C1.25977 1.87466 1.87466 1.25977 2.63317 1.25977Z"
+            stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+          <path d="M4.41003 1.25977V13.8598" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M10.71 1.25977V13.8598" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M1.26001 7.56006H13.86" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M1.26001 4.41016H4.40943" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M1.26001 10.71H4.40943" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M10.71 10.71H13.8594" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M10.71 4.41016H13.8594" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+        </svg>
+        Now Showing</a>
+      <a href="/pages/movies/browse.html" class="btn-40 text-light-1">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M11.97 6.93014C11.97 9.71365 9.71353 11.9701 6.93001 11.9701C4.1465 11.9701 1.89001 9.71365 1.89001 6.93014C1.89001 4.14662 4.1465 1.89014 6.93001 1.89014C9.71353 1.89014 11.97 4.14662 11.97 6.93014Z"
+            stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+          <path d="M13.2295 13.2293L10.4895 10.4893" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+        </svg>
+        Search movies</a>
+      <a href="/pages/users/tickets.html" class="btn-40 text-light-1">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M12.9715 8.44807L8.45437 12.9652C8.33735 13.0823 8.19838 13.1753 8.04542 13.2387C7.89246 13.3021 7.7285 13.3347 7.56292 13.3347C7.39733 13.3347 7.23337 13.3021 7.08041 13.2387C6.92745 13.1753 6.78849 13.0823 6.67147 12.9652L1.25977 7.55977V1.25977H7.55977L12.9715 6.67147C13.2061 6.90754 13.3379 7.22689 13.3379 7.55977C13.3379 7.89264 13.2061 8.21199 12.9715 8.44807Z"
+            stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+          <path d="M4.41003 4.41016H4.41633" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+        </svg>
+        My Tickets</a>
+      <a href="/pages/users/profile.html" class="btn-user bg-brown-1">
+        <div class="text-color-main-bold">B</div>
+        <div>
+          <span class="text-light-main">Bruce</span>
+          <span class="text-brown-3">CUSTOMER</span>
+        </div>
+        <div class="text-light-1">
+          <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9.5775 7.98145L6.385 4.78895L3.1925 7.98145" stroke-width="1.06417" stroke-linecap="round"
+              stroke-linejoin="round" stroke="#D9C8B5" />
+          </svg>
+        </div>
+      </a>
+    </div>
+  </nav>
+  <div class="profile-popup">
+    <a href="/pages/users/profile.html" class="text-body fw-600 size-14 text-light-main bg-brown-2-blur-24">
+      <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M11.8917 12.4864V11.2973C11.8917 10.6665 11.6411 10.0616 11.1951 9.61554C10.749 9.16952 10.1441 8.91895 9.51333 8.91895H4.75666C4.12589 8.91895 3.52095 9.16952 3.07492 9.61554C2.6289 10.0616 2.37833 10.6665 2.37833 11.2973V12.4864"
+          stroke-width="1.18917" stroke-linecap="round" stroke-linejoin="round" stroke="#D9C8B5" />
+        <path
+          d="M9.51332 4.16202C9.51332 5.47554 8.4485 6.54036 7.13499 6.54036C5.82147 6.54036 4.75665 5.47554 4.75665 4.16202C4.75665 2.84851 5.82147 1.78369 7.13499 1.78369C8.4485 1.78369 9.51332 2.84851 9.51332 4.16202Z"
+          stroke-width="1.18917" stroke-linecap="round" stroke-linejoin="round" stroke="#D9C8B5" />
+      </svg>
+      Profile</a>
+    <a class="text-body fw-600 size-14 text-light-main">
+      <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M5.35125 12.4862H2.97292C2.65753 12.4862 2.35506 12.3609 2.13205 12.1379C1.90904 11.9149 1.78375 11.6124 1.78375 11.297V2.97286C1.78375 2.65747 1.90904 2.355 2.13205 2.13199C2.35506 1.90898 2.65753 1.78369 2.97292 1.78369H5.35125"
+          stroke-width="1.18917" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+        <path d="M9.51334 10.1079L12.4863 7.13503L9.51334 4.16211" stroke-width="1.18917" stroke-linecap="round"
+          stroke-linejoin="round" stroke="#C1C4BC" />
+        <path d="M12.4863 7.13477H5.35126" stroke-width="1.18917" stroke-linecap="round" stroke-linejoin="round"
+          stroke="#C1C4BC" />
+      </svg>
+      Logout</a>
+  </div>
+  <main>
+    <section>
+      <div class="user-tickets-header">
+        <div>
+          <div class="welcome-btn text-body fw-600 size-12 text-brown-3 uppercase btn-28 bg-blur-2">
+            <p><svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M10.8499 11.3927V10.3077C10.8499 9.73218 10.6213 9.18023 10.2143 8.77327C9.80739 8.36632 9.25544 8.1377 8.67992 8.1377H4.33992C3.7644 8.1377 3.21245 8.36632 2.8055 8.77327C2.39855 9.18023 2.16992 9.73218 2.16992 10.3077V11.3927"
+                  stroke-width="1.085" stroke-linecap="round" stroke-linejoin="round" stroke="#D9C8B5" />
+                <path
+                  d="M8.68009 3.79744C8.68009 4.9959 7.70855 5.96744 6.51009 5.96744C5.31163 5.96744 4.34009 4.9959 4.34009 3.79744C4.34009 2.59898 5.31163 1.62744 6.51009 1.62744C7.70855 1.62744 8.68009 2.59898 8.68009 3.79744Z"
+                  stroke-width="1.085" stroke-linecap="round" stroke-linejoin="round" stroke="#D9C8B5" />
+              </svg>
+              My account</p>
+          </div>
+          <h1 class="text-display fw-700 size-42 text-light-main">Your profile</h1>
+          <p class="text-body size-14 text-light-1">Update your personal details, photo, email address, and password.
+          </p>
+        </div>
+        <div>
+          <a href="" class="btn-40 p-12-20 text-body text-light-main bg-blur icon-arrow-left-light-md">Back to
+            movies</a>
+        </div>
+      </div>
+      <div class="user-profile-main">
+        <div>
+          <div class="card bg-light-main personal-card">
+            <div>
+              <img src="/assets/images/profile-picture.png" alt="profile-picture">
+            </div>
+            <p class="text-display fw-700 size-24 text-color-main-bold">Bruce</p>
+            <p class="text-body size-14 text-mute">bruce@cinepop.net</p>
+            <p class="text-body fw-700 size-12 p-4-10 rounded bg-brown-3 text-brown-5">
+              <svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M9.1167 9.5724V8.66074C9.1167 8.17716 8.9246 7.71339 8.58266 7.37144C8.24071 7.0295 7.77694 6.8374 7.29336 6.8374H3.6467C3.16312 6.8374 2.69935 7.0295 2.35741 7.37144C2.01546 7.71339 1.82336 8.17716 1.82336 8.66074V9.5724"
+                  stroke-width="0.911667" stroke-linecap="round" stroke-linejoin="round" stroke="#6F523A" />
+                <path
+                  d="M7.29244 3.19059C7.29244 4.19736 6.47629 5.01351 5.46952 5.01351C4.46275 5.01351 3.64661 4.19736 3.64661 3.19059C3.64661 2.18382 4.46275 1.36768 5.46952 1.36768C6.47629 1.36768 7.29244 2.18382 7.29244 3.19059Z"
+                  stroke-width="0.911667" stroke-linecap="round" stroke-linejoin="round" stroke="#6F523A" />
+              </svg>
+              Customer
+            </p>
+            <div class="action">
+              <p class="text-body fw-600 size-12 text-mute-2 uppercase">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <g clip-path="url(#clip0_12_5447)">
+                    <path
+                      d="M2.33336 1.8667H8.86669C9.38216 1.8667 9.80002 2.28457 9.80002 2.80003V9.33337C9.80002 9.84883 9.38216 10.2667 8.86669 10.2667H2.33336C1.81789 10.2667 1.40002 9.84883 1.40002 9.33337V2.80003C1.40002 2.28457 1.81789 1.8667 2.33336 1.8667Z"
+                      stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round" stroke="#6F7B79" />
+                    <path d="M7.46667 0.933105V2.79899" stroke-width="0.933333" stroke-linecap="round"
+                      stroke-linejoin="round" stroke="#6F7B79" />
+                    <path d="M3.73328 0.933105V2.79899" stroke-width="0.933333" stroke-linecap="round"
+                      stroke-linejoin="round" stroke="#6F7B79" />
+                    <path d="M1.40002 4.6665H9.80002" stroke-width="0.933333" stroke-linecap="round"
+                      stroke-linejoin="round" stroke="#6F7B79" />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_12_5447">
+                      <rect width="11.2" height="11.2" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
+                Member since
+              </p>
+              <p class="text-body fw-600 size-14 text-color-main-bold">Thu, 17 Dec 2026</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="card bg-light-main personal-info">
+            <h2 class="text-display fw-700 size-20 text-color-main-bold">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M18.2 19.1099V17.2899C18.2 16.3245 17.8165 15.3987 17.1339 14.716C16.4513 14.0334 15.5254 13.6499 14.56 13.6499H7.28001C6.31463 13.6499 5.38878 14.0334 4.70615 14.716C4.02351 15.3987 3.64001 16.3245 3.64001 17.2899V19.1099"
+                  stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#6F523A" />
+                <path
+                  d="M14.56 6.36998C14.56 8.3803 12.9303 10.01 10.92 10.01C8.90971 10.01 7.28003 8.3803 7.28003 6.36998C7.28003 4.35966 8.90971 2.72998 10.92 2.72998C12.9303 2.72998 14.56 4.35966 14.56 6.36998Z"
+                  stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#6F523A" />
+              </svg>
+              Personal info
+            </h2>
+            <p class="text-body size-14 text-mute">Your name, phone number, and profile photo.</p>
+            <div class="profile-picture-manager">
+              <img src="/assets/images/profile-picture.png" alt="profile-picture">
+              <div>
+                <p class="text-body fw-600 size-14 text-color-main-bold">Profile photo</p>
+                <p class="text-body size-12 text-mute">PNG, JPEG, or WebP up to 5 MB. Your photo is cropped to a square.
+                </p>
+                <div class="flex-row">
+                  <button type="button" class="btn-30 bg-brown-2 text-body fw-600 size-14 text-dark-main">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M11.48 8.2002V10.3869C11.48 10.6768 11.3648 10.9549 11.1598 11.16C10.9547 11.365 10.6767 11.4802 10.3867 11.4802H2.73335C2.44338 11.4802 2.16528 11.365 1.96024 11.16C1.7552 10.9549 1.64001 10.6768 1.64001 10.3869V8.2002"
+                        stroke-width="1.09333" stroke-linecap="round" stroke-linejoin="round" stroke="#20282A" />
+                      <path d="M9.29333 4.37347L6.55999 1.64014L3.82666 4.37347" stroke-width="1.09333"
+                        stroke-linecap="round" stroke-linejoin="round" stroke="#20282A" />
+                      <path d="M6.56006 1.64014V8.20014" stroke-width="1.09333" stroke-linecap="round"
+                        stroke-linejoin="round" stroke="#20282A" />
+                    </svg>
+                    Upload photo
+                  </button>
+                  <button type="button" class="btn-30 bg-brown-4 text-body fw-600 size-14 text-color-main-bold">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g clip-path="url(#clip0_12_5473)">
+                        <path d="M1.64001 3.27979H2.73335H11.48" stroke-width="1.09333" stroke-linecap="round"
+                          stroke-linejoin="round" stroke="#2C3639" />
+                        <path
+                          d="M10.3866 3.27993V10.9333C10.3866 11.2232 10.2714 11.5013 10.0664 11.7064C9.86134 11.9114 9.58325 12.0266 9.29328 12.0266H3.82661C3.53664 12.0266 3.25855 11.9114 3.05351 11.7064C2.84847 11.5013 2.73328 11.2232 2.73328 10.9333V3.27993M4.37328 3.27993V2.1866C4.37328 1.89663 4.48847 1.61853 4.69351 1.41349C4.89855 1.20845 5.17664 1.09326 5.46661 1.09326H7.65328C7.94325 1.09326 8.22134 1.20845 8.42638 1.41349C8.63142 1.61853 8.74661 1.89663 8.74661 2.1866V3.27993"
+                          stroke-width="1.09333" stroke-linecap="round" stroke-linejoin="round" stroke="#2C3639" />
+                        <path d="M5.46667 6.01318V9.29248" stroke-width="1.09333" stroke-linecap="round"
+                          stroke-linejoin="round" stroke="#2C3639" />
+                        <path d="M7.65332 6.01318V9.29248" stroke-width="1.09333" stroke-linecap="round"
+                          stroke-linejoin="round" stroke="#2C3639" />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_12_5473">
+                          <rect width="13.12" height="13.12" fill="white" />
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    Remove photo
+                  </button>
+                </div>
+              </div>
+            </div>
+            <form action="">
+              <div>
+                <label for="full-name">Full name</label>
+                <input type="text" name="full-name" id="full-name" value="Bruce">
+                <p class="text-body size-12 text-mute">Between 2 and 60 characters.</p>
+              </div>
+              <div>
+                <label for="phone-number">Phone number <span class="fw-500 text-mute-2">(opyional)</span></label>
+                <input type="text" name="phone-number" id="phone-number" placeholder="e.g. +62 812-3456-7890">
+                <p class="text-body size-12 text-mute">Digits, spaces, + and - are allowed. Leave empty to remove it.
+                </p>
+              </div>
+              <div class="flex-row">
+                <button type="submit" class="btn-40 p-12-20 bg-brown-2 text-body fw-600 size-14 text-dark-main">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M12.2313 13.5191H3.21877C2.87731 13.5191 2.54983 13.3835 2.30837 13.142C2.06692 12.9006 1.93127 12.5731 1.93127 12.2316V3.21914C1.93127 2.87767 2.06692 2.55019 2.30837 2.30874C2.54983 2.06729 2.87731 1.93164 3.21877 1.93164H10.3L13.5188 5.15039V12.2316C13.5188 12.5731 13.3831 12.9006 13.1417 13.142C12.9002 13.3835 12.5727 13.5191 12.2313 13.5191Z"
+                      stroke-width="1.2875" stroke-linecap="round" stroke-linejoin="round" stroke="#20282A" />
+                    <path d="M10.9437 13.5191V8.36914H4.50623V13.5191" stroke-width="1.2875" stroke-linecap="round"
+                      stroke-linejoin="round" stroke="#20282A" />
+                    <path d="M4.50623 1.93164V5.15039H9.65623" stroke-width="1.2875" stroke-linecap="round"
+                      stroke-linejoin="round" stroke="#20282A" />
+                  </svg>
+                  Save personal
+                  info</button>
+              </div>
+            </form>
+          </div>
+          <div class="card bg-light-main personal-info">
+            <h2 class="text-display fw-700 size-20 text-color-main-bold">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M3.63995 3.63965H18.1999C19.2009 3.63965 20.0199 4.45865 20.0199 5.45965V16.3796C20.0199 17.3806 19.2009 18.1996 18.1999 18.1996H3.63995C2.63895 18.1996 1.81995 17.3806 1.81995 16.3796V5.45965C1.81995 4.45865 2.63895 3.63965 3.63995 3.63965Z"
+                  stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#6F523A" />
+                <path d="M20.0199 5.45996L10.9199 11.83L1.81995 5.45996" stroke-width="1.82" stroke-linecap="round"
+                  stroke-linejoin="round" stroke="#6F523A" />
+              </svg>
+              Email address
+            </h2>
+            <p class="text-body size-14 text-mute mb-18">Change the email address you use to sign in.</p>
+            <form action="">
+              <div>
+                <label for="current-email">Current email</label>
+                <input type="email" name="current-email" id="current-email" value="bruce@cinepop.net" disabled>
+              </div>
+              <div>
+                <label for="new-email">New email address</label>
+                <input type="email" name="new-email" id="new-email" placeholder="you@example.com">
+                <p class="text-body size-12 text-mute">You will use this email to log in from now on.</p>
+              </div>
+              <div>
+                <label for="password">Current password</label>
+                <input type="password" name="password" id="password" placeholder="Your current password">
+                <img src="/assets/icons/password-eye.svg" alt="show-password-icon">
+              </div>
+              <div class="flex-row">
+                <button type="submit" class="btn-40 p-12-20 bg-brown-2 text-body fw-600 size-14 text-dark-main">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_12_5522)">
+                      <path
+                        d="M2.57498 2.5752H12.875C13.5831 2.5752 14.1625 3.15457 14.1625 3.8627V11.5877C14.1625 12.2958 13.5831 12.8752 12.875 12.8752H2.57498C1.86685 12.8752 1.28748 12.2958 1.28748 11.5877V3.8627C1.28748 3.15457 1.86685 2.5752 2.57498 2.5752Z"
+                        stroke-width="1.2875" stroke-linecap="round" stroke-linejoin="round" stroke="#20282A" />
+                      <path d="M14.1625 3.8623L7.72498 8.36856L1.28748 3.8623" stroke-width="1.2875"
+                        stroke-linecap="round" stroke-linejoin="round" stroke="#20282A" />
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_12_5522">
+                        <rect width="15.45" height="15.45" fill="white" />
+                      </clipPath>
+                    </defs>
+                  </svg>
+                  Update
+                  email</button>
+              </div>
+            </form>
+          </div>
+          <div class="card bg-light-main personal-info">
+            <h2 class="text-display fw-700 size-20 text-color-main-bold">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M4.54998 10.0098H17.29C18.2951 10.0098 19.11 10.8246 19.11 11.8298V18.1998C19.11 19.2049 18.2951 20.0198 17.29 20.0198H4.54998C3.54482 20.0198 2.72998 19.2049 2.72998 18.1998V11.8298C2.72998 10.8246 3.54482 10.0098 4.54998 10.0098Z"
+                  stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#6F523A" />
+                <path
+                  d="M6.37 10.0103V6.37031C6.37 5.16358 6.84937 4.00627 7.70266 3.15298C8.55595 2.29969 9.71326 1.82031 10.92 1.82031C12.1267 1.82031 13.284 2.29969 14.1373 3.15298C14.9906 4.00627 15.47 5.16358 15.47 6.37031V10.0103"
+                  stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#6F523A" />
+              </svg>
+              Password
+            </h2>
+            <p class="text-body size-14 text-mute mb-18">Choose a new password for your account.</p>
+            <form action="">
+              <div>
+                <label for="current-password">Current password</label>
+                <input type="password" name="current-password" id="current-password"
+                  placeholder="Your current password">
+              </div>
+
+              <div>
+                <label for="new-password">New password</label>
+                <input type="password" name="new-password" id="new-password" placeholder="At least 6 characters">
+                <img src="/assets/icons/password-eye.svg" alt="show-password-icon">
+                <p class="text-body size-12 text-mute">Use at least 6 characters</p>
+              </div>
+              <div>
+                <label for="confirm-new-password">Confirm new password</label>
+                <input type="password" name="confirm-new-password" id="confirm-new-password"
+                  placeholder="Repeat your new password">
+                <img src="/assets/icons/password-eye.svg" alt="show-password-icon">
+              </div>
+              <div class="flex-row">
+                <button type="submit" class="btn-40 p-12-20 bg-brown-2 text-body fw-600 size-14 text-dark-main">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_12_5554)">
+                      <path
+                        d="M2.69085 1.28711H12.7591C13.5342 1.28711 14.1625 1.91542 14.1625 2.69048V12.7587C14.1625 13.5338 13.5342 14.1621 12.7591 14.1621H2.69085C1.91579 14.1621 1.28748 13.5338 1.28748 12.7587V2.69048C1.28748 1.91542 1.91579 1.28711 2.69085 1.28711Z"
+                        stroke-width="1.2875" stroke-linecap="round" stroke-linejoin="round" stroke="#20282A" />
+                      <path d="M4.50623 1.28711V14.1621" stroke-width="1.2875" stroke-linecap="round"
+                        stroke-linejoin="round" stroke="#20282A" />
+                      <path d="M10.9437 1.28711V14.1621" stroke-width="1.2875" stroke-linecap="round"
+                        stroke-linejoin="round" stroke="#20282A" />
+                      <path d="M1.28748 7.72461H14.1625" stroke-width="1.2875" stroke-linecap="round"
+                        stroke-linejoin="round" stroke="#20282A" />
+                      <path d="M1.28748 4.50586H4.50687" stroke-width="1.2875" stroke-linecap="round"
+                        stroke-linejoin="round" stroke="#20282A" />
+                      <path d="M1.28748 10.9434H4.50687" stroke-width="1.2875" stroke-linecap="round"
+                        stroke-linejoin="round" stroke="#20282A" />
+                      <path d="M10.9437 10.9434H14.1631" stroke-width="1.2875" stroke-linecap="round"
+                        stroke-linejoin="round" stroke="#20282A" />
+                      <path d="M10.9437 4.50586H14.1631" stroke-width="1.2875" stroke-linecap="round"
+                        stroke-linejoin="round" stroke="#20282A" />
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_12_5554">
+                        <rect width="15.45" height="15.45" fill="white" />
+                      </clipPath>
+                    </defs>
+                  </svg>
+                  Update
+                  password</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="info">
+      <div>
+        <a href="/index.html" class="brand-logo">
+          <img src="/assets/icons/logo-header.svg" alt="logo">
+          <span>CinePop</span>
+        </a>
+        <p>Pick tonight's movie, choose your seat, and walk in <br>
+          with a ticket already in your pocket.</p>
+      </div>
+      <div>
+        <div class="footer-menu">
+          <h4>EXPLORE</h4>
+          <a href="">Now Showing</a>
+          <a href="">Browse all movies</a>
+          <a href="">Log In</a>
+          <a href="">Sign Up</a>
+        </div>
+        <div class="footer-menu">
+          <h4>BOX OFFICE</h4>
+          <a href="">Admin Panel</a>
+          <a href="">Schedules</a>
+        </div>
+      </div>
+    </div>
+    <span class="copyright">
+      @ 2026 CinePop.
+    </span>
+  </footer>
+</body>
+
+</html>
