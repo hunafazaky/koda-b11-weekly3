@@ -278,21 +278,6 @@
   gap: 4px;
 }
 
-.icon-profile::before {
-  content: url(/assets/icons/profile.svg);
-  top: 2px;
-}
-
-.icon-profile {
-  height: 22px;
-  padding: 0 10px;
-  background-color: var(--brown-3);
-  border-radius: 50px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
 .profile-picture-manager {
   width: 100%;
   display: flex;
