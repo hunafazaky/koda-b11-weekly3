@@ -191,6 +191,12 @@ td > div {
   border-radius: 8px;
 }
 
+.poster-in-toplist {
+  height: 60px;
+  width: auto;
+  border-radius: 12px;
+}
+
 .table-content-title {
   font-family: var(--font-space);
   font-weight: 600;
@@ -209,4 +215,37 @@ td > div {
   font-weight: 600;
   font-size: 11px;
   color: var(--4E5);
+}
+
+.top-movies-list > div {
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--C9C);
+  border-radius: 14px;
+  padding: 10px;
+  padding-right: 4px;
+  margin-bottom: 10px;
+}
+
+.toplist-info {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.toplist-rank {
+  font-family: var(--font-space);
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--brown-3);
+  width: 28px;
+  height: 28px;
+  aspect-ratio: 1/1;
+  background-color: var(--2C3);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
