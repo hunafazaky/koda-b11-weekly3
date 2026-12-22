@@ -308,7 +308,7 @@
 }
 
 form input[disabled] {
-  background-color: var(--brown-4);
+  background-color: var(--C9C);
 }
 
 .personal-info img[alt="show-password-icon"] {
