@@ -197,7 +197,7 @@
 }
 
 .text-dark-main {
-  color: var(--dark-main);
+  color: var(--dark-main) !important;
 }
 
 .bg-dark-main {
@@ -359,6 +359,10 @@
   color: rgba(78, 91, 91, 1);
 }
 
+.text-mute-3 {
+  color: var(--mute-3);
+}
+
 .uppercase {
   text-transform: uppercase;
 }
@@ -438,4 +442,8 @@ img[alt="show-password-icon"] {
 
 .bg-brown-2-blur-24 {
   background-color: rgba(162, 123, 92, 0.24);
+}
+
+.letter-2 {
+  letter-spacing: 2px;
 }

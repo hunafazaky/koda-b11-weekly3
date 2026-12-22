@@ -1,0 +1,94 @@
+.admin-dashboard {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  align-items: start;
+  min-height: 100dvh;
+  gap: 24px;
+}
+
+.admin-navigation {
+  background-color: rgba(63, 78, 79, 1);
+  position: sticky;
+  top: 0;
+  padding: 28px 14px;
+  border: 1px solid rgba(220, 215, 201, 0.16);
+  border-radius: 20px;
+}
+
+.admin-navigation-header {
+  padding: 14px 12px;
+  border-bottom: 1px dashed rgba(220, 215, 201, 0.18);
+}
+
+.admin-navigation-footer {
+  padding-top: 12px;
+  border-top: 1px dashed rgba(220, 215, 201, 0.18);
+}
+
+.admin-navigation-menu {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}
+
+.admin-navigation-menu > li {
+  display: flex;
+  justify-content: space-between;
+  border-radius: 12px;
+
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--light-1);
+  padding: 10px 12px;
+}
+
+.admin-navigation-menu > li > a {
+  color: var(--light-1);
+}
+
+.admin-navigation-menu > li > span {
+  background-color: rgba(220, 215, 201, 0.14);
+  padding: 2px 8px;
+  border-radius: 50px;
+}
+
+.admin-display {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.admin-display-header {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.admin-display-header div:has(a) {
+  display: flex;
+  gap: 10px;
+  align-items: end;
+}
+
+.pinned-content {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.pinned-content > div {
+  display: flex;
+  gap: 18px;
+}
+
+.upcoming-showtimes {
+  flex: 3;
+  height: 400px;
+}
+
+.top-movies {
+  flex: 2;
+  height: fit-content;
+}

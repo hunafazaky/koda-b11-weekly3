@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/index.css">
+  <link rel="stylesheet" href="/css/admin.css">
+  <title>CinePop</title>
+</head>
+
+<body>
+  <nav>
+    <a href="/index.html" class="brand-logo">
+      <img src="/assets/icons/logo-header.svg" alt="logo">
+      <span>CinePop</span>
+    </a>
+    <div class="nav-menu">
+      <a href="/index.html" class="btn-40 text-light-1">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M2.63317 1.25977H12.4864C13.2449 1.25977 13.8598 1.87466 13.8598 2.63317V12.4864C13.8598 13.2449 13.2449 13.8598 12.4864 13.8598H2.63317C1.87466 13.8598 1.25977 13.2449 1.25977 12.4864V2.63317C1.25977 1.87466 1.87466 1.25977 2.63317 1.25977Z"
+            stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+          <path d="M4.41003 1.25977V13.8598" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M10.71 1.25977V13.8598" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M1.26001 7.56006H13.86" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M1.26001 4.41016H4.40943" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M1.26001 10.71H4.40943" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M10.71 10.71H13.8594" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M10.71 4.41016H13.8594" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+        </svg>
+        Now Showing</a>
+      <a href="/pages/movies/browse.html" class="btn-40 text-light-1">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M11.97 6.93014C11.97 9.71365 9.71353 11.9701 6.93001 11.9701C4.1465 11.9701 1.89001 9.71365 1.89001 6.93014C1.89001 4.14662 4.1465 1.89014 6.93001 1.89014C9.71353 1.89014 11.97 4.14662 11.97 6.93014Z"
+            stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+          <path d="M13.2295 13.2293L10.4895 10.4893" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+        </svg>
+        Search movies</a>
+      <a href="/pages/users/tickets.html" class="btn-40 text-light-1">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M12.9715 8.44807L8.45437 12.9652C8.33735 13.0823 8.19838 13.1753 8.04542 13.2387C7.89246 13.3021 7.7285 13.3347 7.56292 13.3347C7.39733 13.3347 7.23337 13.3021 7.08041 13.2387C6.92745 13.1753 6.78849 13.0823 6.67147 12.9652L1.25977 7.55977V1.25977H7.55977L12.9715 6.67147C13.2061 6.90754 13.3379 7.22689 13.3379 7.55977C13.3379 7.89264 13.2061 8.21199 12.9715 8.44807Z"
+            stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+          <path d="M4.41003 4.41016H4.41633" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+        </svg>
+        My Tickets</a>
+      <a href="/pages/users/profile-nav-popup.html" class="btn-user bg-brown-1">
+        <div class="text-color-main-bold">B</div>
+        <div>
+          <span class="text-light-main">Bruce</span>
+          <span class="text-brown-3">CUSTOMER</span>
+        </div>
+        <div class="text-light-1">
+          <img src="/assets/icons/point-down.svg" alt="icon">
+        </div>
+      </a>
+    </div>
+  </nav>
+  <main>
+    <section class="admin-dashboard">
+      <div class="admin-navigation">
+        <div class="admin-navigation-header">
+          <p class="text-body fw-600 size-10 text-brown-3 uppercase letter-2">box office</p>
+          <p class="text-display fw-700 size-20 text-light-main">CinePop</p>
+        </div>
+        <ul class="admin-navigation-menu">
+          <li class="bg-brown-2">
+            <a href="" class="text-dark-main">
+              <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M3.07942 1.84766H11.7018C12.3821 1.84766 12.9336 2.39914 12.9336 3.07942V11.7018C12.9336 12.3821 12.3821 12.9336 11.7018 12.9336H3.07942C2.39914 12.9336 1.84766 12.3821 1.84766 11.7018V3.07942C1.84766 2.39914 2.39914 1.84766 3.07942 1.84766Z"
+                  stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#20282A" />
+                <path d="M1.84766 5.54297H12.9336" stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
+                  stroke="#20282A" />
+                <path d="M5.54248 12.9336V5.54297" stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
+                  stroke="#20282A" />
+              </svg>
+              Dashboard</a>
+          </li>
+          <li>
+            <a href="">
+              <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_12_6104)">
+                  <path
+                    d="M2.57445 1.23145H12.2061C12.9475 1.23145 13.5486 1.83251 13.5486 2.57396V12.2056C13.5486 12.947 12.9475 13.5481 12.2061 13.5481H2.57445C1.833 13.5481 1.23193 12.947 1.23193 12.2056V2.57396C1.23193 1.83251 1.833 1.23145 2.57445 1.23145Z"
+                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                  <path d="M4.31104 1.23145V13.5481" stroke-width="1.23167" stroke-linecap="round"
+                    stroke-linejoin="round" stroke="#C1C4BC" />
+                  <path d="M10.4692 1.23145V13.5481" stroke-width="1.23167" stroke-linecap="round"
+                    stroke-linejoin="round" stroke="#C1C4BC" />
+                  <path d="M1.23145 7.38965H13.5481" stroke-width="1.23167" stroke-linecap="round"
+                    stroke-linejoin="round" stroke="#C1C4BC" />
+                  <path d="M1.23145 4.31055H4.31086" stroke-width="1.23167" stroke-linecap="round"
+                    stroke-linejoin="round" stroke="#C1C4BC" />
+                  <path d="M1.23145 10.4688H4.31086" stroke-width="1.23167" stroke-linecap="round"
+                    stroke-linejoin="round" stroke="#C1C4BC" />
+                  <path d="M10.4692 10.4688H13.5487" stroke-width="1.23167" stroke-linecap="round"
+                    stroke-linejoin="round" stroke="#C1C4BC" />
+                  <path d="M10.4692 4.31055H13.5487" stroke-width="1.23167" stroke-linecap="round"
+                    stroke-linejoin="round" stroke="#C1C4BC" />
+                </g>
+                <defs>
+                  <clipPath id="clip0_12_6104">
+                    <rect width="14.78" height="14.78" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+              Movies</a>
+            <span>50</span>
+          </li>
+          <li>
+            <a href="">
+              <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1.84766 1.84766H6.15884V6.15884H1.84766V1.84766Z" stroke-width="1.23167"
+                  stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                <path d="M8.62158 1.84766H12.9328V6.15884H8.62158V1.84766Z" stroke-width="1.23167"
+                  stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                <path d="M8.62158 8.62207H12.9328V12.9333H8.62158V8.62207Z" stroke-width="1.23167"
+                  stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                <path d="M1.84766 8.62207H6.15884V12.9333H1.84766V8.62207Z" stroke-width="1.23167"
+                  stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+              </svg>
+              Categories</a>
+            <span>10</span>
+          </li>
+          <li>
+            <a href="">
+              <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_12_6126)">
+                  <path
+                    d="M2.46311 4.31055H12.3164C12.9967 4.31055 13.5481 4.86198 13.5481 5.54221V12.3164C13.5481 12.9966 12.9967 13.548 12.3164 13.548H2.46311C1.78288 13.548 1.23145 12.9966 1.23145 12.3164V5.54221C1.23145 4.86198 1.78288 4.31055 2.46311 4.31055Z"
+                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                  <path d="M10.4699 1.23145L7.39045 4.31086L4.31104 1.23145" stroke-width="1.23167"
+                    stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                </g>
+                <defs>
+                  <clipPath id="clip0_12_6126">
+                    <rect width="14.78" height="14.78" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+              Studios</a>
+            <span>2</span>
+          </li>
+          <li>
+            <a href="">
+              <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M3.07942 2.46387H11.7018C12.3821 2.46387 12.9336 3.01535 12.9336 3.69563V12.318C12.9336 12.9983 12.3821 13.5498 11.7018 13.5498H3.07942C2.39914 13.5498 1.84766 12.9983 1.84766 12.318V3.69563C1.84766 3.01535 2.39914 2.46387 3.07942 2.46387Z"
+                  stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                <path d="M9.85352 1.23145V3.69498" stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
+                  stroke="#C1C4BC" />
+                <path d="M4.92676 1.23145V3.69498" stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
+                  stroke="#C1C4BC" />
+                <path d="M1.84766 6.1582H12.9336" stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
+                  stroke="#C1C4BC" />
+              </svg>
+              Schedules</a>
+            <span>42</span>
+          </li>
+          <li>
+            <a href="">
+              <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M11.7015 3.0791L3.0791 11.7015" stroke-width="1.23167" stroke-linecap="round"
+                  stroke-linejoin="round" stroke="#C1C4BC" />
+                <path
+                  d="M5.5428 4.00358C5.5428 4.85393 4.85344 5.54328 4.00309 5.54328C3.15273 5.54328 2.46338 4.85393 2.46338 4.00358C2.46338 3.15322 3.15273 2.46387 4.00309 2.46387C4.85344 2.46387 5.5428 3.15322 5.5428 4.00358Z"
+                  stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                <path
+                  d="M12.3167 10.777C12.3167 11.6274 11.6274 12.3167 10.777 12.3167C9.92666 12.3167 9.2373 11.6274 9.2373 10.777C9.2373 9.92666 9.92666 9.2373 10.777 9.2373C11.6274 9.2373 12.3167 9.92666 12.3167 10.777Z"
+                  stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+              </svg>
+              Promos</a>
+            <span>3</span>
+          </li>
+          <li>
+            <a href="">
+              <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M11.7015 3.0791L3.0791 11.7015" stroke-width="1.23167" stroke-linecap="round"
+                  stroke-linejoin="round" stroke="#C1C4BC" />
+                <path
+                  d="M5.5428 4.00358C5.5428 4.85393 4.85344 5.54328 4.00309 5.54328C3.15273 5.54328 2.46338 4.85393 2.46338 4.00358C2.46338 3.15322 3.15273 2.46387 4.00309 2.46387C4.85344 2.46387 5.5428 3.15322 5.5428 4.00358Z"
+                  stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                <path
+                  d="M12.3167 10.777C12.3167 11.6274 11.6274 12.3167 10.777 12.3167C9.92666 12.3167 9.2373 11.6274 9.2373 10.777C9.2373 9.92666 9.92666 9.2373 10.777 9.2373C11.6274 9.2373 12.3167 9.92666 12.3167 10.777Z"
+                  stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+              </svg>
+              Bookings</a>
+            <span>4</span>
+          </li>
+          <li>
+            <a href="">
+              <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_12_6157)">
+                  <path
+                    d="M10.4699 12.9326V11.7008C10.4699 11.0475 10.2103 10.4209 9.7483 9.95886C9.2863 9.49686 8.65969 9.2373 8.00632 9.2373H3.07926C2.42589 9.2373 1.79928 9.49686 1.33727 9.95886C0.875273 10.4209 0.615723 11.0475 0.615723 11.7008V12.9326"
+                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                  <path
+                    d="M8.00617 4.31119C8.00617 5.67176 6.90321 6.77472 5.54263 6.77472C4.18206 6.77472 3.0791 5.67176 3.0791 4.31119C3.0791 2.95062 4.18206 1.84766 5.54263 1.84766C6.90321 1.84766 8.00617 2.95062 8.00617 4.31119Z"
+                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                  <path
+                    d="M14.1645 12.9326V11.7009C14.1641 11.155 13.9825 10.6248 13.648 10.1934C13.3136 9.76196 12.8454 9.45384 12.3169 9.31738"
+                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                  <path
+                    d="M9.85352 1.92773C10.3834 2.06341 10.8531 2.3716 11.1885 2.80371C11.5239 3.23582 11.706 3.76727 11.706 4.31428C11.706 4.86129 11.5239 5.39274 11.1885 5.82485C10.8531 6.25696 10.3834 6.56515 9.85352 6.70083"
+                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                </g>
+                <defs>
+                  <clipPath id="clip0_12_6157">
+                    <rect width="14.78" height="14.78" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+              Users</a>
+            <span>2</span>
+          </li>
+        </ul>
+        <p class="admin-navigation-footer size-12 text-mute-3">
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_12_6166)">
+              <path
+                d="M5.91981 10.853C5.91981 10.853 9.86648 8.87966 9.86648 5.91966V2.46633L5.91981 0.986328L1.97314 2.46633V5.91966C1.97314 8.87966 5.91981 10.853 5.91981 10.853Z"
+                stroke-width="0.986667" stroke-linecap="round" stroke-linejoin="round" stroke="#D9C8B5" />
+            </g>
+            <defs>
+              <clipPath id="clip0_12_6166">
+                <rect width="11.84" height="11.84" fill="white" />
+              </clipPath>
+            </defs>
+          </svg>
+          Signed in as admin
+        </p>
+      </div>
+      <div class="admin-display">
+        <div class="admin-display-header">
+          <div>
+            <h1 class="text-display fw-700 size-42 text-light-main">Dashboard</h1>
+            <p class="text-body size-14 text-light-1">Welcome back, Administator. Here is how CinePop is doing.
+            </p>
+          </div>
+          <div>
+            <a href="" class="btn-40 p-12-20 text-body text-light-main bg-blur icon-arrow-left-light-md">Movies</a>
+            <a href="" class="btn-40 p-12-20 text-body text-light-main bg-blur icon-arrow-left-light-md">Manage
+              schedules</a>
+          </div>
+        </div>
+        <div class="pinned-content">
+          <div>
+            <div class="card bg-light-main">
+              a
+            </div>
+            <div class="card bg-light-main">
+              b
+            </div>
+            <div class="card bg-light-main">
+              c
+            </div>
+            <div class="card bg-light-main">
+              d
+            </div>
+          </div>
+          <div>
+            <div class="upcoming-showtimes card bg-light-main">
+              e
+            </div>
+            <div class="top-movies card bg-light-main">
+              f
+            </div>
+          </div>
+          <div>
+            <div class="card bg-light-main">
+              g
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="info">
+      <div>
+        <a href="/index.html" class="brand-logo">
+          <img src="/assets/icons/logo-header.svg" alt="logo">
+          <span>CinePop</span>
+        </a>
+        <p>Pick tonight's movie, choose your seat, and walk in <br>
+          with a ticket already in your pocket.</p>
+      </div>
+      <div>
+        <div class="footer-menu">
+          <h4>EXPLORE</h4>
+          <a href="">Now Showing</a>
+          <a href="">Browse all movies</a>
+          <a href="">Log In</a>
+          <a href="">Sign Up</a>
+        </div>
+        <div class="footer-menu">
+          <h4>BOX OFFICE</h4>
+          <a href="">Admin Panel</a>
+          <a href="">Schedules</a>
+        </div>
+      </div>
+    </div>
+    <span class="copyright">
+      @ 2026 CinePop.
+    </span>
+  </footer>
+</body>
+
+</html>
