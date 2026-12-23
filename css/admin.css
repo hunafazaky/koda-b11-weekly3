@@ -32,6 +32,19 @@
   padding: 0;
 }
 
+.admin-navigation-menu > li.menu-active {
+  background-color: var(--A27);
+}
+
+.admin-navigation-menu > li.menu-active > a {
+  color: var(--202);
+}
+
+.admin-navigation-menu > li.menu-active > span {
+  color: var(--202);
+  background-color: color-mix(in srgb, var(--2C3), transparent 84%);
+}
+
 .admin-navigation-menu > li {
   display: flex;
   justify-content: space-between;
@@ -321,7 +334,8 @@ td > div {
   color: var(--2C3);
 }
 
-.table-content-pills.col-actions button {
+.table-content-pills.movie-actions button,
+.btn-edit {
   font-size: 13px;
   height: 30px;
   padding: 8px 14px;
@@ -330,13 +344,23 @@ td > div {
   box-shadow: 0 2px 6px 0 rgba(32, 40, 42, 0.18);
 }
 
-.table-content-pills.col-actions button:first-child {
+.btn-delete {
+  font-size: 13px;
+  height: 30px;
+  padding: 8px 14px;
+  box-shadow: 0 2px 6px 0 rgba(32, 40, 42, 0.18);
+  border: 1px solid black;
+  background-color: var(--8A4);
+  color: var(--DCD) !important;
+}
+
+.table-content-pills.movie-actions button:first-child {
   border: 1px solid rgba(44, 54, 57, 0.24);
   background-color: transparent;
   box-shadow: none;
 }
 
-.table-content-pills.col-actions button:last-child {
+.table-content-pills.movie-actions button:last-child {
   border: 1px solid black;
   background-color: var(--8A4);
   color: var(--DCD);
@@ -361,19 +385,19 @@ td > div {
   background-color: var(--D9C);
 }
 
-.admin-display-control td:nth-child(1) {
+.admin-display-control.movie-section td:nth-child(1) {
   width: 30%;
 }
 
-.admin-display-control td:nth-child(2) {
+.admin-display-control.movie-section td:nth-child(2) {
   width: 24%;
 }
 
-.admin-display-control td:nth-child(3) {
+.admin-display-control.movie-section td:nth-child(3) {
   width: 16%;
 }
 
-.admin-display-control td:nth-child(4) {
+.admin-display-control.movie-section td:nth-child(4) {
   width: 25%;
 }
 
@@ -422,11 +446,7 @@ td > div {
     flex-direction: column;
   }
 
-  .admin-display-control td {
-    width: auto;
-  }
-
-  .table-content-pills.col-actions button {
+  .table-content-pills.movie-actions button {
     font-size: 12px;
     height: fit-content;
     padding: 4px 8px;
