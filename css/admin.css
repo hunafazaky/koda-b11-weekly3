@@ -432,6 +432,48 @@ td > div {
   cursor: default;
 }
 
+.form-schedule-filter {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: end;
+  margin: 0;
+}
+
+form.form-schedule-filter > div {
+  width: 100%;
+}
+
+form.form-schedule-filter {
+  margin-bottom: 16px;
+}
+
+form.form-schedule-filter > div:has(> button) {
+  width: fit-content;
+}
+
+form.form-schedule-filter select,
+form.form-schedule-filter input {
+  height: 38px;
+  line-height: 1.4;
+  font-size: 13px;
+  padding: 8px 12px;
+}
+
+form.form-schedule-filter button {
+  margin: 0;
+  padding: 0;
+  height: 30px;
+  width: 80px;
+  border-radius: 50px;
+  border: 1px solid var(--2C3x24);
+
+  font-family: var(--font-space);
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--2C3);
+  background-color: transparent;
+}
+
 @media (width < 1024px) {
   .pinned-content > div:first-child {
     grid-template-columns: repeat(2, 1fr);
