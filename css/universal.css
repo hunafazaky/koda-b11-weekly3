@@ -3,6 +3,9 @@
   justify-content: center;
   align-items: center;
   cursor: pointer;
+
+  border: 0;
+  border-radius: 50px;
 }
 
 .btn-50 {
@@ -131,6 +134,14 @@
   font-size: 12px;
 }
 
+.h-30 {
+  height: 30px;
+}
+
+.h-22 {
+  height: 22px;
+}
+
 .text-dcd {
   color: var(--DCD);
 }
@@ -196,8 +207,16 @@
   background-color: var(--D9C);
 }
 
+.bg-d8d {
+  background-color: var(--D8D);
+}
+
 .bg-c9c {
   background-color: var(--C9C);
+}
+
+.bg-cfc {
+  background-color: var(--CFC);
 }
 
 .bg-3f4 {
@@ -218,6 +237,10 @@
 
 .bg-2c3 {
   background-color: var(--2C3);
+}
+
+.bg-2c3x16 {
+  background-color: rgba(44, 54, 57, 0.16) !important;
 }
 
 .bg-8a4 {
@@ -343,6 +366,10 @@
   font-size: 14px;
 }
 
+.size-13 {
+  font-size: 13px;
+}
+
 .size-12 {
   font-size: 12px;
 }
@@ -413,13 +440,15 @@
   margin-bottom: 18px;
 }
 
-*:has(> svg) {
+*:has(> svg),
+*:has(> img[alt="svg-icon"]) {
   display: flex;
   align-items: center;
   gap: 8px;
 }
 
-svg[width="22"] {
+svg[width="22"],
+.icon-up-2 {
   position: relative;
   bottom: 2px;
 }
@@ -434,6 +463,14 @@ img[alt="show-password-icon"] {
 
 .p-12-20 {
   padding: 12px 20px;
+}
+
+.p-8-14 {
+  padding: 6px 12px;
+}
+
+.p-6-12 {
+  padding: 6px 12px;
 }
 
 .p-4-10 {
