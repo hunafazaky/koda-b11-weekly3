@@ -83,6 +83,12 @@
   gap: 18px;
 }
 
+.pinned-content > div:first-child {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
 .upcoming-showtimes {
   flex: 3;
 }
@@ -403,6 +409,14 @@ td > div {
 }
 
 @media (width < 1024px) {
+  .pinned-content > div:first-child {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pinned-content > div:nth-child(2) {
+    flex-direction: column;
+  }
+
   .table-content-pills {
     flex-wrap: wrap;
     flex-direction: column;
@@ -417,6 +431,7 @@ td > div {
     height: fit-content;
     padding: 4px 8px;
   }
+
   .admin-dashboard {
     grid-template-columns: 1fr 2fr;
     gap: 20px;
