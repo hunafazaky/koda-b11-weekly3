@@ -219,8 +219,8 @@ body {
     letter-spacing: 0;
 
     span {
-      color: var(--green-1);
-      background-color: var(--light-2);
+      color: var(--3D5);
+      background-color: var(--D2D);
       border-radius: 20px;
       padding: 2px 8px;
     }
@@ -543,13 +543,13 @@ form .promo-offer {
 
 .promo-applied-notice {
   font-family: var(--font-space);
-  background-color: var(--light-2);
+  background-color: var(--D2D);
   height: 36px;
   display: flex;
   justify-content: space-between;
   align-items: center;
   border-radius: 10px;
-  border-left: 3px solid var(--green-1);
+  border-left: 3px solid var(--3D5);
   padding: 14px;
 
   font-weight: 600;

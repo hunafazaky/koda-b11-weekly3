@@ -152,7 +152,7 @@
 }
 
 .bg-light-2 {
-  background-color: var(--light-2);
+  background-color: var(--D2D);
 }
 
 .bg-light-3 {
@@ -225,7 +225,7 @@
 }
 
 .text-green-1 {
-  color: var(--green-1);
+  color: var(--3D5);
   font-weight: 700;
 }
 
@@ -396,10 +396,10 @@
 }
 
 .confirmed-pill {
-  background-color: var(--light-2);
+  background-color: var(--D2D);
   padding: 3px 10px;
   border-radius: 50px;
-  color: var(--green-1);
+  color: var(--3D5);
   font-family: var(--font-space);
   font-weight: 700;
   font-size: 12px;
