@@ -151,7 +151,7 @@
 }
 
 .text-2c3 {
-  color: var(--2C3);
+  color: var(--2C3) !important;
 }
 
 .text-4e5 {
@@ -160,6 +160,10 @@
 
 .text-6f7 {
   color: var(--6F7);
+}
+
+.text-6f5 {
+  color: var(--6F5) !important;
 }
 
 .text-202 {
@@ -487,4 +491,8 @@ img[alt="show-password-icon"] {
 
 .letter-2 {
   letter-spacing: 2px;
+}
+
+.hide {
+  display: none !important;
 }
