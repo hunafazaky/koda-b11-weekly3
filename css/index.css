@@ -627,19 +627,19 @@ form .promo-offer {
   gap: 20px;
 }
 
-.ticket-picker.card.bg-light-main {
+.ticket-picker.card.bg-dcd {
   position: relative;
   display: flex;
   align-items: center;
   gap: 18px;
 }
 
-.payment-picker.card.bg-light-main {
+.payment-picker.card.bg-dcd {
   display: flex;
   flex-direction: column;
 }
 
-.payment-picker.card.bg-light-main h2 {
+.payment-picker.card.bg-dcd h2 {
   color: var(--2C3);
   font-weight: 700;
   font-size: 20px;
@@ -660,7 +660,7 @@ form .promo-offer {
   margin-bottom: 14px;
 }
 
-.ticket-picker.card.bg-dark-main {
+.ticket-picker.card.bg-202 {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -668,7 +668,7 @@ form .promo-offer {
   padding: 36px 140px;
 }
 
-.ticket-picker.card.bg-dark-main > div:nth-child(1) {
+.ticket-picker.card.bg-202 > div:nth-child(1) {
   display: flex;
   align-items: center;
   gap: 16px;
@@ -688,7 +688,7 @@ form .promo-offer {
   }
 }
 
-.ticket-picker.card.bg-dark-main > div:nth-child(2) {
+.ticket-picker.card.bg-202 > div:nth-child(2) {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -709,7 +709,7 @@ form .promo-offer {
   }
 }
 
-.ticket-picker.card.bg-dark-main > p:last-child {
+.ticket-picker.card.bg-202 > p:last-child {
   color: rgba(157, 165, 160, 1);
   font-family: var(--font-space);
   font-weight: 500;
@@ -798,7 +798,7 @@ form .promo-offer {
   vertical-align: middle;
 }
 
-.ticket-picker.card.bg-light-main p {
+.ticket-picker.card.bg-dcd p {
   color: var(--4E5);
   font-weight: 500;
   font-size: 13.4px;
@@ -810,7 +810,7 @@ form .promo-offer {
   gap: 8px;
 }
 
-.ticket-picker.card.bg-light-main > button:first-child {
+.ticket-picker.card.bg-dcd > button:first-child {
   border: 1px solid rgba(44, 54, 57, 0.24);
   position: absolute;
   top: 20px;
@@ -1095,7 +1095,7 @@ form .promo-offer {
   width: 50%;
 }
 
-.payment-receipt .text-mono {
+.payment-receipt .font-mono {
   margin-bottom: 16px;
 }
 
@@ -1113,7 +1113,7 @@ form .promo-offer {
   corner-bottom-right-shape: scoop;
 }
 
-.payment-receipt .card.bg-light-main {
+.payment-receipt .card.bg-dcd {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1297,7 +1297,7 @@ MEDIA QUERY
     gap: 12px;
   }
 
-  .ticket-picker.card.bg-dark-main {
+  .ticket-picker.card.bg-202 {
     gap: 18px;
     padding: 20px 72px;
   }
@@ -1383,7 +1383,7 @@ MEDIA QUERY
 
 /* Small */
 @media (width < 640px) {
-  .ticket-picker.card.bg-dark-main {
+  .ticket-picker.card.bg-202 {
     gap: 8px;
     padding: 12px;
   }

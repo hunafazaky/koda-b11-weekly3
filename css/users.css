@@ -62,7 +62,7 @@
 }
 
 .user-tickets-main .card.bg-green-light,
-.user-tickets-main .card.bg-light-main {
+.user-tickets-main .card.bg-dcd {
   display: flex;
   padding: 12px 16px;
 }
@@ -74,7 +74,7 @@
   /* height: 46px; */
 }
 
-.user-tickets-main .card.bg-light-main {
+.user-tickets-main .card.bg-dcd {
   border-radius: 0;
   border-radius: 0 0 20px 20px;
   flex-direction: column;

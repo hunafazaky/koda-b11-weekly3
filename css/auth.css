@@ -20,7 +20,7 @@
   justify-content: space-between;
 }
 
-.auth-container .card.bg-light-main {
+.auth-container .card.bg-dcd {
   border-radius: 0 28px 28px 0;
 }
 
@@ -109,7 +109,7 @@ MEDIA QUERY
     border-top: 8px solid var(--A27);
   }
 
-  .auth-container .card.bg-light-main {
+  .auth-container .card.bg-dcd {
     border-radius: 0 0 28px 28px;
   }
 }
