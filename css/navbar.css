@@ -1,7 +1,7 @@
 /* NAV */
 nav {
   font-family: var(--font-baloo);
-  background-color: var(--color-main);
+  background-color: var(--2C3x);
   height: 72px;
   padding: 0 42px;
   display: flex;
@@ -24,7 +24,7 @@ nav .nav-menu {
   gap: 10px;
   align-items: center;
   text-decoration: none;
-  color: var(--light-main);
+  color: var(--DCD);
   font-weight: 800;
   font-size: 23px;
 }

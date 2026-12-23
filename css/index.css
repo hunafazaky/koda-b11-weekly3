@@ -37,7 +37,7 @@ body {
 
 .card-box-light > div {
   flex: 1;
-  background-color: var(--light-main);
+  background-color: var(--DCD);
   padding: 20px;
   border-radius: 16px;
 }
@@ -47,7 +47,7 @@ body {
   line-height: 20px;
   letter-spacing: 0.1px;
   font-weight: 700;
-  color: var(--color-main);
+  color: var(--2C3x);
   margin-bottom: 10px;
 }
 
@@ -66,7 +66,7 @@ body {
 }
 
 .movie-card {
-  background-color: var(--light-main);
+  background-color: var(--DCD);
   border-radius: 16px;
 }
 
@@ -81,8 +81,8 @@ body {
     line-height: 14px;
     letter-spacing: 0;
     padding: 4px 10px;
-    color: var(--light-main);
-    background-color: var(--dark-main);
+    color: var(--DCD);
+    background-color: var(--202);
     bottom: 12px;
     left: 12px;
     border-radius: 20px;
@@ -103,14 +103,14 @@ body {
   line-height: 20px;
   letter-spacing: 0.1px;
   font-weight: 700;
-  color: var(--color-main);
+  color: var(--2C3x);
   margin-top: 8.5px;
   height: 46px;
   overflow: hidden;
 }
 
 .movie-card .card-main h3:hover {
-  color: var(--brown-2);
+  color: var(--A27);
 }
 
 .movie-card .card-main span {
@@ -164,8 +164,8 @@ body {
   display: flex;
   flex-direction: column;
   width: fit-content;
-  background-color: var(--dark-main);
-  color: var(--light-main);
+  background-color: var(--202);
+  color: var(--DCD);
   border-radius: 16px;
   padding: 10px 15px;
   margin-bottom: 18px;
@@ -188,8 +188,8 @@ body {
   display: flex;
   flex-direction: column;
   width: 30%;
-  background-color: var(--light-3);
-  color: var(--light-main);
+  background-color: var(--E9E);
+  color: var(--DCD);
   border: 1px solid rgba(44, 54, 57, 0.16);
   border-radius: 16px;
   padding: 10px 15px;
@@ -197,7 +197,7 @@ body {
 
   > span:first-child {
     font-family: var(--font-baloo);
-    color: var(--color-main);
+    color: var(--2C3x);
     font-weight: 700;
     font-size: 23px;
     line-height: 25px;
@@ -213,7 +213,7 @@ body {
   }
 
   > span:nth-child(3) {
-    color: var(--color-main);
+    color: var(--2C3x);
     font-weight: 600;
     font-size: 12px;
     letter-spacing: 0;
@@ -258,7 +258,7 @@ body {
 }
 
 .movie-cards-compact div:last-child {
-  color: var(--light-main);
+  color: var(--DCD);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -278,11 +278,11 @@ body {
   }
 
   span:nth-child(2) {
-    color: var(--light-1);
+    color: var(--C1C);
     margin-bottom: 7px;
   }
   span:nth-child(3) {
-    color: var(--brown-3);
+    color: var(--D9C);
   }
 }
 
@@ -383,7 +383,7 @@ form {
 
   input,
   select {
-    background-color: var(--light-3);
+    background-color: var(--E9E);
     border: 1px solid rgba(44, 54, 57, 0.22);
     height: 43.5px;
     border-radius: 10px;
@@ -407,7 +407,7 @@ form {
 
 .movie-filters > div:first-child {
   flex: 1;
-  background-color: var(--light-main);
+  background-color: var(--DCD);
   padding: 20px;
   border-radius: 16px;
 
@@ -467,7 +467,7 @@ form {
   align-items: center;
   width: 38px;
   aspect-ratio: 1/1;
-  color: var(--light-main);
+  color: var(--DCD);
   background-color: rgba(220, 215, 201, 0.07);
   border: 1px solid rgba(220, 215, 201, 0.24);
   border-radius: 100px;
@@ -476,8 +476,8 @@ form {
 }
 
 .pagination .pagination-active {
-  background-color: var(--brown-2);
-  color: var(--dark-main);
+  background-color: var(--A27);
+  color: var(--202);
 }
 
 .pagination .pagination-elipse {
@@ -515,7 +515,7 @@ form .input-promo input {
 form .input-promo button {
   width: 68px;
   height: 36px;
-  background-color: var(--brown-2);
+  background-color: var(--A27);
   border: none;
   border-radius: 50px;
   font-weight: 600;
@@ -673,7 +673,7 @@ form .promo-offer {
   align-items: center;
   gap: 16px;
 
-  color: var(--light-1);
+  color: var(--C1C);
   font-weight: 500;
   font-size: 12px;
   line-height: 20px;
@@ -699,7 +699,7 @@ form .promo-offer {
 
   p {
     font-family: var(--font-space);
-    color: var(--dark-main);
+    color: var(--202);
     font-weight: 700;
     font-size: 10px;
     line-height: 16px;
@@ -1135,7 +1135,7 @@ form .promo-offer {
 
 .payment-receipt .check-icon {
   padding: 20px;
-  background-color: var(--brown-2);
+  background-color: var(--A27);
   border-radius: 50%;
 }
 
@@ -1167,7 +1167,7 @@ form .promo-offer {
 
 .payment-receipt h1,
 h2 {
-  color: var(--light-main);
+  color: var(--DCD);
   font-weight: 700;
   vertical-align: middle;
 }
@@ -1175,7 +1175,7 @@ h2 {
 .text-d36-light {
   font-family: var(--font-baloo);
   font-size: 36px;
-  color: var(--light-main);
+  color: var(--DCD);
 }
 
 .payment-receipt h2 {
@@ -1188,7 +1188,7 @@ h2 {
 .text-b16 {
   font-family: var(--font-space);
   font-size: 16px;
-  color: var(--light-1);
+  color: var(--C1C);
 }
 
 .text-center {
@@ -1213,14 +1213,14 @@ form.payment-option {
 }
 
 form.payment-option > div:has(input:checked) {
-  background-color: var(--brown-3);
+  background-color: var(--D9C);
   border-color: rgba(111, 82, 58, 1);
 }
 
 form.payment-option > div {
   display: flex;
   flex-direction: row;
-  background: var(--light-3);
+  background: var(--E9E);
   border: 1px solid rgba(44, 54, 57, 0.22);
   border-radius: 14px;
   padding: 14px;
@@ -1234,7 +1234,7 @@ form.payment-option > div {
   label > div:first-child {
     width: 38px;
     aspect-ratio: 1/1;
-    background-color: var(--light-main);
+    background-color: var(--DCD);
     justify-content: center;
     align-items: center;
   }

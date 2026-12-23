@@ -14,7 +14,7 @@
 
 .auth-container .card.bg-green-light {
   border-radius: 28px 0 0 28px;
-  border-left: 8px solid var(--brown-2);
+  border-left: 8px solid var(--A27);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -106,7 +106,7 @@ MEDIA QUERY
   .auth-container .card.bg-green-light {
     border-radius: 28px 28px 0 0;
     border-left: none;
-    border-top: 8px solid var(--brown-2);
+    border-top: 8px solid var(--A27);
   }
 
   .auth-container .card.bg-light-main {

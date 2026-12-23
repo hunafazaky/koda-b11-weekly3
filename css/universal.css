@@ -13,7 +13,7 @@
   border: none;
   border-radius: 40px;
   background-color: transparent;
-  color: var(--dark-main);
+  color: var(--202);
   font-weight: 600;
   font-size: 16px;
 }
@@ -75,7 +75,7 @@
   border: none;
   border-radius: 40px;
   background-color: transparent;
-  color: var(--brown-3);
+  color: var(--D9C);
   font-weight: 600;
   font-size: 14px;
 
@@ -92,7 +92,7 @@
   border: none;
   border-radius: 30px;
   background-color: transparent;
-  color: var(--dark-main);
+  color: var(--202);
   font-weight: 600;
   font-size: 13px;
 
@@ -110,10 +110,10 @@
   height: 28px;
   line-height: 14px;
   padding: 6px 28px;
-  border: 1px solid var(--brown-2);
+  border: 1px solid var(--A27);
   border-radius: 30px;
   background-color: transparent;
-  color: var(--brown-3);
+  color: var(--D9C);
   font-weight: 600;
   font-size: 12px;
 }
@@ -123,24 +123,24 @@
   height: 24px;
   line-height: 12px;
   padding: 4px 9px;
-  border: 1px solid color-mix(in srgb, var(--color-main), transparent 84%);
+  border: 1px solid color-mix(in srgb, var(--2C3x), transparent 84%);
   border-radius: 30px;
   background-color: transparent;
-  color: var(--color-main);
+  color: var(--2C3x);
   font-weight: 600;
   font-size: 12px;
 }
 
 .bg-brown-1 {
-  background-color: var(--brown-1);
+  background-color: var(--A27x);
 }
 
 .bg-brown-2 {
-  background-color: var(--brown-2);
+  background-color: var(--A27);
 }
 
 .bg-brown-3 {
-  background-color: var(--brown-3);
+  background-color: var(--D9C);
 }
 
 .bg-brown-4 {
@@ -148,7 +148,7 @@
 }
 
 .bg-green-2 {
-  background-color: var(--green-2);
+  background-color: var(--3F4);
 }
 
 .bg-light-2 {
@@ -156,7 +156,7 @@
 }
 
 .bg-light-3 {
-  background-color: var(--light-3);
+  background-color: var(--E9E);
 }
 
 .bg-transparent-1 {
@@ -165,11 +165,11 @@
 }
 
 .text-light-main {
-  color: var(--light-main);
+  color: var(--DCD);
 }
 
 .bg-light-main {
-  background-color: var(--light-main);
+  background-color: var(--DCD);
 }
 
 .bg-green-light {
@@ -177,7 +177,7 @@
 }
 
 .text-light-1 {
-  color: var(--light-1);
+  color: var(--C1C);
 }
 
 .text-color-main-bold {
@@ -197,31 +197,31 @@
 }
 
 .bg-red-1 {
-  background-color: var(--red-1);
+  background-color: var(--8A4);
 }
 
 .text-dark-main {
-  color: var(--dark-main) !important;
+  color: var(--202) !important;
 }
 
 .bg-dark-main {
-  background-color: var(--dark-main);
+  background-color: var(--202);
 }
 
 .text-brown-1 {
-  color: var(--brown-1);
+  color: var(--A27x);
 }
 
 .text-brown-2 {
-  color: var(--brown-2);
+  color: var(--A27);
 }
 
 .text-brown-3 {
-  color: var(--brown-3);
+  color: var(--D9C);
 }
 
 .text-brown-5 {
-  color: var(--brown-5);
+  color: var(--6F5);
 }
 
 .text-green-1 {
@@ -261,14 +261,14 @@
   line-height: 14px;
   letter-spacing: 0.4px;
   padding: 4px 10px;
-  background-color: var(--light-main);
+  background-color: var(--DCD);
   top: 12px;
   right: 12px;
   border-radius: 20px;
 }
 
 .icon-circle {
-  background-color: var(--brown-2);
+  background-color: var(--A27);
   padding: 17px;
   border-radius: 50%;
 }
@@ -364,7 +364,7 @@
 }
 
 .text-mute-3 {
-  color: var(--mute-3);
+  color: var(--9DA);
 }
 
 .uppercase {

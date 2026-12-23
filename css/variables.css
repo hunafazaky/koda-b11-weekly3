@@ -1,24 +1,24 @@
 @import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap");
 
 :root {
-  --color-main: #2c3639f7;
+  --2C3x: #2c3639f7;
   --2C3: #2c3639;
+  --A27x: #a27b5c42;
+  --A27: #a27b5c;
   --4E5: #4e5b5b;
   --6F7: #6f7b79;
-  --mute-3: #9da5a0;
-  --light-main: #dcd7c9;
-  --brown-1: #a27b5c42;
-  --brown-2: #a27b5c;
-  --brown-3: #d9c8b5;
+  --9DA: #9da5a0;
+  --DCD: #dcd7c9;
+  --D9C: #d9c8b5;
   --C9C: #c9c2b3;
-  --brown-5: #6f523a;
-  --dark-main: #20282a;
-  --light-1: #c1c4bc;
+  --6F5: #6f523a;
+  --202: #20282a;
+  --C1C: #c1c4bc;
   --D2D: #d2dbd2;
-  --light-3: #e9e5dc;
+  --E9E: #e9e5dc;
   --3D5: #3d5646;
-  --green-2: #3f4e4f;
-  --red-1: #8a4b3c;
+  --3F4: #3f4e4f;
+  --8A4: #8a4b3c;
   --font-baloo: "Baloo 2", system-ui, sans-serif;
   --font-space: "Space Grotesk", system-ui, sans-serif;
   --font-mono: "Cascadia Mono", ui-monospace, Consolas, monospace;
