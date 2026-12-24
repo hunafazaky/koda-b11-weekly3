@@ -546,10 +546,6 @@ form.form-schedule-filter button {
   width: 34px;
 }
 
-.overlayed-body {
-  position: relative;
-}
-
 .overlay-container {
   position: absolute;
   inset: 0;
