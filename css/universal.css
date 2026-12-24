@@ -143,7 +143,7 @@
 }
 
 .text-dcd {
-  color: var(--DCD);
+  color: var(--DCD) !important;
 }
 
 .text-c1c {
@@ -237,6 +237,14 @@
 
 .bg-dcd {
   background-color: var(--DCD);
+}
+
+.bg-dcdx8 {
+  background-color: var(--DCDx8);
+}
+
+.border-dcdx28 {
+  border: 1px solid var(--DCDx28);
 }
 
 .bg-2c3 {
@@ -459,6 +467,11 @@ svg[width="22"],
 .icon-up-2 {
   position: relative;
   bottom: 2px;
+}
+
+.small-icon {
+  position: relative;
+  left: 2px;
 }
 
 img[alt="show-password-icon"] {
