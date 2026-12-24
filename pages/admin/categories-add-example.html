@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/index.css">
+  <link rel="stylesheet" href="/css/admin.css">
+  <title>CinePop</title>
+</head>
+
+<body class="overlayed-body">
+  <div class="ticket-popup">
+    <div>
+      <div class="popup-header card bg-dcd">
+        <p class="font-baloo fw-700 size-20 text-2c3">
+          <img src="/assets/svg/category-dark-24.svg" alt="svg-icon">
+          Add category
+        </p>
+        <a href="/pages/admin/categories.html" class="btn exit-popup bg-c9c">
+          <img src="/assets/icons/cross.svg" alt="close">
+        </a>
+      </div>
+      <div class="popup-main card bg-dcd">
+        <form action="">
+          <div>
+            <label for="">Name</label>
+            <input type="text" name="" id="" placeholder="e.g. Documentary" value="Anime">
+          </div>
+          <div>
+            <p class="label-style">Preview</p>
+            <div class="poster-preview-box">
+              <p class="category-preview">
+                <img src="/assets/svg/sun-dark-14.svg" alt="svg">
+                Anime
+              </p>
+              <p class="font-space size-13 text-4e5">How this category looks on movie
+                cards and filters.</p>
+            </div>
+          </div>
+          <div>
+            <p class="label-style">Icon</p>
+            <div class="poster-icon-box flex-start">
+              <button type="button" class="btn poster-icon bg-c9c">
+                <img src="/assets/svg/movie-dark-18.svg" alt="svg-poster-icon">
+              </button>
+              <button type="button" class="btn poster-icon bg-c9c">
+                <img src="/assets/svg/bolt-dark-18.svg" alt="svg-poster-icon">
+              </button>
+              <a type="button" class="btn poster-icon bg-2c3">
+                <img src="/assets/svg/sun-light-18.svg" alt="svg-poster-icon">
+              </a>
+            </div>
+          </div>
+          <div>
+            <p class="label-style">Icon</p>
+            <div class="poster-gradient-box flex-start">
+              <button type="button" class="btn poster-icon bg-d9c poster-gradient-active"></button>
+              <button type="button" class="btn poster-icon bg-e9e"></button>
+            </div>
+          </div>
+        </form>
+      </div>
+      <div class="popup-footer card bg-e9e">
+        <a class="btn bg-c9c font-space fw-600 size-14 text-2c3" href="/pages/users/tickets.html">Cancel</a>
+        <a class="btn bg-a27 font-space fw-600 size-14 text-202" href="">
+          <img src="/assets/svg/save-black-16.svg" alt="svg-icon">
+          Add category</a>
+      </div>
+    </div>
+  </div>
+  <nav>
+    <a href="/index.html" class="brand-logo">
+      <img src="/assets/icons/logo-header.svg" alt="logo">
+      <span>CinePop</span>
+    </a>
+    <div class="nav-menu">
+      <a href="/index.html" class="btn-40 text-c1c">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M2.63317 1.25977H12.4864C13.2449 1.25977 13.8598 1.87466 13.8598 2.63317V12.4864C13.8598 13.2449 13.2449 13.8598 12.4864 13.8598H2.63317C1.87466 13.8598 1.25977 13.2449 1.25977 12.4864V2.63317C1.25977 1.87466 1.87466 1.25977 2.63317 1.25977Z"
+            stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+          <path d="M4.41003 1.25977V13.8598" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M10.71 1.25977V13.8598" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M1.26001 7.56006H13.86" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M1.26001 4.41016H4.40943" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M1.26001 10.71H4.40943" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M10.71 10.71H13.8594" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+          <path d="M10.71 4.41016H13.8594" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+        </svg>
+        Now Showing</a>
+      <a href="/pages/movies/browse.html" class="btn-40 text-c1c">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M11.97 6.93014C11.97 9.71365 9.71353 11.9701 6.93001 11.9701C4.1465 11.9701 1.89001 9.71365 1.89001 6.93014C1.89001 4.14662 4.1465 1.89014 6.93001 1.89014C9.71353 1.89014 11.97 4.14662 11.97 6.93014Z"
+            stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+          <path d="M13.2295 13.2293L10.4895 10.4893" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#C1C4BC" />
+        </svg>
+        Search movies</a>
+      <a href="/pages/users/tickets.html" class="btn-40 bg-a27x">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M3.15014 1.88965H11.9701C12.666 1.88965 13.2301 2.45377 13.2301 3.14965V11.9696C13.2301 12.6655 12.666 13.2296 11.9701 13.2296H3.15014C2.45426 13.2296 1.89014 12.6655 1.89014 11.9696V3.14965C1.89014 2.45377 2.45426 1.88965 3.15014 1.88965Z"
+            stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke="#D9C8B5" />
+          <path d="M1.89014 5.66992H13.2301" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#D9C8B5" />
+          <path d="M5.66992 13.2299V5.66992" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
+            stroke="#D9C8B5" />
+        </svg>
+        Admin panel</a>
+      <a href="/pages/users/profile-nav-popup.html" class="btn-user">
+        <div class="text-2c3">A</div>
+        <div>
+          <span class="text-dcd">Administrator</span>
+          <span class="text-d9c">ADMIN</span>
+        </div>
+        <div class="text-c1c">
+          <img src="/assets/icons/point-down.svg" alt="icon">
+        </div>
+      </a>
+    </div>
+  </nav>
+  <main>
+    <section class="admin-dashboard">
+      <div class="admin-navigation">
+        <div class="admin-navigation-header">
+          <p class="font-space fw-600 size-10 text-d9c uppercase letter-2">box office</p>
+          <p class="font-baloo fw-700 size-20 text-dcd">CinePop</p>
+        </div>
+        <ul class="admin-navigation-menu">
+          <li>
+            <a href="/pages/admin/dashboard.html">
+              <img src="/assets/svg/dashboard-light-15.svg" alt="svg-icon">
+              Dashboard</a>
+          </li>
+          <li>
+            <a href="/pages/admin/movies.html">
+              <img src="/assets/svg/movie-light-15.svg" alt="svg-icon">
+              Movies</a>
+            <span>50</span>
+          </li>
+          <li class="menu-active">
+            <a href="/pages/admin/categories.html">
+              <img src="/assets/svg/category-dark-15.svg" alt="svg-icon">
+              Categories</a>
+            <span>10</span>
+          </li>
+          <li>
+            <a href="/pages/admin/studios.html">
+              <img src="/assets/svg/studio-light-15.svg" alt="svg-icon">
+              Studios</a>
+            <span>2</span>
+          </li>
+          <li>
+            <a href="/pages/admin/schedules.html">
+              <img src="/assets/svg/schedule-light-15.svg" alt="svg-icon">
+              Schedules</a>
+            <span>42</span>
+          </li>
+          <li>
+            <a href="/pages/admin/promos.html">
+              <img src="/assets/svg/promo-light-15.svg" alt="svg-icon">
+              Promos</a>
+            <span>3</span>
+          </li>
+          <li>
+            <a href="/pages/admin/bookings.html">
+              <img src="/assets/svg/booking-light-15.svg" alt="svg-icon">
+              Bookings</a>
+            <span>4</span>
+          </li>
+          <li>
+            <a href="/pages/admin/users.html">
+              <img src="/assets/svg/user-light-15.svg" alt="svg-icon">
+              Users</a>
+            <span>2</span>
+          </li>
+        </ul>
+        <p class="admin-navigation-footer size-12 text-9da">
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_12_6166)">
+              <path
+                d="M5.91981 10.853C5.91981 10.853 9.86648 8.87966 9.86648 5.91966V2.46633L5.91981 0.986328L1.97314 2.46633V5.91966C1.97314 8.87966 5.91981 10.853 5.91981 10.853Z"
+                stroke-width="0.986667" stroke-linecap="round" stroke-linejoin="round" stroke="#D9C8B5" />
+            </g>
+            <defs>
+              <clipPath id="clip0_12_6166">
+                <rect width="11.84" height="11.84" fill="white" />
+              </clipPath>
+            </defs>
+          </svg>
+          Signed in as admin
+        </p>
+      </div>
+      <div class="admin-display">
+        <div class="admin-display-header">
+          <div>
+            <h1 class="font-baloo fw-700 size-42 text-dcd">Categories</h1>
+            <p class="font-space size-14 text-c1c">Genres and collections customers can filter by on the home page.
+            </p>
+          </div>
+          <div>
+            <a href="" class="btn-40 p-12-20 font-space fw-600 text-202 bg-a27">
+              <img src="/assets/svg/plus-dark-16.svg" alt="svg-icon">
+              Add category</a>
+          </div>
+        </div>
+        <div class="admin-display-control">
+          <div>
+            <div class="card bg-dcd">
+              <h2 class="section-title">All categories</h2>
+              <p class="section-caption">
+                10 categories
+              </p>
+              <div class="table-container">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>category</th>
+                      <th>used by</th>
+                      <th>actions</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>
+                        <div class="table-content-pills">
+                          <button class="btn h-22 p-6-12 bg-d2d" type="button">
+                            <img src="/assets/svg/chip-dark-11.svg" alt="svg-icon">
+                            Sci-Fi</button>
+                        </div>
+                      </td>
+                      <td>
+                        <p class="showtime-status is-show">
+                          21 movies
+                        </p>
+                      </td>
+                      <td>
+                        <div class="table-content-pills">
+                          <button type="button" class="btn btn-edit">
+                            <img src="/assets/svg/edit-dark-14.svg" alt="svg-icon">
+                            Edit</button>
+                          <button type="button" class="btn btn-delete">
+                            <img src="/assets/svg/trash-light-14.svg" alt="svg-icon">
+                            Delete</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="table-content-pills">
+                          <button class="btn h-22 p-6-12 bg-cfc" type="button">
+                            <img src="/assets/svg/beats-dark-11.svg" alt="svg-icon">
+                            Thriller</button>
+                        </div>
+                      </td>
+                      <td>
+                        <p class="showtime-status is-show">
+                          24 movies
+                        </p>
+                      </td>
+                      <td>
+                        <div class="table-content-pills">
+                          <button type="button" class="btn btn-edit">
+                            <img src="/assets/svg/edit-dark-14.svg" alt="svg-icon">
+                            Edit</button>
+                          <button type="button" class="btn btn-delete">
+                            <img src="/assets/svg/trash-light-14.svg" alt="svg-icon">
+                            Delete</button>
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="pagination">
+                <div>
+                  <a class="pagination-mute">
+                    <img src="/assets/svg/arrow-left-dark-14.svg" alt="svg-icon">
+                  </a>
+                  <a href="/pages/admin/movies.html" class="pagination-active">1</a>
+                  <a href="/pages/admin/movies-2.html">2</a>
+                  <a href="/pages/admin/movies-3.html">3</a>
+                  <a>4</a>
+                  <a>5</a>
+                  <a href="/pages/admin/movies-2.html">
+                    <img src="/assets/svg/arrow-right-dark-14.svg" alt="svg-icon">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="info">
+      <div>
+        <a href="/index.html" class="brand-logo">
+          <img src="/assets/icons/logo-header.svg" alt="logo">
+          <span>CinePop</span>
+        </a>
+        <p>Pick tonight's movie, choose your seat, and walk in <br>
+          with a ticket already in your pocket.</p>
+      </div>
+      <div>
+        <div class="footer-menu">
+          <h4>EXPLORE</h4>
+          <a href="">Now Showing</a>
+          <a href="">Browse all movies</a>
+          <a href="">Log In</a>
+          <a href="">Sign Up</a>
+        </div>
+        <div class="footer-menu">
+          <h4>BOX OFFICE</h4>
+          <a href="">Admin Panel</a>
+          <a href="">Schedules</a>
+        </div>
+      </div>
+    </div>
+    <span class="copyright">
+      @ 2026 CinePop.
+    </span>
+  </footer>
+</body>
+
+</html>
