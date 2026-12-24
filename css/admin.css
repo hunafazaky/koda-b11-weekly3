@@ -328,7 +328,8 @@ td > div {
   flex-wrap: wrap;
 }
 
-.table-content-pills button {
+.table-content-pills button,
+.table-content-pills a {
   font-family: var(--font-space);
   font-weight: 600;
   font-size: 12px;
@@ -355,7 +356,8 @@ td > div {
   color: var(--DCD) !important;
 }
 
-.table-content-pills.movie-actions button:first-child {
+.table-content-pills.movie-actions button:first-child,
+.btn-view {
   border: 1px solid rgba(44, 54, 57, 0.24);
   background-color: transparent;
   box-shadow: none;
