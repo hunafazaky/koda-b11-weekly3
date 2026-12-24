@@ -382,7 +382,8 @@ form {
   }
 
   input,
-  select {
+  select,
+  textarea {
     background-color: var(--E9E);
     border: 1px solid rgba(44, 54, 57, 0.22);
     height: 43.5px;
@@ -390,6 +391,10 @@ form {
     padding: 12px 14px;
     font-size: 14px;
     letter-spacing: 0;
+  }
+
+  textarea {
+    min-height: 100px;
   }
 
   input {

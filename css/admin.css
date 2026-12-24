@@ -440,6 +440,34 @@ td > div {
   margin: 0;
 }
 
+.form-horizontal {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.form-horizontal > div {
+  width: 100%;
+}
+
+.form-checkbox {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+
+.form-checkbox > input[type="checkbox"] {
+  display: block;
+}
+
+.form-checkbox > label,
+.form-checkbox > input {
+  height: fit-content;
+}
+
 form.form-schedule-filter > div {
   width: 100%;
 }
@@ -477,6 +505,26 @@ form.form-schedule-filter button {
 
 .table-user-profile-image {
   width: 34px;
+}
+
+.overlayed-body {
+  position: relative;
+}
+
+.overlay-container {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background-color: var(--202x80);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card.add-movie-section {
+  background-color: var(--DCD);
+  max-width: 60%;
 }
 
 @media (width < 1024px) {
