@@ -577,9 +577,10 @@ img[alt="show-password-icon"] {
   align-items: center;
 }
 
-/* .ticket-popup > div {
-  transform: scale(80%);
-} */
+.ticket-popup > div {
+  width: 60%;
+  /* transform: scale(80%); */
+}
 
 .overlayed-body {
   position: relative;

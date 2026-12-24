@@ -13,71 +13,56 @@
   <div class="ticket-popup">
     <div>
       <div class="popup-header card bg-dcd">
-        <p class="font-baloo fw-700 size-20 text-2c3 icon-tag">Your ticket</p>
-        <a href="/pages/users/tickets.html" class="btn exit-popup bg-c9c">
+        <p class="font-baloo fw-700 size-20 text-2c3">
+          <img src="/assets/svg/category-dark-24.svg" alt="svg-icon">
+          Add category
+        </p>
+        <a href="/pages/admin/categories.html" class="btn exit-popup bg-c9c">
           <img src="/assets/icons/cross.svg" alt="close">
         </a>
       </div>
       <div class="popup-main card bg-dcd">
-        <div class="payment-receipt">
-          <div class="card bg-green-light">
-            <div>
-              <p class="font-baloo text-dcd size-22 fw-700">Avengers: Doomsday</p>
-              <p class="font-space text-dcd size-12 fw-500">Tue, 22 Dec · 12:30</p>
-            </div>
-            <div class="confirmed-pill icon-circle-check">Confirmed</div>
+        <form action="">
+          <div>
+            <label for="">Name</label>
+            <input type="text" name="" id="" placeholder="e.g. Documentary">
           </div>
-          <div class="card bg-dcd">
-            <p class="font-space text-mute size-10 fw-600 uppercase icon-tag-xs">Booking code</p>
-            <p class="font-mono fw-700 size-22 text-2c3">CP-DNKMN9</p>
-            <div class="receipt-info">
-
-              <div>
-                <p class="font-space text-mute size-10 fw-600 uppercase icon-calendar-xs">Date</p>
-                <p class="font-space fw-600 size-16 text-2c3">Tuesday, 22 December 2026</p>
-              </div>
-              <div>
-                <p class="font-space text-mute size-10 fw-600 uppercase icon-tv-xs">Studio</p>
-                <p class="font-space fw-600 size-16 text-2c3">Studio 2 - Velvet Room</p>
-              </div>
-              <div>
-                <p class="font-space text-mute size-10 fw-600 uppercase icon-card-xs">Payment method</p>
-                <p class="font-space fw-600 size-16 text-2c3">Card</p>
-              </div>
-              <div>
-                <p class="font-space text-mute size-10 fw-600 uppercase icon-seat-xs">Seats</p>
-                <div class="seat-selected-list">
-                  <span class="btn-24 bg-2c3 text-dcd">D4</span>
-                  <span class="btn-24 bg-2c3 text-dcd">D5</span>
-                </div>
-              </div>
-              <div>
-                <p class="font-space text-mute size-10 fw-600 uppercase icon-clock-xs">Showtime</p>
-                <p class="font-space fw-600 size-16 text-2c3">12:30</p>
-              </div>
-              <div>
-                <p class="font-space text-mute size-10 fw-600 uppercase icon-card-xs">Total Paid</p>
-                <p class="font-space fw-600 size-16 text-2c3">Rp 72.000</p>
-              </div>
+          <div>
+            <p class="label-style">Preview</p>
+            <div class="poster-preview-box">
+              <p class="category-preview">
+                <img src="/assets/svg/tag-dark-14.svg" alt="svg">
+                Category name
+              </p>
+              <p class="font-space size-13 text-4e5">How this category looks on movie
+                cards and filters.</p>
             </div>
-            <p class="receipt-total flex-between flex-align-center">
-              <span class="font-space size-14">
-                <span class="fw-600 text-2c3">2 seats × Rp 40.000 ·</span>
-                <span class="fw-700 text-3d5">POPCORN10 - Rp 8.000</span>
-              </span>
-              <span class="font-baloo fw-900 size-20 text-2c3">Rp 72.000</span>
-            </p>
-            <img class="barcode" src="/assets/images/barcode.png" alt="barcode">
-            <p class="font-space size-12 text-4e5 text-center">Show this code at the door and arrive 10 minutes
-              before
-              showtime.
-            </p>
           </div>
-        </div>
+          <div>
+            <p class="label-style">Icon</p>
+            <div class="poster-icon-box flex-start">
+              <button type="button" class="btn poster-icon bg-c9c">
+                <img src="/assets/svg/movie-dark-18.svg" alt="svg-poster-icon">
+              </button>
+              <button type="button" class="btn poster-icon bg-c9c">
+                <img src="/assets/svg/bolt-dark-18.svg" alt="svg-poster-icon">
+              </button>
+            </div>
+          </div>
+          <div>
+            <p class="label-style">Icon</p>
+            <div class="poster-gradient-box flex-start">
+              <button type="button" class="btn poster-icon bg-d9c poster-gradient-active"></button>
+              <button type="button" class="btn poster-icon bg-e9e"></button>
+            </div>
+          </div>
+        </form>
       </div>
       <div class="popup-footer card bg-e9e">
-        <a class="btn bg-c9c font-space fw-600 size-14 text-2c3" href="/pages/users/tickets.html">Close</a>
-        <a class="btn bg-a27 font-space fw-600 size-14 text-202 icon-print" href="">Print ticket</a>
+        <a class="btn bg-c9c font-space fw-600 size-14 text-2c3" href="/pages/users/tickets.html">Cancel</a>
+        <a class="btn bg-a27 font-space fw-600 size-14 text-202" href="">
+          <img src="/assets/svg/save-black-16.svg" alt="svg-icon">
+          Add category</a>
       </div>
     </div>
   </div>

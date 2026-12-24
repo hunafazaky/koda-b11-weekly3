@@ -480,6 +480,22 @@ td > div {
   gap: 14px;
 }
 
+.category-preview {
+  padding: 6px 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+
+  font-family: var(--font-space);
+  font-weight: 600;
+  font-size: 14px;
+
+  background-color: #d9c8b5;
+  border: 1px solid #2c363929;
+  border-radius: 50px;
+}
+
 .poster-icon-box {
   background-color: var(--E9E);
   border-radius: 14px;
