@@ -8,6 +8,11 @@
   border-radius: 50px;
 }
 
+.reset {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
 .btn-50 {
   cursor: pointer;
   height: 50px;
