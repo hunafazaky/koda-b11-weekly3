@@ -373,7 +373,8 @@ form {
     gap: 6px;
   }
 
-  label {
+  label,
+  p.label-style {
     font-family: var(--font-space);
     font-weight: 600;
     font-size: 14px;

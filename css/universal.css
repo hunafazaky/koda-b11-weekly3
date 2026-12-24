@@ -247,6 +247,14 @@
   border: 1px solid var(--DCDx28);
 }
 
+.border-2c3x18 {
+  border: 1px solid #2c36392e;
+}
+
+.border-solid-black {
+  border: 1px solid black;
+}
+
 .bg-2c3 {
   background-color: var(--2C3);
 }
@@ -292,12 +300,20 @@
   background: linear-gradient(rgba(255, 122, 162, 1), rgba(255, 197, 49, 1));
 }
 
-.gradient-orange {
-  background: linear-gradient(rgba(255, 138, 61, 1), rgba(255, 77, 109, 1));
+.gradient-ff8-ff4 {
+  background: linear-gradient(#ff8a3d, #ff4d6d);
+}
+
+.gradient-38e-16c {
+  background: linear-gradient(#3e8bff, #16c7b6);
 }
 
 .gradient-purple {
   background: linear-gradient(rgba(36, 23, 54, 1), rgba(124, 92, 252, 1));
+}
+
+.accent-6fa {
+  accent-color: var(--6F5);
 }
 
 .float-rating {

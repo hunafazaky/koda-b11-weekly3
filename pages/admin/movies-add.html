@@ -13,10 +13,12 @@
 <body class="overlayed-body">
   <div class="overlay-container">
     <div class="card add-movie-section">
-      <h2 class="section-title">All movies</h2>
-      <p class="section-caption">
-        50 titles in the catalog
-      </p>
+      <div class="relative">
+        <h2 class="section-title">All movies</h2>
+        <a href="/pages/admin/movies-3.html" class="btn exit-popup bg-c9c">
+          <img src="/assets/icons/cross.svg" alt="close">
+        </a>
+      </div>
       <div>
         <form action="">
           <div>
@@ -90,25 +92,44 @@
             <input type="file" name="" id="">
           </div>
           <div>
-            <label for="">Poster image URL <span>optional</span></label>
+            <label for="">Poster image URL <span class="fw-500 size-12 text-6f7">optional</span></label>
             <input type="text" name="" id="" placeholder="https://example.com/poster.jpg">
           </div>
           <div>
-            <p>Poster preview</p>
+            <p class="label-style">Poster preview</p>
+            <div class="poster-preview-box">
+              <img src="/assets/pictures/poster-preview.png" alt="poster-preview">
+              <p class="font-space size-13 text-4e5">Icon "film" on the selected gradient.</p>
+            </div>
           </div>
           <div>
-            <p>Poster Icon</p>
+            <p class="label-style">Poster Icon</p>
+            <div class="poster-icon-box flex-start">
+              <button type="button" class="btn poster-icon bg-2c3">
+                <img src="/assets/svg/movie-light-18.svg" alt="svg-poster-icon">
+              </button>
+              <button type="button" class="btn poster-icon bg-c9c">
+                <img src="/assets/svg/bolt-dark-18.svg" alt="svg-poster-icon">
+              </button>
+            </div>
           </div>
           <div>
-            <p>Poster gradient</p>
+            <p class="label-style">Poster gradient</p>
+            <div class="poster-gradient-box flex-start">
+              <button type="button" class="btn poster-icon gradient-ff8-ff4 poster-gradient-active"></button>
+              <button type="button" class="btn poster-icon gradient-38e-16c"></button>
+            </div>
           </div>
-          <div>
-            <input type="checkbox" name="" id="">
-            <label for="">Show on Now Showing (visible to customers)</label>
+          <div class="form-checkbox">
+            <input type="checkbox" name="" id="" class="accent-6fa">
+            <label for="" class="font-space fw-600 size-13 text-2c3">Show on Now Showing (visible to customers)</label>
           </div>
-          <div>
-            <button type="button">Cancel</button>
-            <button type="button">Add movie</button>
+          <div class="flex-start add-movie-actions">
+            <button class="btn font-space fw-600 size-14 text-2c3 bg-c9c border-2c3x18" type="button">Cancel</button>
+            <button class="btn font-space fw-600 size-14 text-2c3 bg-a27 border-solid-black" type="button">
+              <img src="/assets/svg/save-black-16.svg" alt="svg-icon">
+              Add
+              movie</button>
           </div>
         </form>
       </div>
