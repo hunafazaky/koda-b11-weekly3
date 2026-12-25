@@ -1,58 +1,87 @@
-// const nav = `
-//   <nav id="navbar">
-//     <a href="/index.html" class="brand-logo">
-//       <img src="/assets/icons/logo-header.svg" alt="logo">
-//       <span>CinePop</span>
-//     </a>
-//     <div class="nav-menu">
-//       <a href="/index.html" class="btn-40 bg-a27x icon-film">Now Showing</a>
-//       <a href="/pages/movies/browse.html" class="btn-40 text-c1c icon-search">Search movies</a>
-//       <a href="/pages/auth/login.html" class="btn-40 text-c1c icon-login">Log In</a>
-//       <a href="/pages/auth/register.html" class="btn-30 bg-a27 icon-signup">Sign Up</a>
-//     </div>
-//   </nav>
-// `;
+export function displayNav() {
+  const logo = "/assets/icons/logo-header.svg";
+  const menus = [
+    {
+      icon: "film",
+      name: "Now Showing",
+      path: "/index.html",
+      auth: "all"
+    },
+    {
+      icon: "search",
+      name: "Search movies",
+      path: "/pages/movies/browse.html",
+      auth: "all"
+    },
+    {
+      icon: "log-in",
+      name: "Log in",
+      path: "/pages/auth/login.html",
+      auth: "guest"
+    },
+    {
+      icon: "user-plus",
+      name: "Sign up",
+      path: "/pages/auth/register.html",
+      auth: "guest"
+    }
+  ];
+  const url = new URL(window.location.href);
+  const authStatus = url.pathname.split("/")[2] || "guest";
 
-const allNavMenus = [
-  {
-    icon: "film",
-    name: "Now Showing",
-    path: "/index.html",
-    auth: "all"
-  },
-  {
-    icon: "search",
-    name: "Search movies",
-    path: "/pages/movies/browse.html",
-    auth: "all"
-  },
-  {
-    icon: "log-in",
-    name: "Log in",
-    path: "/pages/auth/login.html",
-    auth: "guest"
-  },
-  {
-    icon: "user-plus",
-    name: "Sign up",
-    path: "/pages/auth/register.html",
-    auth: "guest"
-  }
-];
+  const body = document.querySelector("body");
+  const nav = document.createElement("nav");
+  const a = document.createElement("a");
+  const img = document.createElement("img");
+  const span = document.createElement("span");
+  const div = document.createElement("div");
 
-const url = new URL(window.location.href);
-const authStatus = url.pathname.split("/")[2] || "guest";
+  const selectedMenus = menus.filter((item) => {
+    return item.auth === "all" || item.auth === authStatus;
+  });
 
-const nav = document.createElement("nav");
-const a = document.createElement("a");
-const img = document.createElement("img");
-const span = document.createElement("span");
-const div = document.createElement("div");
+  // Brand Logo
+  const brand = a.cloneNode();
+  brand.href = "index.html";
+  brand.classList.add("brand-logo");
 
-const navMenu = allNavMenus.filter((item) => {
-  return item.auth === "all" || item.auth === authStatus;
-});
+  const brandImg = img.cloneNode();
+  brandImg.src = logo;
+  brandImg.alt = "brand-logo";
 
-console.log(navMenu);
+  const brandSpn = span.cloneNode();
+  brandSpn.textContent = "CinePop";
 
-export default nav;
+  brand.append(brandImg, brandSpn);
+
+  // Div Menu List
+  const navMenulist = div.cloneNode();
+  navMenulist.classList.add("nav-menulist");
+
+  const navMenu = a.cloneNode();
+  const navIcon = span.cloneNode();
+
+  navMenu.append(navIcon);
+
+  selectedMenus.forEach((menu, index) => {
+    const temp = navMenu.cloneNode(true);
+    temp.href = menu.path;
+
+    if (menu.path === url.pathname) {
+      temp.classList.add("active");
+    }
+
+    if (index === selectedMenus.length - 1) {
+      temp.classList.add("btn", "nav-sp");
+    } else {
+      temp.classList.add("btn", "nav-menu");
+    }
+
+    temp.querySelector("span").classList.add("icon", menu.icon);
+    temp.append(menu.name);
+    navMenulist.append(temp);
+  });
+
+  nav.append(brand, navMenulist);
+  body.prepend(nav);
+}
