@@ -10,7 +10,7 @@ nav {
   border-bottom: 1px solid rgba(220, 215, 201, 0.16);
 }
 
-nav .nav-menu {
+.nav-menulist {
   font-family: var(--font-space);
   display: flex;
   gap: 8px;
@@ -20,13 +20,13 @@ nav .nav-menu {
 
 .brand-logo {
   font-family: var(--font-baloo);
+  font-weight: 800;
+  font-size: 23px;
+  color: var(--DCD);
+  text-decoration: none;
   display: flex;
   gap: 10px;
   align-items: center;
-  text-decoration: none;
-  color: var(--DCD);
-  font-weight: 800;
-  font-size: 23px;
 }
 
 .brand-logo img {

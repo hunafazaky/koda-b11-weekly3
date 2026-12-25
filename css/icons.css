@@ -1,0 +1,26 @@
+.icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-right: 0.5em;
+  background-color: currentColor;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+}
+
+.icon.film {
+  mask-image: url(/assets/film.svg);
+}
+
+.icon.search {
+  mask-image: url(/assets/search.svg);
+}
+
+.icon.log-in {
+  mask-image: url(/assets/log-in.svg);
+}
+
+.icon.user-plus {
+  mask-image: url(/assets/user-plus.svg);
+}

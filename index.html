@@ -4,6 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/primitive.css">
+  <link rel="stylesheet" href="/css/icons.css">
+  <link rel="stylesheet" href="/css/badges.css">
+  <link rel="stylesheet" href="/css/buttons.css">
   <link rel="stylesheet" href="/css/index.css">
   <title>CinePop</title>
 </head>
@@ -14,16 +18,29 @@
       <img src="/assets/icons/logo-header.svg" alt="logo">
       <span>CinePop</span>
     </a>
-    <div class="nav-menu">
-      <a href="/index.html" class="btn-40 bg-a27x icon-film">Now Showing</a>
-      <a href="/pages/movies/browse.html" class="btn-40 text-c1c icon-search">Search movies</a>
-      <a href="/pages/auth/login.html" class="btn-40 text-c1c icon-login">Log In</a>
-      <a href="/pages/auth/register.html" class="btn-30 bg-a27 icon-signup">Sign Up</a>
+    <div class="nav-menulist">
+      <a href="/index.html" class="btn nav-menu active">
+        <span class="icon film"></span>
+        Now Showing</a>
+      <a href="/pages/movies/browse.html" class="btn nav-menu">
+        <span class="icon search"></span>
+        Search movies
+      </a>
+      <a href="/pages/auth/login.html" class="btn nav-menu">
+        <span class="icon log-in"></span>
+        Log In
+      </a>
+      <a href="/pages/auth/register.html" class="btn nav-sp">
+        <span class="icon user-plus"></span>
+        Sign Up
+      </a>
     </div>
   </nav>
   <header class="home">
     <div>
-      <button class="btn-28 bg-a27x">NOW SHOWING IN TOWN</button>
+      <span class="badge badge-1">
+        <span class="icon film"></span>
+        NOW SHOWING IN TOWN</span>
       <h1>Big screen. <span class="text-d9c">Bigger</span> <br> <span class="text-a27">popcorn.</span></h1>
       <p class="header-caption">Pick tonight's movie, choose your favorite seat from a live seat map, and walk in with a
         ticket that's already in your pocket.</p>
