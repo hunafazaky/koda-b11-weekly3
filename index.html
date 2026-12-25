@@ -5,106 +5,164 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CinePop</title>
-  <link rel="stylesheet" href="/css/primitive.css">
-  <link rel="stylesheet" href="/css/icons.css">
-  <link rel="stylesheet" href="/css/badges.css">
-  <link rel="stylesheet" href="/css/buttons.css">
-  <link rel="stylesheet" href="/css/index.css">
+  <link rel="stylesheet" href="/style/reset.css">
+  <link rel="stylesheet" href="/style/variables.css">
+  <link rel="stylesheet" href="/style/icons.css">
+  <link rel="stylesheet" href="/style/main.css">
+  <link rel="stylesheet" href="/style/components.css">
+
   <script type="module" src="/script/index.js"></script>
 </head>
 
 <body>
-  <header class="home">
-    <div>
-      <span class="badge badge-1">
-        <span class="icon film"></span>
-        NOW SHOWING IN TOWN</span>
-      <h1>Big screen. <span class="text-d9c">Bigger</span> <br> <span class="text-a27">popcorn.</span></h1>
-      <p class="header-caption">Pick tonight's movie, choose your favorite seat from a live seat map, and walk in with a
-        ticket that's already in your pocket.</p>
-      <div class="header-navigation">
-        <button class="btn-50 bg-a27">Browse Movies</button>
-        <button class="btn-50 bg-c9c">How it works</button>
+  <header class="d-flex flex-space-between">
+    <div class="d-flex-col gap-28">
+      <div class="d-flex-col gap-12">
+        <span class="badge badge-1">
+          <span class="icon film"></span>
+          NOW SHOWING IN TOWN
+        </span>
+        <h1 class="text-header-title">
+          <span class="text-dcd">Big screen.</span>
+          <span class="text-d9c">Bigger</span>
+          <span class="text-a27">popcorn.</span>
+        </h1>
+        <p class="text-header-caption text-c1c">
+          Pick tonight's movie, choose your favorite seat from a live seat map, and walk in with a ticket that's already
+          in your pocket.
+        </p>
       </div>
-      <div class="header-minicard-box">
-        <div>
-          <span>50</span>
-          <p>movies on the marquee</p>
+      <div class="d-flex gap-12">
+        <button type="button" class="btn btn-1 bg-a27">
+          <span class="icon play-circle"></span>
+          Browse Movies
+        </button>
+        <button type="button" class="btn btn-1 bg-c9c">
+          <span class="icon tag"></span>
+          How it works
+        </button>
+      </div>
+      <div class="d-flex gap-12">
+        <div class="card card-1 outlined">
+          <span class="type-display-number text-d9c">50</span>
+          <p class="text-display-caption text-c1c">movies on the marquee</p>
         </div>
-        <div>
-          <span>38</span>
-          <p>upcoming showtimes</p>
+        <div class="card card-1 outlined">
+          <span class="type-display-number text-d9c">38</span>
+          <p class="text-display-caption text-c1c">upcoming showtimes</p>
         </div>
-        <div>
-          <span>2</span>
-          <p>screens ready</p>
+        <div class="card card-1 outlined">
+          <span class="type-display-number text-d9c">2</span>
+          <p class="text-display-caption text-c1c">screens ready</p>
         </div>
       </div>
     </div>
-    <div>
-      <img src="/assets/images/hero.png" alt="hero-image">
+    <div class="hero-image-container">
+      <img src="/assets/hero.svg" alt="hero-image">
     </div>
   </header>
-  <main>
-    <section>
-      <h2>Three taps to showtime</h2>
-      <p>No queues, no printing, no stress.</p>
-      <div class="card-box-light visitor-tips">
-        <div>
-          <h3>Find your film</h3>
-          <p>Browse what's showing, filter by genre, and
+  <main class="d-flex-col gap-80">
+    <section class="d-flex-col gap-22">
+      <div>
+        <h2 class="text-section-title text-dcd">Three taps to showtime</h2>
+        <p class="text-section-caption text-c1c">No queues, no printing, no stress.</p>
+      </div>
+      <div class="d-flex gap-12">
+        <div class="card solid card-2 gap-10">
+          <div class="box-42 d-flex-center">
+            <img src="/assets/search.svg" alt="icon-image">
+          </div>
+          <h3 class="text-card-title text-2c3">
+            Find your film
+          </h3>
+          <p class="text-card-caption text-4e5">
+            Browse what's showing, filter by genre, and
             open a movie page to see every upcoming
-            showtime.</p>
+            showtime.
+          </p>
         </div>
-        <div>
-          <h3>Pick your seats</h3>
-          <p>Choose a showtime, then tap seats on the
+        <div class="card solid card-2 gap-10">
+          <div class="box-42 d-flex-center">
+            <img src="/assets/grid.svg" alt="icon-image">
+          </div>
+          <h3 class="text-card-title text-2c3">
+            Pick your seats
+          </h3>
+          <p class="text-card-caption text-4e5">
+            Choose a showtime, then tap seats on the
             studio map. Taken seats are blocked in real
-            time.</p>
+            time.
+          </p>
         </div>
-        <div>
-          <h3>Show your ticket</h3>
-          <p>Apply a promo code, confirm your booking,
-            and keep the digital ticket in My Tickets.</p>
+        <div class="card solid card-2 gap-10">
+          <div class="box-42 d-flex-center">
+            <img src="/assets/tag.svg" alt="icon-image">
+          </div>
+          <h3 class="text-card-title text-2c3">
+            Show your ticket
+          </h3>
+          <p class="text-card-caption text-4e5">
+            Apply a promo code, confirm your booking,
+            and keep the digital ticket in My Tickets.
+          </p>
         </div>
       </div>
     </section>
-    <section>
-      <h2>Now Showing</h2>
-      <p class="flex-between">
-        <span>Fresh picks on the marquee. Tap a movie for details and showtimes.</span>
-        <button class="btn-28">Show all movies</button>
-      </p>
-      <div class="movie-gallery repeat-4">
-        <section class="movie-card">
-          <div class="card-header">
-            <span class="float-rating">PG-13</span>
-            <img src="/assets/images/avengers-doomsday.jpg" alt="movie-1">
-            <span>Next: Tue, 22 Dec</span>
+    <section class="d-flex-col gap-22">
+      <div>
+        <h2 class="text-section-title text-dcd">Now Showing</h2>
+        <p class="text-section-caption text-c1c d-flex flex-space-between">
+          <span>Fresh picks on the marquee. Tap a movie for details and showtimes.</span>
+          <button type="button" class="btn-28">Show all movies</button>
+        </p>
+      </div>
+      <div class="d-grid grid-col-4 gap-26">
+        <article class="card solid movie flex-space-between">
+          <div class="position-relative">
+            <img src="/assets/images/avengers-doomsday.jpg" alt="poster">
+            <span class="badge badge-2">PG-13</span>
+            <span class="badge badge-3">
+              <span class="icon clock"></span>
+              Next: Tue, 22 Dec
+            </span>
           </div>
-          <div class="card-main">
-            <div>
-              <button class="btn-24 bg-d2d">Sci-Fi</button>
-              <button class="btn-24 bg-d9c">Action</button>
-              <button class="btn-24 bg-c9c">+1</button>
+          <div class="p-16">
+            <div class="d-flex flex-wrap gap-6">
+              <span class="badge badge-4 bg-d2d">
+                <span class="icon cpu"></span>
+                Sci-Fi
+              </span>
+              <span class="badge badge-4 bg-d9c">
+                <span class="icon zap"></span>
+                Action
+              </span>
+              <span class="badge badge-4 bg-c9c">
+                +1
+              </span>
             </div>
-            <a href="/pages/movies/detail-is-show.html">
-              <h3>Avengers: Doomsday</h3>
-            </a>
-            <span>2h 32m</span>
-            <p>Beloved heroes from three distinct
+            <p class="text-movie-title text-2c3">Avengers: Doomsday</p>
+            <span class="text-display-caption text-with-icon text-4e5">
+              <span class="icon clock"></span>
+              2h 32m
+            </span>
+            <p class="text-movie-desc text-4e5">
+              Beloved heroes from three distinct
               universes are set on a deadly collision
-              course and face an existential threat…</p>
+              course and face an existential threat…
+            </p>
           </div>
-          <div class="card-footer">
+          <div>
             <div>
               <span>FROM</span>
-              <span>Rp40.000</span>
+              <span>Rp 40.000</span>
             </div>
-            <button class="btn-30 bg-a27">Get tickets</button>
+            <button type="button" class="btn nav-sp">
+              Get tickets
+              <span class="icon at-right arrow-right"></span>
+            </button>
           </div>
-        </section>
-        <section class="movie-card">
+        </article>
+        <!-- <section class="movie-card">
           <div class="card-header">
             <span class="float-rating">PG-13</span>
             <img src="/assets/images/dune-part-three.jpg" alt="movie-1">
@@ -112,8 +170,8 @@
           </div>
           <div class="card-main">
             <div>
-              <button class="btn-24 bg-d2d">Sci-Fi</button>
-              <button class="btn-24 bg-d2d">Adventure</button>
+              <button type="button" class="btn-24 bg-d2d">Sci-Fi</button>
+              <button type="button" class="btn-24 bg-d2d">Adventure</button>
             </div>
             <a href="">
               <h3>Dune: Part Three</h3>
@@ -128,7 +186,7 @@
               <span>FROM</span>
               <span>Rp40.000</span>
             </div>
-            <button class="btn-30 bg-a27">Get tickets</button>
+            <button type="button" class="btn-30 bg-a27">Get tickets</button>
           </div>
         </section>
         <section class="movie-card">
@@ -139,9 +197,9 @@
           </div>
           <div class="card-main">
             <div>
-              <button class="btn-24 bg-d2d">Sci-Fi</button>
-              <button class="btn-24 bg-d9c">Action</button>
-              <button class="btn-24 bg-c9c">+1</button>
+              <button type="button" class="btn-24 bg-d2d">Sci-Fi</button>
+              <button type="button" class="btn-24 bg-d9c">Action</button>
+              <button type="button" class="btn-24 bg-c9c">+1</button>
             </div>
             <a href="/pages/movies/detail-no-show.html">
               <h3>Spider-Man: Brand New
@@ -157,7 +215,7 @@
               <span>FROM</span>
               <span>-</span>
             </div>
-            <button class="btn-30 bg-a27">Get tickets</button>
+            <button type="button" class="btn-30 bg-a27">Get tickets</button>
           </div>
         </section>
         <section class="movie-card">
@@ -168,9 +226,9 @@
           </div>
           <div class="card-main">
             <div>
-              <button class="btn-24 bg-d2d">Sci-Fi</button>
-              <button class="btn-24 bg-d2d">Adventure</button>
-              <button class="btn-24 bg-c9c">+1</button>
+              <button type="button" class="btn-24 bg-d2d">Sci-Fi</button>
+              <button type="button" class="btn-24 bg-d2d">Adventure</button>
+              <button type="button" class="btn-24 bg-c9c">+1</button>
             </div>
             <a href="">
               <h3>Project Hail Mary</h3>
@@ -185,9 +243,9 @@
               <span>FROM</span>
               <span>Rp50.000</span>
             </div>
-            <button class="btn-30 bg-a27">Get tickets</button>
+            <button type="button" class="btn-30 bg-a27">Get tickets</button>
           </div>
-        </section>
+        </section> -->
       </div>
     </section>
   </main>
@@ -203,14 +261,14 @@
       </div>
       <div>
         <div class="footer-menu">
-          <h4>EXPLORE</h4>
+          <span>EXPLORE</span>
           <a href="">Now Showing</a>
           <a href="">Browse all movies</a>
           <a href="">Log In</a>
           <a href="">Sign Up</a>
         </div>
         <div class="footer-menu">
-          <h4>BOX OFFICE</h4>
+          <span>BOX OFFICE</span>
           <a href="">Admin Panel</a>
           <a href="">Schedules</a>
         </div>

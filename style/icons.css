@@ -1,0 +1,43 @@
+.icon.film {
+  mask-image: url(/assets/film.svg);
+}
+
+.icon.search {
+  mask-image: url(/assets/search.svg);
+}
+
+.icon.log-in {
+  mask-image: url(/assets/log-in.svg);
+}
+
+.icon.user-plus {
+  mask-image: url(/assets/user-plus.svg);
+}
+
+.icon.play-circle {
+  mask-image: url(/assets/play-circle.svg);
+}
+
+.icon.tag {
+  mask-image: url(/assets/tag.svg);
+}
+
+.icon.clock {
+  mask-image: url(/assets/clock.svg);
+}
+
+.icon.zap {
+  mask-image: url(/assets/zap.svg);
+}
+
+.icon.cpu {
+  mask-image: url(/assets/cpu.svg);
+}
+
+.icon.sliders {
+  mask-image: url(/assets/sliders.svg);
+}
+
+.icon.arrow-right {
+  mask-image: url(/assets/arrow-right.svg);
+}

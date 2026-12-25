@@ -1,13 +1,14 @@
-/* NAV */
 nav {
   font-family: var(--font-baloo);
-  background-color: var(--2C3x);
+  background-color: color-mix(in srgb, var(--2C3) 97%, transparent);
   height: 72px;
-  padding: 0 42px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1px solid rgba(220, 215, 201, 0.16);
+  border-bottom: 1px solid color-mix(in srgb, var(--DCD) 16%, transparent);
+  position: sticky;
+  top: 0;
+  z-index: 1;
 }
 
 .nav-menulist {

@@ -1,5 +1,4 @@
-/* HEADER */
-header.home {
+/* header.home {
   background-color: var(--2C3x);
   font-family: var(--font-baloo);
   padding: 45px 42px;
@@ -213,4 +212,11 @@ header.home > div:nth-child(2) img {
     width: 100%;
     justify-content: stretch;
   }
+} */
+
+.homepage-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
 }

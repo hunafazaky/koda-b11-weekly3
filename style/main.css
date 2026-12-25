@@ -1,0 +1,158 @@
+body {
+  font-family: var(--font-space);
+}
+
+nav,
+main,
+footer {
+  padding: 0 42px;
+}
+
+header {
+  padding: 64px 42px;
+}
+
+header,
+main {
+  background-color: var(--2C3);
+}
+
+/* COMPONENT CONFIG */
+
+/* ============================== */
+/* CARD SETTINGS */
+/* ============================== */
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card.outlined {
+  background-color: color-mix(in srgb, var(--DCD) 6%, transparent);
+  border: 1px solid color-mix(in srgb, var(--DCD) 16%, transparent);
+}
+
+.card.solid {
+  background-color: var(--DCD);
+  box-shadow: 0px 12px 28px 0px color-mix(in srgb, var(--202) 26%, transparent);
+}
+
+/* ============================== */
+/* BADGE SETTINGS */
+/* ============================== */
+.badge {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  max-width: fit-content;
+  border-radius: 999px;
+  font-family: var(--font-space);
+}
+
+/* ============================== */
+/* BTN SETTINGS */
+/* ============================== */
+.btn {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  max-width: fit-content;
+  border-radius: 999px;
+  font-family: var(--font-space);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 98%;
+  transform: scale(98%);
+  transition: ease-in;
+}
+
+.btn-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: stretch;
+  gap: 12px;
+}
+
+/* ============================== */
+/* FLEX SETTINGS */
+/* ============================== */
+.d-flex {
+  display: flex;
+}
+
+.d-flex-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.d-flex-center {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.flex-space-between {
+  justify-content: space-between;
+}
+
+.flex-align-center {
+  align-items: center;
+}
+
+/* ============================== */
+/* GRID SETTINGS */
+/* ============================== */
+.d-grid {
+  display: grid;
+}
+
+.d-grid-col {
+  display: grid;
+  grid-auto-flow: column;
+}
+
+.grid-col-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* ============================== */
+/* POSITION SETTINGS */
+/* ============================== */
+.position-relative {
+  position: relative;
+}
+
+/* ============================== */
+/* ICON SETTINGS */
+/* ============================== */
+.icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-right: 0.5em;
+  background-color: currentColor;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+}
+
+.icon.at-right {
+  margin: 0;
+  margin-left: 0.5em;
+}
+
+.text-with-icon {
+  display: flex;
+  align-items: center;
+}

@@ -23,7 +23,8 @@ export function displayNav() {
       icon: "user-plus",
       name: "Sign up",
       path: "/pages/auth/register.html",
-      auth: "guest"
+      auth: "guest",
+      sp: true
     }
   ];
   const url = new URL(window.location.href);
@@ -42,7 +43,7 @@ export function displayNav() {
 
   // Brand Logo
   const brand = a.cloneNode();
-  brand.href = "index.html";
+  brand.href = "/index.html";
   brand.classList.add("brand-logo");
 
   const brandImg = img.cloneNode();
@@ -71,7 +72,7 @@ export function displayNav() {
       temp.classList.add("active");
     }
 
-    if (index === selectedMenus.length - 1) {
+    if (menu.sp) {
       temp.classList.add("btn", "nav-sp");
     } else {
       temp.classList.add("btn", "nav-menu");
