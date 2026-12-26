@@ -175,8 +175,8 @@ footer {
   font-family: var(--font-space);
   font-weight: 600;
   cursor: pointer;
+  white-space: nowrap;
   overflow: hidden;
-  text-wrap: nowrap;
 }
 
 .btn:hover {
@@ -209,6 +209,10 @@ footer {
 .d-flex-col {
   display: flex;
   flex-direction: column;
+}
+
+.flex-1 {
+  flex: 1;
 }
 
 .flex-full-center {

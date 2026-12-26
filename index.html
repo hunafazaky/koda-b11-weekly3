@@ -68,7 +68,7 @@
         <p class="font-space size-15 line-24 text-c1c">No queues, no printing, no stress.</p>
       </div>
       <div class="d-flex gap-12">
-        <div class="card card-solid card-2 gap-10">
+        <div class="card card-solid card-2 gap-10 flex-1">
           <div class="box-42 d-flex flex-full-center">
             <img src="/assets/search.svg" alt="icon-image">
           </div>
@@ -81,7 +81,7 @@
             showtime.
           </p>
         </div>
-        <div class="card card-solid card-2 gap-10">
+        <div class="card card-solid card-2 gap-10 flex-1">
           <div class="box-42 d-flex flex-full-center">
             <img src="/assets/grid.svg" alt="icon-image">
           </div>
@@ -94,7 +94,7 @@
             time.
           </p>
         </div>
-        <div class="card card-solid card-2 gap-10">
+        <div class="card card-solid card-2 gap-10 flex-1">
           <div class="box-42 d-flex flex-full-center">
             <img src="/assets/tag.svg" alt="icon-image">
           </div>
@@ -121,7 +121,7 @@
       </div>
       <div class="d-grid grid-col-4 gap-26">
         <article class="card card-solid card-movie flex-space-between">
-          <div class="position-relative">
+          <div class="card-movie-header">
             <img src="/assets/images/avengers-doomsday.jpg" alt="poster">
             <span class="badge badge-2">PG-13</span>
             <span class="badge badge-3">
@@ -129,7 +129,7 @@
               Next: Tue, 22 Dec
             </span>
           </div>
-          <div class="d-flex-col gap-8 p-16">
+          <div class="card-movie-main">
             <div class="d-flex flex-wrap gap-6">
               <span class="badge badge-4 bg-d2d">
                 <span class="icon icon-cpu"></span>
@@ -143,26 +143,28 @@
                 +1
               </span>
             </div>
-            <p class="text-movie-title text-2c3">Avengers: Doomsday</p>
+            <p class="movie-title">Avengers: Doomsday</p>
             <span class="font-space fw-500 size-12 line-18 text-with-icon text-4e5">
               <span class="icon icon-clock"></span>
               2h 32m
             </span>
-            <p class="text-movie-desc text-4e5">
+            <p class="movie-synopsis">
               Beloved heroes from three distinct
               universes are set on a deadly collision
               course and face an existential threat…
             </p>
           </div>
-          <div class="p-16 d-flex flex-space-between">
-            <div class="d-flex-col">
-              <span class="text-footer-key">FROM</span>
-              <span class="text-footer-value">Rp 40.000</span>
+          <div class="card-movie-footer">
+            <div>
+              <div class="d-flex-col">
+                <span class="text-footer-key">FROM</span>
+                <span class="text-footer-value text-truncate">Rp 40.000</span>
+              </div>
+              <button type="button" class="btn nav-sp">
+                Get tickets
+                <span class="icon icon-arrow-right at-right"></span>
+              </button>
             </div>
-            <button type="button" class="btn nav-sp">
-              Get tickets
-              <span class="icon icon-arrow-right at-right"></span>
-            </button>
           </div>
         </article>
       </div>

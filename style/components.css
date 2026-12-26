@@ -246,3 +246,49 @@
   vertical-align: middle;
   text-transform: uppercase;
 }
+
+.card-movie-header {
+  position: relative;
+}
+
+.card-movie-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  padding: 1.6rem;
+  padding-bottom: 0.8rem;
+}
+
+.card-movie-main .movie-title {
+  font-family: var(--font-baloo);
+  font-weight: 700;
+  font-size: 2rem;
+  line-height: 2.2rem;
+  color: var(--2C3);
+  padding-bottom: 2.2rem;
+  /* font-baloo fw-700 size-20 line-22 text-2c3 pb-22 */
+}
+
+.card-movie-main .movie-synopsis {
+  font-family: var(--font-space);
+  font-weight: 600;
+  font-size: 1.4rem;
+  line-height: 2rem;
+  color: var(--4E5);
+  height: 64px;
+  overflow: hidden;
+  /* font-space fw-600 size-14 line-20 text-4e5 */
+}
+
+.card-movie-footer {
+  padding: 0 1.6rem;
+  padding-bottom: 1.8rem;
+  width: 100%;
+}
+
+.card-movie-footer > div {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 1.2rem;
+  border-top: 1px dashed color-mix(in srgb, var(--2C3) 16%, transparent);
+}
