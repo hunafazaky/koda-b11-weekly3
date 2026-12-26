@@ -106,9 +106,14 @@
   justify-content: space-between;
 }
 
+.card.card-movie > div:has(img[alt="poster"]) {
+  aspect-ratio: 10/15;
+  width: 100%;
+}
+
 .card.card-movie img[alt="poster"] {
   border-radius: 20px 20px 0 0;
-  overflow: hidden;
+  width: 100%;
 }
 
 .card.card-movie .badge-2 {

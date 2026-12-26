@@ -64,7 +64,7 @@ export function displayNav() {
 
   navMenu.append(navIcon);
 
-  selectedMenus.forEach((menu, index) => {
+  selectedMenus.forEach((menu) => {
     const temp = navMenu.cloneNode(true);
     temp.href = menu.path;
 
@@ -78,7 +78,7 @@ export function displayNav() {
       temp.classList.add("btn", "nav-menu");
     }
 
-    temp.querySelector("span").classList.add("icon", menu.icon);
+    temp.querySelector("span").classList.add("icon", "icon-" + menu.icon);
     temp.append(menu.name);
     navMenulist.append(temp);
   });

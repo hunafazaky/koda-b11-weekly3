@@ -264,9 +264,42 @@
   font-family: var(--font-baloo);
 }
 
+/* FONT WEIGHT */
+.fw-900 {
+  font-weight: 900;
+}
+
+.fw-700 {
+  font-weight: 700;
+}
+
+.fw-600 {
+  font-weight: 600;
+}
+
+.fw-500 {
+  font-weight: 500;
+}
+
 /* FONT SIZE */
+.size-38 {
+  font-size: 3.8rem;
+}
+
+.size-24 {
+  font-size: 2.4rem;
+}
+
+.size-18 {
+  font-size: 1.8rem;
+}
+
 .size-16 {
   font-size: 1.6rem;
+}
+
+.size-15 {
+  font-size: 1.5rem;
 }
 
 .size-14 {
@@ -285,14 +318,26 @@
   font-size: 1rem;
 }
 
+/* LINE HEIGHT */
+.line-44 {
+  line-height: 4.4rem;
+}
+
+.line-24 {
+  line-height: 2.4rem;
+}
+
+.line-22 {
+  line-height: 2.2rem;
+}
+
+.line-18 {
+  line-height: 1.8rem;
+}
+
 /* PADDING */
 .p-16 {
   padding: 1.6rem;
-}
-
-/* MARGIN */
-.mb-62 {
-  padding-bottom: 6.2rem;
 }
 
 /* GAP */
@@ -312,8 +357,16 @@
   gap: 2.2rem;
 }
 
+.gap-14 {
+  gap: 1.2rem;
+}
+
 .gap-12 {
   gap: 1.2rem;
+}
+
+.gap-10 {
+  gap: 1rem;
 }
 
 .gap-8 {

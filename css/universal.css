@@ -883,7 +883,7 @@ main {
   background-color: var(--2C3);
 }
 
-.d-flex-center,
+.d-flex flex-full-center,
 .btn,
 .badge {
   display: flex;
