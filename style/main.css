@@ -5,11 +5,11 @@ body {
 nav,
 main,
 footer {
-  padding: 0 42px;
+  padding: 0 4.2rem;
 }
 
 header {
-  padding: 64px 42px;
+  padding: 6.4rem 4.2rem;
 }
 
 header,
@@ -25,16 +25,6 @@ main {
 .card {
   display: flex;
   flex-direction: column;
-}
-
-.card.outlined {
-  background-color: color-mix(in srgb, var(--DCD) 6%, transparent);
-  border: 1px solid color-mix(in srgb, var(--DCD) 16%, transparent);
-}
-
-.card.solid {
-  background-color: var(--DCD);
-  box-shadow: 0px 12px 28px 0px color-mix(in srgb, var(--202) 26%, transparent);
 }
 
 /* ============================== */
@@ -76,7 +66,7 @@ main {
   flex-direction: row;
   justify-content: start;
   align-items: stretch;
-  gap: 12px;
+  gap: 1.2rem;
 }
 
 /* ============================== */
@@ -93,7 +83,6 @@ main {
 
 .d-flex-center {
   display: flex;
-  flex-direction: row;
   justify-content: center;
   align-items: center;
 }

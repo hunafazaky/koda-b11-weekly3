@@ -255,32 +255,62 @@
   background-color: var(--8A4) !important;
 }
 
+/* FONT */
+.font-space {
+  font-family: var(--font-space);
+}
+
+.font-baloo {
+  font-family: var(--font-baloo);
+}
+
+/* FONT SIZE */
+.size-16 {
+  font-size: 1.6rem;
+}
+
+.size-14 {
+  font-size: 1.4rem;
+}
+
+.size-13 {
+  font-size: 1.3rem;
+}
+
+.size-12 {
+  font-size: 1.2rem;
+}
+
+.size-10 {
+  font-size: 1rem;
+}
+
 /* PADDING */
 .p-16 {
-  padding: 16px;
+  padding: 1.6rem;
 }
 
 /* GAP */
 .gap-80 {
-  gap: 80px;
+  gap: 8rem;
 }
 
 .gap-28 {
-  gap: 28px;
+  gap: 2.8rem;
 }
 
 .gap-26 {
-  gap: 26px;
+  gap: 2.6rem;
 }
 
 .gap-22 {
-  gap: 22px;
+  gap: 2.2rem;
 }
 
 .gap-12 {
-  gap: 12px;
+  gap: 1.2rem;
 }
 
 .gap-6 {
-  gap: 6px;
+  gap: 0.6rem;
 }

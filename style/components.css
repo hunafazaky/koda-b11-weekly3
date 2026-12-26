@@ -2,7 +2,7 @@
 nav {
   font-family: var(--font-baloo);
   background-color: color-mix(in srgb, var(--2C3) 97%, transparent);
-  height: 72px;
+  height: 7.2rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -15,7 +15,7 @@ nav {
 .nav-menulist {
   font-family: var(--font-space);
   display: flex;
-  gap: 8px;
+  gap: 0.8rem;
   justify-content: center;
   align-items: center;
 }
@@ -23,27 +23,27 @@ nav {
 .brand-logo {
   font-family: var(--font-baloo);
   font-weight: 800;
-  font-size: 23px;
+  font-size: 2.3rem;
   color: var(--DCD);
   text-decoration: none;
   display: flex;
-  gap: 10px;
+  gap: 1rem;
   align-items: center;
 }
 
 .brand-logo img {
-  width: 40px;
+  width: 4rem;
   aspect-ratio: 1/1;
 }
 
 /* BADGE */
 .badge.badge-1 {
   font-weight: 600;
-  font-size: 12px;
+  font-size: 1.2rem;
 
-  letter-spacing: 1.2px;
+  letter-spacing: 0.12rem;
   text-transform: uppercase;
-  padding: 8px 12px;
+  padding: 0.8rem 1.2rem;
 
   color: var(--D9C);
   border: 1px solid color-mix(in srgb, var(--A27) 44%, transparent);
@@ -52,10 +52,10 @@ nav {
 
 .badge.badge-2 {
   font-weight: 700;
-  font-size: 12px;
+  font-size: 1.2rem;
 
-  letter-spacing: 0.4px;
-  padding: 4px 10px;
+  letter-spacing: 0.04rem;
+  padding: 0.4rem 1rem;
 
   color: var(--2C3);
   background-color: var(--DCD);
@@ -63,9 +63,9 @@ nav {
 
 .badge.badge-3 {
   font-weight: 600;
-  font-size: 12px;
+  font-size: 1.2rem;
 
-  padding: 6px 10px;
+  padding: 0.6rem 1rem;
 
   color: var(--DCD);
   background-color: color-mix(in srgb, var(--202) 82%, transparent);
@@ -73,9 +73,9 @@ nav {
 
 .badge.badge-4 {
   font-weight: 600;
-  font-size: 12px;
+  font-size: 1.2rem;
 
-  padding: 6px 12px;
+  padding: 0.6rem 1.2rem;
 
   color: var(--2C3);
   border: 1px solid color-mix(in srgb, var(--2C3) 16%, transparent);
@@ -83,8 +83,8 @@ nav {
 
 /* BUTTON */
 .btn.nav-menu {
-  font-size: 14px;
-  padding: 12px 14px;
+  font-size: 1.4rem;
+  padding: 1.2rem 1.4rem;
   color: var(--C1C);
   border: 0;
   background-color: transparent;
@@ -96,35 +96,41 @@ nav {
 }
 
 .btn.nav-sp {
-  font-size: 13px;
-  padding: 8px 14px;
+  font-size: 1.3rem;
+  padding: 0.8rem 1.4rem;
   color: var(--202);
   border: 1px solid black;
   background-color: var(--A27);
-  box-shadow: 0px 2px 6px 0px color-mix(in srgb, var(--202) 18%, transparent);
+  box-shadow: 0 2px 6px 0 color-mix(in srgb, var(--202) 18%, transparent);
 }
 
 .btn.btn-1 {
-  font-size: 16px;
-  padding: 18px 30px;
+  font-size: 1.6rem;
+  padding: 1.8rem 3rem;
   color: var(--202);
   border: 1px solid black;
-  box-shadow: 0px 2px 6px 0px color-mix(in srgb, var(--202) 18%, transparent);
+  box-shadow: 0 2px 6px 0 color-mix(in srgb, var(--202) 18%, transparent);
 }
 
 /* CARD */
+.card.outlined {
+  background-color: color-mix(in srgb, var(--DCD) 6%, transparent);
+  border: 1px solid color-mix(in srgb, var(--DCD) 16%, transparent);
+}
+
+.card.solid {
+  background-color: var(--DCD);
+  box-shadow: 0 12px 28px 0 color-mix(in srgb, var(--202) 26%, transparent);
+}
+
 .card.card-1 {
   border-radius: 14px;
-  padding: 12px 16px;
+  padding: 1.2rem 1.6rem;
 }
 
 .card.card-2 {
   border-radius: 20px;
-  padding: 22px;
-}
-
-.hero-image-container {
-  width: 80%;
+  padding: 2.2rem;
 }
 
 .card.movie {
@@ -139,14 +145,18 @@ nav {
 
 .card.movie .badge-2 {
   position: absolute;
-  top: 12px;
-  right: 12px;
+  top: 1.2rem;
+  right: 1.2rem;
 }
 
 .card.movie .badge-3 {
   position: absolute;
-  bottom: 12px;
-  left: 12px;
+  bottom: 1.2rem;
+  left: 1.2rem;
+}
+
+.hero-image-container {
+  width: 80%;
 }
 
 /* .movies-container {
@@ -157,7 +167,7 @@ nav {
 
 .movie-card {
   background-color: var(--DCD);
-  border-radius: 16px;
+  border-radius: 1.6rem;
 }
 
 .movie-card .card-header {
@@ -168,19 +178,19 @@ nav {
     font-family: var(--font-space);
     font-size: 11px;
     font-weight: 600;
-    line-height: 14px;
+    line-height: 1.4rem;
     letter-spacing: 0;
-    padding: 4px 10px;
+    padding: 0.4rem 1rem;
     color: var(--DCD);
     background-color: var(--202);
-    bottom: 12px;
-    left: 12px;
+    bottom: 1.2rem;
+    left: 1.2rem;
     border-radius: 20px;
   }
 
   img {
     width: 100%;
-    border-radius: 16px 16px 0 0;
+    border-radius: 1.6rem 1.6rem 0 0;
   }
 }
 
@@ -189,9 +199,9 @@ nav {
 }
 
 .movie-card .card-main h3 {
-  font-size: 20px;
-  line-height: 20px;
-  letter-spacing: 0.1px;
+  font-size: 2rem;
+  line-height: 2rem;
+  letter-spacing: 0.01rem;
   font-weight: 700;
   color: var(--2C3x);
   margin-top: 8.5px;
@@ -207,7 +217,7 @@ nav {
   font-family: var(--font-space);
   font-weight: 500;
   font-size: 12.5px;
-  line-height: 20px;
+  line-height: 2rem;
   letter-spacing: 0;
   color: var(--4E5);
 }
@@ -215,7 +225,7 @@ nav {
 .movie-card .card-main p {
   font-family: var(--font-space);
   font-weight: 600;
-  font-size: 14px;
+  font-size: 1.4rem;
   line-height: 21px;
   letter-spacing: 0;
   color: var(--4E5);
@@ -237,7 +247,7 @@ nav {
     font-family: var(--font-space);
     font-weight: 600;
     font-size: 11px;
-    line-height: 12px;
+    line-height: 1.2rem;
     letter-spacing: 0.85px;
     text-transform: uppercase;
   }
@@ -245,36 +255,36 @@ nav {
   span:last-child {
     font-weight: 700;
     font-size: 17px;
-    line-height: 20px;
+    line-height: 2rem;
     letter-spacing: 0;
   }
 } */
 
 /* BOX */
 .box-42 {
-  width: 42px;
-  height: 42px;
+  width: 4.2rem;
+  height: 4.2rem;
   aspect-ratio: 1/1;
   border-radius: 13px;
   background-color: var(--A27);
-  margin-bottom: 18px;
-  padding: 12px;
+  margin-bottom: 1.8rem;
+  padding: 1.2rem;
 }
 
 /* TYPE */
 .text-header-title {
   font-family: var(--font-baloo);
   font-weight: 800;
-  font-size: 70px;
-  line-height: 70px;
+  font-size: 7rem;
+  line-height: 7rem;
   letter-spacing: 0%;
   vertical-align: middle;
 }
 
 .text-header-caption {
   font-family: var(--font-space);
-  font-size: 18px;
-  line-height: 28px;
+  font-size: 1.8rem;
+  line-height: 2.8rem;
   letter-spacing: 0%;
   vertical-align: middle;
 }
@@ -282,16 +292,16 @@ nav {
 .text-section-title {
   font-family: var(--font-baloo);
   font-weight: 700;
-  font-size: 38px;
-  line-height: 44px;
-  letter-spacing: 0.2px;
+  font-size: 3.8rem;
+  line-height: 4.4rem;
+  letter-spacing: 0.02rem;
   vertical-align: middle;
 }
 
 .text-section-caption {
   font-family: var(--font-space);
-  font-size: 15px;
-  line-height: 24px;
+  font-size: 1.5rem;
+  line-height: 2.4rem;
   letter-spacing: 0%;
   vertical-align: middle;
 }
@@ -299,14 +309,14 @@ nav {
 .type-display-number {
   font-family: var(--font-baloo);
   font-weight: 700;
-  font-size: 24px;
+  font-size: 2.4rem;
 }
 
 .text-display-caption {
   font-family: var(--font-space);
   font-weight: 500;
-  font-size: 12px;
-  line-height: 18px;
+  font-size: 1.2rem;
+  line-height: 1.8rem;
   letter-spacing: 0%;
   vertical-align: middle;
 }
@@ -314,16 +324,16 @@ nav {
 .text-card-title {
   font-family: var(--font-baloo);
   font-weight: 700;
-  font-size: 18px;
-  line-height: 22px;
-  letter-spacing: 0.1px;
+  font-size: 1.8rem;
+  line-height: 2.2rem;
+  letter-spacing: 0.01rem;
   vertical-align: middle;
 }
 
 .text-card-caption {
   font-family: var(--font-space);
-  font-size: 16px;
-  line-height: 24px;
+  font-size: 1.6rem;
+  line-height: 2.4rem;
   letter-spacing: 0%;
   vertical-align: middle;
 }
@@ -331,17 +341,17 @@ nav {
 .text-movie-title {
   font-family: var(--font-baloo);
   font-weight: 700;
-  font-size: 20px;
-  line-height: 22px;
-  letter-spacing: 0.1px;
+  font-size: 2rem;
+  line-height: 2.2rem;
+  letter-spacing: 0.01rem;
   vertical-align: middle;
 }
 
 .text-movie-desc {
   font-family: var(--font-space);
   font-weight: 600;
-  font-size: 14px;
-  line-height: 20px;
+  font-size: 1.4rem;
+  line-height: 2rem;
   letter-spacing: 0%;
   vertical-align: middle;
 }
