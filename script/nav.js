@@ -1,88 +1,96 @@
-export function displayNav() {
-  const logo = "/assets/icons/logo-header.svg";
-  const menus = [
-    {
-      icon: "film",
-      name: "Now Showing",
-      path: "/index.html",
-      auth: "all"
-    },
-    {
-      icon: "search",
-      name: "Search movies",
-      path: "/pages/movies/browse.html",
-      auth: "all"
-    },
-    {
-      icon: "log-in",
-      name: "Log in",
-      path: "/pages/auth/login.html",
-      auth: "guest"
-    },
-    {
-      icon: "user-plus",
-      name: "Sign up",
-      path: "/pages/auth/register.html",
-      auth: "guest",
-      sp: true
-    }
-  ];
-  const url = new URL(window.location.href);
-  const authStatus = url.pathname.split("/")[2] || "guest";
+const logo = "/assets/icons/logo-header.svg";
+const menus = [
+  {
+    icon: "film",
+    name: "Now Showing",
+    path: "/index.html",
+    auth: "all"
+  },
+  {
+    icon: "search",
+    name: "Search movies",
+    path: "/pages/movies/browse.html",
+    auth: "all"
+  },
+  {
+    icon: "log-in",
+    name: "Log in",
+    path: "/pages/auth/login.html",
+    auth: "guest"
+  },
+  {
+    icon: "user-plus",
+    name: "Sign up",
+    path: "/pages/auth/register.html",
+    auth: "guest",
+    sp: true
+  }
+];
+const url = new URL(window.location.href);
+const authStatus = url.pathname.split("/")[2] || "guest";
 
-  const body = document.querySelector("body");
-  const nav = document.createElement("nav");
-  const a = document.createElement("a");
-  const img = document.createElement("img");
-  const span = document.createElement("span");
-  const div = document.createElement("div");
+const body = document.querySelector("body");
+const span = document.createElement("span");
+const nav = document.createElement("nav");
+const div = document.createElement("div");
+const img = document.createElement("img");
+const a = document.createElement("a");
 
-  const selectedMenus = menus.filter((item) => {
-    return item.auth === "all" || item.auth === authStatus;
-  });
+const selectedMenus = menus.filter((item) => {
+  return item.auth === "all" || item.auth === authStatus;
+});
 
-  // Brand Logo
-  const brand = a.cloneNode();
-  brand.href = "/index.html";
-  brand.classList.add("brand-logo");
+// ==============================
+// Creating Brand Logo
+// ==============================
+const brand = a.cloneNode();
+brand.href = "/index.html";
+brand.classList.add("brand-logo");
+const brandImg = img.cloneNode();
+brandImg.src = logo;
+brandImg.alt = "brand-logo";
+const brandSpn = span.cloneNode();
+brandSpn.textContent = "CinePop";
 
-  const brandImg = img.cloneNode();
-  brandImg.src = logo;
-  brandImg.alt = "brand-logo";
+brand.append(brandImg, brandSpn);
 
-  const brandSpn = span.cloneNode();
-  brandSpn.textContent = "CinePop";
+// ==============================
+// Creating Template for Menu List
+// ==============================
+const navMenulist = div.cloneNode();
+navMenulist.classList.add("nav-menulist");
+const navMenu = a.cloneNode();
+const navIcon = span.cloneNode();
+navMenu.append(navIcon);
 
-  brand.append(brandImg, brandSpn);
+// ==============================
+// Adding Menu into Menu List
+// ==============================
+selectedMenus.forEach((menu) => {
+  const temp = navMenu.cloneNode(true);
+  temp.href = menu.path;
 
-  // Div Menu List
-  const navMenulist = div.cloneNode();
-  navMenulist.classList.add("nav-menulist");
+  if (menu.path === url.pathname) {
+    temp.classList.add("active");
+  }
 
-  const navMenu = a.cloneNode();
-  const navIcon = span.cloneNode();
+  if (menu.sp) {
+    temp.classList.add("btn", "nav-sp");
+  } else {
+    temp.classList.add("btn", "nav-menu");
+  }
 
-  navMenu.append(navIcon);
+  temp.querySelector("span").classList.add("icon", "icon-" + menu.icon);
+  temp.append(menu.name);
+  navMenulist.append(temp);
+});
 
-  selectedMenus.forEach((menu) => {
-    const temp = navMenu.cloneNode(true);
-    temp.href = menu.path;
+// ==============================
+// Appending Brand Logo and Menu List into Navbar
+// ==============================
+nav.append(brand, navMenulist);
 
-    if (menu.path === url.pathname) {
-      temp.classList.add("active");
-    }
-
-    if (menu.sp) {
-      temp.classList.add("btn", "nav-sp");
-    } else {
-      temp.classList.add("btn", "nav-menu");
-    }
-
-    temp.querySelector("span").classList.add("icon", "icon-" + menu.icon);
-    temp.append(menu.name);
-    navMenulist.append(temp);
-  });
-
-  nav.append(brand, navMenulist);
-  body.prepend(nav);
-}
+// ==============================
+// Appending Navbar into Body
+// ==============================
+body.prepend(nav);

@@ -1,3 +1,2 @@
-import { displayNav } from "./nav.js";
-
-displayNav();
+import "./nav.js";
+import "./footer.js";
