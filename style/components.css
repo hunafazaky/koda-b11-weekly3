@@ -186,15 +186,6 @@
   vertical-align: middle;
 }
 
-.text-footer-value {
-  font-family: var(--font-baloo);
-  font-weight: 700;
-  font-size: 1.7rem;
-  line-height: 2rem;
-  letter-spacing: 0%;
-  vertical-align: middle;
-}
-
 .text-header-caption {
   font-family: var(--font-space);
   font-size: 1.8rem;
@@ -259,7 +250,7 @@
   padding-bottom: 0.8rem;
 }
 
-.card-movie-main .movie-title {
+.card-movie-main #movie-title {
   font-family: var(--font-baloo);
   font-weight: 700;
   font-size: 2rem;
@@ -269,7 +260,16 @@
   /* font-baloo fw-700 size-20 line-22 text-2c3 pb-22 */
 }
 
-.card-movie-main .movie-synopsis {
+.card-movie-main #movie-duration {
+  font-family: var(--font-space);
+  font-weight: 500;
+  font-size: 1.2rem;
+  line-height: 1.8rem;
+  color: var(--4E5);
+  /* font-space fw-500 size-12 line-18 text-with-icon text-4e5 */
+}
+
+.card-movie-main #movie-synopsis {
   font-family: var(--font-space);
   font-weight: 600;
   font-size: 1.4rem;
@@ -277,6 +277,7 @@
   color: var(--4E5);
   height: 6.4rem;
   overflow: hidden;
+  text-overflow: ellipsis;
   /* font-space fw-600 size-14 line-20 text-4e5 */
 }
 
@@ -291,4 +292,13 @@
   justify-content: space-between;
   padding-top: 1.2rem;
   border-top: 1px dashed color-mix(in srgb, var(--2C3) 16%, transparent);
+}
+
+.card-movie-footer #movie-ticket-price {
+  font-family: var(--font-baloo);
+  font-weight: 700;
+  font-size: 1.7rem;
+  line-height: 2rem;
+  letter-spacing: 0%;
+  vertical-align: middle;
 }

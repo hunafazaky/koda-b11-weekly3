@@ -125,9 +125,7 @@ footInfo.append(div1, div2);
 
 const footCopy = span.cloneNode();
 footCopy.classList.add("foot-copy");
-footCopy.textContent = `@${new Date().getFullYear()} CinePop`;
+footCopy.textContent = `@ ${new Date().getFullYear()} CinePop`;
 
 footer.append(footInfo, footCopy);
 body.append(footer);
-
-console.log(footer);

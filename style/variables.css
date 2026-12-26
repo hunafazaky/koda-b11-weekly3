@@ -406,3 +406,7 @@
   overflow: hidden;
   text-overflow: ellipsis;
 }
+
+.text-uppercase {
+  text-transform: uppercase;
+}
