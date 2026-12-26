@@ -31,6 +31,7 @@
   --font-baloo: "Baloo 2", system-ui, sans-serif;
   --font-space: "Space Grotesk", system-ui, sans-serif;
   --font-mono: "Cascadia Mono", ui-monospace, Consolas, monospace;
+  --gapx: 4.2rem;
 }
 
 /* ============================== */
