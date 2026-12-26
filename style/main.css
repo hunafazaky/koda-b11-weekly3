@@ -28,6 +28,47 @@ main {
 }
 
 /* ============================== */
+/* NAV SETTINGS */
+/* ============================== */
+
+nav {
+  font-family: var(--font-baloo);
+  background-color: color-mix(in srgb, var(--2C3) 97%, transparent);
+  height: 7.2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid color-mix(in srgb, var(--DCD) 16%, transparent);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.nav-menulist {
+  font-family: var(--font-space);
+  display: flex;
+  gap: 0.8rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.brand-logo {
+  font-family: var(--font-baloo);
+  font-weight: 800;
+  font-size: 2.3rem;
+  color: var(--DCD);
+  text-decoration: none;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.brand-logo img {
+  width: 4rem;
+  aspect-ratio: 1/1;
+}
+
+/* ============================== */
 /* BADGE SETTINGS */
 /* ============================== */
 .badge {
@@ -56,8 +97,13 @@ main {
 }
 
 .btn:hover {
-  opacity: 98%;
-  transform: scale(98%);
+  opacity: 90%;
+  transform: scale(99%);
+  transition: ease-in;
+}
+
+.btn:active {
+  opacity: 60%;
   transition: ease-in;
 }
 
