@@ -43,15 +43,15 @@
         </button>
       </div>
       <div class="d-flex gap-12">
-        <div class="card card-1 outlined">
+        <div class="card card-outlined card-1">
           <span class="type-display-number text-d9c">50</span>
           <p class="text-display-caption text-c1c">movies on the marquee</p>
         </div>
-        <div class="card card-1 outlined">
+        <div class="card card-outlined card-1">
           <span class="type-display-number text-d9c">38</span>
           <p class="text-display-caption text-c1c">upcoming showtimes</p>
         </div>
-        <div class="card card-1 outlined">
+        <div class="card card-outlined card-1">
           <span class="type-display-number text-d9c">2</span>
           <p class="text-display-caption text-c1c">screens ready</p>
         </div>
@@ -61,14 +61,14 @@
       <img src="/assets/hero.svg" alt="hero-image">
     </div>
   </header>
-  <main class="d-flex-col gap-80">
+  <main class="d-flex-col gap-80 mb-62">
     <section class="d-flex-col gap-22">
       <div>
         <h2 class="text-section-title text-dcd">Three taps to showtime</h2>
         <p class="text-section-caption text-c1c">No queues, no printing, no stress.</p>
       </div>
       <div class="d-flex gap-12">
-        <div class="card solid card-2 gap-10">
+        <div class="card card-solid card-2 gap-10">
           <div class="box-42 d-flex-center">
             <img src="/assets/search.svg" alt="icon-image">
           </div>
@@ -81,7 +81,7 @@
             showtime.
           </p>
         </div>
-        <div class="card solid card-2 gap-10">
+        <div class="card card-solid card-2 gap-10">
           <div class="box-42 d-flex-center">
             <img src="/assets/grid.svg" alt="icon-image">
           </div>
@@ -94,7 +94,7 @@
             time.
           </p>
         </div>
-        <div class="card solid card-2 gap-10">
+        <div class="card card-solid card-2 gap-10">
           <div class="box-42 d-flex-center">
             <img src="/assets/tag.svg" alt="icon-image">
           </div>
@@ -113,11 +113,14 @@
         <h2 class="text-section-title text-dcd">Now Showing</h2>
         <p class="text-section-caption text-c1c d-flex flex-space-between">
           <span>Fresh picks on the marquee. Tap a movie for details and showtimes.</span>
-          <button type="button" class="btn-28">Show all movies</button>
+          <button type="button" class="btn btn-2 text-dcd">
+            <span class="icon sliders"></span>
+            Show all movies
+          </button>
         </p>
       </div>
       <div class="d-grid grid-col-4 gap-26">
-        <article class="card solid movie flex-space-between">
+        <article class="card card-solid card-movie flex-space-between">
           <div class="position-relative">
             <img src="/assets/images/avengers-doomsday.jpg" alt="poster">
             <span class="badge badge-2">PG-13</span>
@@ -126,7 +129,7 @@
               Next: Tue, 22 Dec
             </span>
           </div>
-          <div class="p-16">
+          <div class="d-flex-col gap-8 p-16">
             <div class="d-flex flex-wrap gap-6">
               <span class="badge badge-4 bg-d2d">
                 <span class="icon cpu"></span>
@@ -151,10 +154,10 @@
               course and face an existential threat…
             </p>
           </div>
-          <div>
-            <div>
-              <span>FROM</span>
-              <span>Rp 40.000</span>
+          <div class="p-16 d-flex flex-space-between">
+            <div class="d-flex-col">
+              <span class="text-footer-key">FROM</span>
+              <span class="text-footer-value">Rp 40.000</span>
             </div>
             <button type="button" class="btn nav-sp">
               Get tickets
@@ -162,90 +165,141 @@
             </button>
           </div>
         </article>
-        <!-- <section class="movie-card">
-          <div class="card-header">
-            <span class="float-rating">PG-13</span>
-            <img src="/assets/images/dune-part-three.jpg" alt="movie-1">
-            <span>Next: Tue, 22 Dec</span>
+        <article class="card card-solid card-movie flex-space-between">
+          <div class="position-relative">
+            <img src="/assets/images/avengers-doomsday.jpg" alt="poster">
+            <span class="badge badge-2">PG-13</span>
+            <span class="badge badge-3">
+              <span class="icon clock"></span>
+              Next: Tue, 22 Dec
+            </span>
           </div>
-          <div class="card-main">
-            <div>
-              <button type="button" class="btn-24 bg-d2d">Sci-Fi</button>
-              <button type="button" class="btn-24 bg-d2d">Adventure</button>
+          <div class="d-flex-col gap-8 p-16">
+            <div class="d-flex flex-wrap gap-6">
+              <span class="badge badge-4 bg-d2d">
+                <span class="icon cpu"></span>
+                Sci-Fi
+              </span>
+              <span class="badge badge-4 bg-d9c">
+                <span class="icon zap"></span>
+                Action
+              </span>
+              <span class="badge badge-4 bg-c9c">
+                +1
+              </span>
             </div>
-            <a href="">
-              <h3>Dune: Part Three</h3>
-            </a>
-            <span>2h 31m</span>
-            <p>Nearly two decades after he seized
-              control of the Imperium, Paul Atreides
-              is now a ruthless Emperor, and must…</p>
+            <p class="text-movie-title text-2c3">Avengers: Doomsday</p>
+            <span class="text-display-caption text-with-icon text-4e5">
+              <span class="icon clock"></span>
+              2h 32m
+            </span>
+            <p class="text-movie-desc text-4e5">
+              Beloved heroes from three distinct
+              universes are set on a deadly collision
+              course and face an existential threat…
+            </p>
           </div>
-          <div class="card-footer">
-            <div>
-              <span>FROM</span>
-              <span>Rp40.000</span>
+          <div class="p-16 d-flex flex-space-between">
+            <div class="d-flex-col">
+              <span class="text-footer-key">FROM</span>
+              <span class="text-footer-value">Rp 40.000</span>
             </div>
-            <button type="button" class="btn-30 bg-a27">Get tickets</button>
+            <button type="button" class="btn nav-sp">
+              Get tickets
+              <span class="icon at-right arrow-right"></span>
+            </button>
           </div>
-        </section>
-        <section class="movie-card">
-          <div class="card-header">
-            <span class="float-rating">PG-13</span>
-            <img src="/assets/images/spider-man-brand-new-day.jpg" alt="movie-1">
-            <span>No showtimes yet</span>
+        </article>
+        <article class="card card-solid card-movie flex-space-between">
+          <div class="position-relative">
+            <img src="/assets/images/avengers-doomsday.jpg" alt="poster">
+            <span class="badge badge-2">PG-13</span>
+            <span class="badge badge-3">
+              <span class="icon clock"></span>
+              Next: Tue, 22 Dec
+            </span>
           </div>
-          <div class="card-main">
-            <div>
-              <button type="button" class="btn-24 bg-d2d">Sci-Fi</button>
-              <button type="button" class="btn-24 bg-d9c">Action</button>
-              <button type="button" class="btn-24 bg-c9c">+1</button>
+          <div class="d-flex-col gap-8 p-16">
+            <div class="d-flex flex-wrap gap-6">
+              <span class="badge badge-4 bg-d2d">
+                <span class="icon cpu"></span>
+                Sci-Fi
+              </span>
+              <span class="badge badge-4 bg-d9c">
+                <span class="icon zap"></span>
+                Action
+              </span>
+              <span class="badge badge-4 bg-c9c">
+                +1
+              </span>
             </div>
-            <a href="/pages/movies/detail-no-show.html">
-              <h3>Spider-Man: Brand New
-                Day</h3>
-            </a>
-            <span>2h 25m</span>
-            <p>Fighting crime full-time as Spider-Man
-              in a world that doesn't remember
-              him-and the pressure of seeing his old</p>
+            <p class="text-movie-title text-2c3">Avengers: Doomsday</p>
+            <span class="text-display-caption text-with-icon text-4e5">
+              <span class="icon clock"></span>
+              2h 32m
+            </span>
+            <p class="text-movie-desc text-4e5">
+              Beloved heroes from three distinct
+              universes are set on a deadly collision
+              course and face an existential threat…
+            </p>
           </div>
-          <div class="card-footer">
-            <div>
-              <span>FROM</span>
-              <span>-</span>
+          <div class="p-16 d-flex flex-space-between">
+            <div class="d-flex-col">
+              <span class="text-footer-key">FROM</span>
+              <span class="text-footer-value">Rp 40.000</span>
             </div>
-            <button type="button" class="btn-30 bg-a27">Get tickets</button>
+            <button type="button" class="btn nav-sp">
+              Get tickets
+              <span class="icon at-right arrow-right"></span>
+            </button>
           </div>
-        </section>
-        <section class="movie-card">
-          <div class="card-header">
-            <span class="float-rating">PG-13</span>
-            <img src="/assets/images/project-hail-mary.jpg" alt="movie-1">
-            <span>Next: Tue, 22 Dec</span>
+        </article>
+        <article class="card card-solid card-movie flex-space-between">
+          <div class="position-relative">
+            <img src="/assets/images/avengers-doomsday.jpg" alt="poster">
+            <span class="badge badge-2">PG-13</span>
+            <span class="badge badge-3">
+              <span class="icon clock"></span>
+              Next: Tue, 22 Dec
+            </span>
           </div>
-          <div class="card-main">
-            <div>
-              <button type="button" class="btn-24 bg-d2d">Sci-Fi</button>
-              <button type="button" class="btn-24 bg-d2d">Adventure</button>
-              <button type="button" class="btn-24 bg-c9c">+1</button>
+          <div class="d-flex-col gap-8 p-16">
+            <div class="d-flex flex-wrap gap-6">
+              <span class="badge badge-4 bg-d2d">
+                <span class="icon cpu"></span>
+                Sci-Fi
+              </span>
+              <span class="badge badge-4 bg-d9c">
+                <span class="icon zap"></span>
+                Action
+              </span>
+              <span class="badge badge-4 bg-c9c">
+                +1
+              </span>
             </div>
-            <a href="">
-              <h3>Project Hail Mary</h3>
-            </a>
-            <span>2h 37m</span>
-            <p>Science teacher Ryland Grace wakes
-              up on a spaceship light years from
-              home with no recollection of who he…</p>
+            <p class="text-movie-title text-2c3">Avengers: Doomsday</p>
+            <span class="text-display-caption text-with-icon text-4e5">
+              <span class="icon clock"></span>
+              2h 32m
+            </span>
+            <p class="text-movie-desc text-4e5">
+              Beloved heroes from three distinct
+              universes are set on a deadly collision
+              course and face an existential threat…
+            </p>
           </div>
-          <div class="card-footer">
-            <div>
-              <span>FROM</span>
-              <span>Rp50.000</span>
+          <div class="p-16 d-flex flex-space-between">
+            <div class="d-flex-col">
+              <span class="text-footer-key">FROM</span>
+              <span class="text-footer-value">Rp 40.000</span>
             </div>
-            <button type="button" class="btn-30 bg-a27">Get tickets</button>
+            <button type="button" class="btn nav-sp">
+              Get tickets
+              <span class="icon at-right arrow-right"></span>
+            </button>
           </div>
-        </section> -->
+        </article>
       </div>
     </section>
   </main>

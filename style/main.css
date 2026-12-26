@@ -119,6 +119,7 @@ nav {
 /* FLEX SETTINGS */
 /* ============================== */
 .d-flex {
+  width: 100%;
   display: flex;
 }
 
@@ -139,6 +140,7 @@ nav {
 
 .flex-space-between {
   justify-content: space-between;
+  align-items: center;
 }
 
 .flex-align-center {

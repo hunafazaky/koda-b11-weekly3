@@ -290,6 +290,11 @@
   padding: 1.6rem;
 }
 
+/* MARGIN */
+.mb-62 {
+  padding-bottom: 6.2rem;
+}
+
 /* GAP */
 .gap-80 {
   gap: 8rem;
@@ -309,6 +314,10 @@
 
 .gap-12 {
   gap: 1.2rem;
+}
+
+.gap-8 {
+  gap: 0.8rem;
 }
 
 .gap-6 {
