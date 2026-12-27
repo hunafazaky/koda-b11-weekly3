@@ -11,7 +11,8 @@
   <link rel="stylesheet" href="/style/main.css">
   <link rel="stylesheet" href="/style/components.css">
 
-  <script type="module" src="/script/index.js"></script>
+  <script type="module" src="/script/main.js"></script>
+  <script type="module" src="/script/utils/index.js"></script>
 </head>
 
 <body>
@@ -124,31 +125,27 @@
           <article class="card card-solid card-movie flex-space-between">
             <div class="card-movie-header">
               <img id="movie-poster" src="/assets/images/avengers-doomsday.jpg" alt="poster">
-              <span class="badge badge-2">PG-13</span>
+              <span id="movie-rating" class="badge badge-2">PG-13</span>
               <span class="badge badge-3">
                 <span class="icon icon-clock"></span>
                 Next: Tue, 22 Dec
               </span>
             </div>
             <div class="card-movie-main">
-              <div class="d-flex flex-wrap gap-6">
-                <span class="badge badge-4 bg-d2d">
-                  <span class="icon icon-cpu"></span>
-                  Sci-Fi
-                </span>
-                <span class="badge badge-4 bg-d9c">
-                  <span class="icon icon-zap"></span>
-                  Action
-                </span>
-                <span class="badge badge-4 bg-c9c">
-                  +1
-                </span>
+              <div class="d-flex-col gap-8">
+                <div id="movie-genre-container" class="d-flex flex-wrap gap-6">
+                  <span class="movie-genre badge badge-4 bg-d2d">
+                    <span class="icon icon-cpu"></span>
+                  </span>
+                </div>
+                <p id="movie-title"></p>
               </div>
-              <p id="movie-title"></p>
-              <span id="movie-duration" class="text-with-icon">
-                <span class="icon icon-clock"></span>
-              </span>
-              <p id="movie-synopsis"></p>
+              <div>
+                <span id="movie-duration" class="text-with-icon">
+                  <span class="icon icon-clock"></span>
+                </span>
+                <p id="movie-synopsis"></p>
+              </div>
             </div>
             <div class="card-movie-footer">
               <div>

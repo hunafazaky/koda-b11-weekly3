@@ -1,6 +1,4 @@
-import "./nav.js";
-import "./footer.js";
-import { token } from "./api.config.js";
+import { token } from "../api.config.js";
 
 const url = "https://api.themoviedb.org/3/movie/now_playing";
 const options = {

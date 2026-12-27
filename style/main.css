@@ -189,6 +189,8 @@ footer {
   max-width: fit-content;
   border-radius: 999px;
   font-family: var(--font-space);
+  max-height: fit-content;
+  /* overflow: hidden; */
 }
 
 /* ============================== */
@@ -204,8 +206,6 @@ footer {
   font-family: var(--font-space);
   font-weight: 600;
   cursor: pointer;
-  white-space: nowrap;
-  overflow: hidden;
 }
 
 .btn:hover {

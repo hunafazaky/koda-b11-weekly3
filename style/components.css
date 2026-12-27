@@ -25,7 +25,7 @@
   font-weight: 600;
   font-size: 1.2rem;
 
-  padding: 0.6rem 1rem;
+  padding: 0.6rem 1.2rem;
 
   color: var(--DCD);
   background-color: color-mix(in srgb, var(--202) 82%, transparent);
@@ -243,12 +243,20 @@
 }
 
 .card-movie-main {
+  flex: auto;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
   gap: 0.8rem;
   padding: 1.6rem;
   padding-bottom: 0.8rem;
 }
+
+/* .card-movie-main > div:first-child {
+  display: flex;
+  flex-direction: ;
+  gap: 0.8rem;
+} */
 
 .card-movie-main #movie-title {
   font-family: var(--font-baloo);
@@ -266,6 +274,7 @@
   font-size: 1.2rem;
   line-height: 1.8rem;
   color: var(--4E5);
+  margin-bottom: 0.8rem;
   /* font-space fw-500 size-12 line-18 text-with-icon text-4e5 */
 }
 

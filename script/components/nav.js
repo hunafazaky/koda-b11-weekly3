@@ -9,7 +9,7 @@ const menus = [
   {
     icon: "search",
     name: "Search movies",
-    path: "/pages/movies/browse.html",
+    path: "/pages/guest/browse.html",
     auth: "all"
   },
   {
@@ -28,6 +28,8 @@ const menus = [
 ];
 const url = new URL(window.location.href);
 const authStatus = url.pathname.split("/")[2] || "guest";
+
+console.log(authStatus);
 
 const body = document.querySelector("body");
 const span = document.createElement("span");
