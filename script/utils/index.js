@@ -1,8 +1,4 @@
 import { token } from "../api.config.js";
-// Get the important element
-const temp = document.querySelector("#movie-card");
-const container = document.querySelector("#movie-container");
-
 // Set header options
 const options = {
   method: "GET",
@@ -12,78 +8,113 @@ const options = {
   }
 };
 
+const urls = {
+  moviesAll: "https://api.themoviedb.org/3/discover/movie",
+  moviesNowPlaying: "https://api.themoviedb.org/3/movie/now_playing",
+  moviesUpcoming: "https://api.themoviedb.org/3/movie/upcoming"
+};
+
 // Get all movies
-const res = await fetch(
-  "https://api.themoviedb.org/3/movie/now_playing",
-  options
+const data = await Promise.allSettled(
+  Object.values(urls).map((url) => {
+    return fetch(url, options).then((res) => res.json());
+  })
 );
-const { results: allMoviesData } = await res.json();
 
-// Fetch of 4 movies
-const fetchMovieList = allMoviesData.slice(0, 4).map((item) => {
-  return fetch(`https://api.themoviedb.org/3/movie/${item.id}`, options).then(
-    (res) => res.json()
-  );
-});
-
-let movies = await Promise.allSettled(fetchMovieList);
-movies = movies
+const cleanData = {};
+data
   .filter((item) => item.status === "fulfilled")
-  .map((item) => item.value);
-
-console.log(movies);
-
-movies.forEach((item) => {
-  // Clone Template
-  const movieCard = temp.content.cloneNode(true);
-  // Get Elements
-  const genreContainer = movieCard.querySelector("#movie-genre-container");
-  const genreOriginal = movieCard.querySelector(".movie-genre");
-
-  // Remove unused element
-  if (genreOriginal) genreOriginal.remove();
-
-  // Count the undisplayed genres
-  const moreGenresCount = item.genres.length > 2 ? item.genres.length - 2 : 0;
-
-  // Display only 2 genres
-  item.genres.slice(0, 2).forEach((element) => {
-    const genreTemp = genreOriginal.cloneNode(true);
-    genreTemp.append(element.name);
-
-    genreContainer.append(genreTemp);
+  .forEach((item, index) => {
+    const prop = Object.keys(urls)[index];
+    cleanData[prop] = item.value;
   });
 
-  // Display the undisplayed genres count
-  if (moreGenresCount) {
-    const genreTemp = genreOriginal.cloneNode(true);
-    genreTemp.textContent = "+" + moreGenresCount;
-    genreContainer.append(genreTemp);
-  }
+async function infoCards() {
+  document.querySelector("#movies-count-all").textContent =
+    cleanData.moviesAll.total_results;
 
-  // Display the rating
-  movieCard.querySelector("#movie-rating").textContent = item.adult
-    ? "R"
-    : "PG-13";
+  document.querySelector("#movies-count-upcoming").textContent =
+    cleanData.moviesUpcoming.total_results;
 
-  // Display the Poster
-  movieCard.querySelector("#movie-poster").src =
-    `https://image.tmdb.org/t/p/original${item.poster_path}`;
+  document.querySelector("#movies-count-ready").textContent =
+    cleanData.moviesNowPlaying.total_results;
+}
 
-  // Display the Movie Title
-  movieCard.querySelector("#movie-title").textContent = item.title;
+async function nowShowing() {
+  // Get the important element
+  const temp = document.querySelector("#movie-card");
+  const container = document.querySelector("#movie-container");
 
-  // Display the Movie Duration
-  movieCard
-    .querySelector("#movie-duration")
-    .append(`${Math.floor(item.runtime / 60)}h ${item.runtime % 60}m`);
+  // Fetch of 4 movies
+  const fetchMovieList = cleanData.moviesNowPlaying.results
+    .slice(0, 4)
+    .map((item) => {
+      return fetch(
+        `https://api.themoviedb.org/3/movie/${item.id}`,
+        options
+      ).then((res) => res.json());
+    });
 
-  // Display the Movie Synopsis
-  movieCard.querySelector("#movie-synopsis").textContent = item.overview;
+  let movies = await Promise.allSettled(fetchMovieList);
+  movies = movies
+    .filter((item) => item.status === "fulfilled")
+    .map((item) => item.value);
 
-  // Display the Movie Price
-  movieCard.querySelector("#movie-ticket-price").append("Rp -");
+  movies.forEach((item) => {
+    // Clone Template
+    const movieCard = temp.content.cloneNode(true);
+    // Get Elements
+    const genreContainer = movieCard.querySelector("#movie-genre-container");
+    const genreOriginal = movieCard.querySelector(".movie-genre");
 
-  // Append all data to the container
-  container.append(movieCard);
-});
+    // Remove unused element
+    if (genreOriginal) genreOriginal.remove();
+
+    // Count the undisplayed genres
+    const moreGenresCount = item.genres.length > 2 ? item.genres.length - 2 : 0;
+
+    // Display only 2 genres
+    item.genres.slice(0, 2).forEach((element) => {
+      const genreTemp = genreOriginal.cloneNode(true);
+      genreTemp.append(element.name);
+
+      genreContainer.append(genreTemp);
+    });
+
+    // Display the undisplayed genres count
+    if (moreGenresCount) {
+      const genreTemp = genreOriginal.cloneNode(true);
+      genreTemp.textContent = "+" + moreGenresCount;
+      genreContainer.append(genreTemp);
+    }
+
+    // Display the rating
+    movieCard.querySelector("#movie-rating").textContent = item.adult
+      ? "R"
+      : "PG-13";
+
+    // Display the Poster
+    movieCard.querySelector("#movie-poster").src =
+      `https://image.tmdb.org/t/p/original${item.poster_path}`;
+
+    // Display the Movie Title
+    movieCard.querySelector("#movie-title").textContent = item.title;
+
+    // Display the Movie Duration
+    movieCard
+      .querySelector("#movie-duration")
+      .append(`${Math.floor(item.runtime / 60)}h ${item.runtime % 60}m`);
+
+    // Display the Movie Synopsis
+    movieCard.querySelector("#movie-synopsis").textContent = item.overview;
+
+    // Display the Movie Price
+    movieCard.querySelector("#movie-ticket-price").append("Rp -");
+
+    // Append all data to the container
+    container.append(movieCard);
+  });
+}
+
+await infoCards();
+await nowShowing();
