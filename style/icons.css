@@ -41,3 +41,11 @@
 .icon.icon-arrow-right {
   mask-image: url(/assets/arrow-right.svg);
 }
+
+.icon.icon-rotate-ccw {
+  mask-image: url(/assets/rotate-ccw.svg);
+}
+
+.icon.icon-chevron-up {
+  mask-image: url(/assets/chevron-up.svg);
+}

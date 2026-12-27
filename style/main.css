@@ -46,6 +46,86 @@ nav {
   z-index: 1;
 }
 
+/* ============================== */
+/* FORM SETTINGS */
+/* ============================== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+
+  fieldset {
+    border: 1px solid rgba(44, 54, 57, 0.22);
+    border-radius: 14px;
+    padding: 3.3rem 1.5rem;
+    padding-bottom: 0.6rem;
+
+    legend {
+      font-weight: 600;
+      font-size: 1.4rem;
+      line-height: 2.1rem;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 1rem 0;
+    }
+
+    .genre-option {
+      display: inline-block;
+      padding: 0.5rem 0.8rem;
+      margin-bottom: 0.6rem;
+
+      label {
+        line-height: 1.4rem;
+      }
+    }
+  }
+
+  div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  label,
+  p.label-style {
+    font-family: var(--font-space);
+    font-weight: 600;
+    font-size: 1.4rem;
+    line-height: 2.1rem;
+    letter-spacing: 0;
+  }
+
+  input,
+  select,
+  textarea {
+    background-color: var(--E9E);
+    border: 1px solid rgba(44, 54, 57, 0.22);
+    height: 4.4rem;
+    border-radius: 10px;
+    padding: 1.2rem 1.4rem;
+    font-size: 1.4rem;
+    letter-spacing: 0;
+  }
+
+  textarea {
+    min-height: 10rem;
+  }
+
+  input {
+    line-height: 100%;
+  }
+
+  input[type="checkbox"] {
+    display: none;
+  }
+
+  select {
+    line-height: 2rem;
+  }
+}
+
 .nav-menulist {
   font-family: var(--font-space);
   display: flex;
@@ -244,6 +324,10 @@ footer {
   flex: 1;
 }
 
+.flex-auto {
+  flex: auto;
+}
+
 .flex-full-center {
   justify-content: center;
   align-items: center;
@@ -258,10 +342,19 @@ footer {
   align-items: center;
 }
 
+.flex-between {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
 .flex-align-center {
   align-items: center;
 }
 
+.flex-align-end {
+  align-items: end;
+}
 /* ============================== */
 /* GRID SETTINGS */
 /* ============================== */
@@ -286,6 +379,18 @@ footer {
   }
 
   @media (width < 640px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.grid-col-3 {
+  grid-template-columns: repeat(3, 1fr);
+
+  @media (width < 1024px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (width < 768px) {
     grid-template-columns: 1fr;
   }
 }
