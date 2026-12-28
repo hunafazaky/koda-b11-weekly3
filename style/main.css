@@ -249,6 +249,59 @@ footer {
 }
 
 /* ============================== */
+/* PAGINATION */
+/* ============================== */
+/* Pagination */
+#pagination {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#pagination div {
+  display: flex;
+  gap: 0.8rem;
+  cursor: pointer;
+}
+
+#pagination a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 3.8rem;
+  aspect-ratio: 1/1;
+  color: var(--DCD);
+  background-color: color-mix(in srgb, var(--DCD) 7%, transparent);
+  border: 1px solid color-mix(in srgb, var(--DCD) 24%, transparent);
+  border-radius: 50%;
+  font-weight: 600;
+  font-size: 1.3rem;
+  margin: 2.8rem 0;
+}
+
+#pagination .pagination-active {
+  background-color: var(--A27);
+  color: var(--202);
+}
+
+#pagination .pagination-elipse {
+  background-color: transparent;
+  border: none;
+  margin: 0;
+  padding: 0;
+  cursor: default;
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: var(--9DA);
+}
+
+#pagination .pagination-mute {
+  opacity: 38%;
+  cursor: default;
+}
+
+/* ============================== */
 /* COMPONENT CONFIG */
 /* ============================== */
 /* CARD SETTINGS */
@@ -419,6 +472,10 @@ footer {
 .icon.at-right {
   margin: 0;
   margin-left: 0.5em;
+}
+
+.icon.at-center {
+  margin: 0;
 }
 
 .text-with-icon {

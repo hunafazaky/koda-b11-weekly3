@@ -9,7 +9,6 @@ const options = {
 };
 
 const urls = {
-  moviesAll: "https://api.themoviedb.org/3/discover/movie",
   moviesGenre: "https://api.themoviedb.org/3/genre/movie/list"
 };
 
@@ -28,6 +27,14 @@ data
     cleanData[prop] = item.value;
   });
 
+async function fetchData(pageNum) {
+  const res = await fetch(
+    `https://api.themoviedb.org/3/discover/movie?include_adult=true&page=${pageNum}`,
+    options
+  );
+  return await res.json();
+}
+
 async function genres() {
   console.log(cleanData.moviesGenre.genres);
 
@@ -45,13 +52,57 @@ async function genres() {
   });
 }
 
-async function nowShowing() {
+async function movieShowing() {
   // Get the important element
   const temp = document.querySelector("#movie-card");
   const container = document.querySelector("#movie-container");
+  const pagination = document.querySelector("#pagination > div");
+
+  // Data config
+  const currentUIPageMovies = [];
+  const limitAPI = 20;
+  const maxAPIPage = 500;
+  let limitUI = 9;
+  let dataNeeded = 9;
+  let totalPage = 0;
+
+  // Get URL and Params
+  const url = new URL(window.location.href);
+  const currentUIPage = url.searchParams.get("page") || 1;
+  const startingMovieId = (currentUIPage - 1) * limitUI;
+  let currentAPIPage = Math.floor(startingMovieId / limitAPI) + 1;
+  let startingIndex = startingMovieId % limitAPI;
+
+  do {
+    try {
+      const data = await fetchData(currentAPIPage);
+      console.log("data:", data);
+
+      totalPage =
+        Math.ceil(data.total_results / 6) > maxAPIPage
+          ? Math.ceil((maxAPIPage * limitAPI) / limitUI)
+          : Math.ceil(data.total_results / 6);
+
+      console.log(totalPage);
+
+      currentUIPageMovies.push(
+        ...data.results.slice(startingIndex, startingIndex + dataNeeded)
+      );
+    } catch (error) {
+      console.log(`Something occured! Error: ${error}`);
+    }
+    if (currentUIPageMovies.length < limitUI) {
+      currentAPIPage++;
+      startingIndex = 0;
+      dataNeeded -= currentUIPageMovies.length;
+    }
+  } while (
+    currentUIPageMovies.length < limitUI &&
+    currentAPIPage <= maxAPIPage
+  );
 
   // Fetch of 4 movies
-  const fetchMovieList = cleanData.moviesAll.results.slice(0, 9).map((item) => {
+  const fetchMovieList = currentUIPageMovies.map((item) => {
     return fetch(`https://api.themoviedb.org/3/movie/${item.id}`, options).then(
       (res) => res.json()
     );
@@ -63,7 +114,9 @@ async function nowShowing() {
     .map((item) => item.value);
 
   movies.forEach((item) => {
-    // Clone Template
+    // Clone
+    console.log(item);
+
     const movieCard = temp.content.cloneNode(true);
     // Get Elements
     const genreContainer = movieCard.querySelector("#movie-genre-container");
@@ -116,7 +169,61 @@ async function nowShowing() {
     // Append all data to the container
     container.append(movieCard);
   });
+
+  const aTemp = document.createElement("a");
+  const paginationElipse = aTemp.cloneNode();
+  paginationElipse.classList.add("pagination-elipse");
+  paginationElipse.textContent = "...";
+  if (parseInt(currentUIPage) < 4) {
+    for (let i = 1; i < 6; i++) {
+      const a = aTemp.cloneNode("a");
+      a.setAttribute("href", `?page=${i}`);
+      a.textContent = i;
+      if (i === parseInt(currentUIPage)) a.classList.add("pagination-active");
+      pagination.append(a);
+    }
+    const a = aTemp.cloneNode("a");
+    a.setAttribute("href", `?page=${totalPage}`);
+    a.textContent = totalPage;
+    pagination.append(paginationElipse.cloneNode(true));
+    pagination.append(a);
+  } else if (parseInt(currentUIPage) > totalPage - 3) {
+    const a = aTemp.cloneNode("a");
+    a.setAttribute("href", `?page=1`);
+    a.textContent = 1;
+    pagination.append(a);
+    pagination.append(paginationElipse.cloneNode(true));
+    for (let i = totalPage - 4; i <= totalPage; i++) {
+      const a = aTemp.cloneNode("a");
+      a.setAttribute("href", `?page=${i}`);
+      a.textContent = i;
+      if (i === parseInt(currentUIPage)) a.classList.add("pagination-active");
+      pagination.append(a);
+    }
+  } else {
+    const first = aTemp.cloneNode("a");
+    first.setAttribute("href", `?page=1`);
+    first.textContent = 1;
+    pagination.append(first);
+    pagination.append(paginationElipse.cloneNode(true));
+    for (
+      let i = parseInt(currentUIPage) - 1;
+      i <= parseInt(currentUIPage) + 1;
+      i++
+    ) {
+      const a = aTemp.cloneNode("a");
+      a.setAttribute("href", `?page=${i}`);
+      a.textContent = i;
+      if (i === parseInt(currentUIPage)) a.classList.add("pagination-active");
+      pagination.append(a);
+    }
+    const last = aTemp.cloneNode("a");
+    last.setAttribute("href", `?page=${totalPage}`);
+    last.textContent = totalPage;
+    pagination.append(paginationElipse.cloneNode(true));
+    pagination.append(last);
+  }
 }
 
 await genres();
-await nowShowing();
+await movieShowing();

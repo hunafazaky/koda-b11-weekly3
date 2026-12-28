@@ -42,6 +42,10 @@
   mask-image: url(/assets/arrow-right.svg);
 }
 
+.icon.icon-arrow-left {
+  mask-image: url(/assets/arrow-left.svg);
+}
+
 .icon.icon-rotate-ccw {
   mask-image: url(/assets/rotate-ccw.svg);
 }
