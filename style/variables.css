@@ -283,6 +283,10 @@
 }
 
 /* FONT SIZE */
+.size-42 {
+  font-size: 4.2rem;
+}
+
 .size-38 {
   font-size: 3.8rem;
 }
@@ -349,8 +353,27 @@
   padding: 1.6rem;
 }
 
+.px-30 {
+  padding: 3rem;
+}
+
 .px-16 {
   padding: 1.6rem;
+}
+
+.px-14 {
+  padding-left: 1.4rem;
+  padding-right: 1.4rem;
+}
+
+.py-18 {
+  padding-top: 1.8rem;
+  padding-bottom: 1.8rem;
+}
+
+.py-8 {
+  padding-top: 0.8rem;
+  padding-bottom: 0.8rem;
 }
 
 .pt-34 {
