@@ -53,3 +53,39 @@
 .icon.icon-chevron-up {
   mask-image: url(/assets/chevron-up.svg);
 }
+
+.icon.icon-layout {
+  mask-image: url(/assets/layout.svg);
+}
+
+.icon.icon-percent {
+  mask-image: url(/assets/percent.svg);
+}
+
+.icon.icon-tv {
+  mask-image: url(/assets/tv.svg);
+}
+
+.icon.icon-calendar {
+  mask-image: url(/assets/calendar.svg);
+}
+
+.icon.icon-users {
+  mask-image: url(/assets/users.svg);
+}
+
+.icon.icon-grid {
+  mask-image: url(/assets/grid.svg);
+}
+
+.icon.icon-shield {
+  mask-image: url(/assets/shield.svg);
+}
+
+.icon.icon-dollar-sign {
+  mask-image: url(/assets/dollar-sign.svg);
+}
+
+.icon.icon-check-circle {
+  mask-image: url(/assets/check-circle.svg);
+}

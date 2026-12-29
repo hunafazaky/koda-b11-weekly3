@@ -3,25 +3,25 @@
   grid-template-columns: 1fr 4fr;
   align-items: start;
   min-height: 100dvh;
-  gap: 24px;
+  gap: 2.4rem;
 }
 
 .admin-navigation {
   background-color: rgba(63, 78, 79, 1);
   position: sticky;
   top: 0;
-  padding: 28px 14px;
+  padding: 2.8rem 1.4rem;
   border: 1px solid rgba(220, 215, 201, 0.16);
   border-radius: 20px;
 }
 
 .admin-navigation-header {
-  padding: 14px 12px;
+  padding: 1.4rem 1.2rem;
   border-bottom: 1px dashed rgba(220, 215, 201, 0.18);
 }
 
 .admin-navigation-footer {
-  padding-top: 12px;
+  padding-top: 1.2rem;
   border-top: 1px dashed rgba(220, 215, 201, 0.18);
 }
 
@@ -52,9 +52,9 @@
 
   font-family: var(--font-space);
   font-weight: 500;
-  font-size: 14px;
+  font-size: 1.4rem;
   color: var(--C1C);
-  padding: 10px 12px;
+  padding: 1rem 1.2rem;
 }
 
 .admin-navigation-menu > li > a {
@@ -63,43 +63,43 @@
 
 .admin-navigation-menu > li > span {
   background-color: rgba(220, 215, 201, 0.14);
-  padding: 2px 8px;
+  padding: 0.2rem 0.8rem;
   border-radius: 50px;
 }
 
 .admin-display {
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 2.2rem;
 }
 
 .admin-display-header {
   display: flex;
-  gap: 20px;
+  gap: 2rem;
   justify-content: space-between;
 }
 
 .admin-display-header div:has(a) {
   display: flex;
-  gap: 10px;
+  gap: 1rem;
   align-items: end;
 }
 
 .pinned-content {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 1.8rem;
 }
 
 .pinned-content > div {
   display: flex;
-  gap: 18px;
+  gap: 1.8rem;
 }
 
 .pinned-content > div:first-child {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
+  gap: 1.8rem;
 }
 
 .upcoming-showtimes {
@@ -112,8 +112,8 @@
 }
 
 .pin-icon {
-  width: 42px;
-  height: 42px;
+  width: 4.2rem;
+  height: 4.2rem;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -123,34 +123,34 @@
 .section-title {
   font-family: var(--font-baloo);
   font-weight: 700;
-  size: 20px;
+  font-size: 2rem;
   color: var(--2C3);
 }
 
 .section-caption {
   font-family: var(--font-space);
-  font-size: 14px;
+  font-size: 1.4rem;
   color: var(--4E5);
-  margin-bottom: 14px;
+  margin-bottom: 1.4rem;
 }
 
 .display-count {
   font-family: var(--font-baloo);
   font-weight: 700;
-  font-size: 26px;
+  font-size: 2.6rem;
   color: var(--2C3);
 }
 
 .caption-count {
   font-family: var(--font-space);
   font-weight: 600;
-  font-size: 12px;
+  font-size: 1.2rem;
   color: var(--4E5);
 }
 
 .comment-count {
   font-family: var(--font-space);
-  font-size: 12px;
+  font-size: 1.2rem;
   color: var(--6F7);
 }
 
@@ -167,7 +167,7 @@ table {
 
 th,
 td {
-  padding: 10px;
+  padding: 1rem;
   border-bottom: 1px solid rgba(44, 54, 57, 0.16);
 }
 
@@ -196,7 +196,7 @@ th {
   text-transform: uppercase;
   font-family: var(--font-space);
   font-weight: 600;
-  font-size: 12px;
+  font-size: 1.2rem;
   color: var(--4E5);
   background-color: var(--C9C);
 }
@@ -209,24 +209,24 @@ td > div {
   display: flex;
   justify-content: start;
   align-items: center;
-  gap: 20px;
+  gap: 2rem;
 }
 
 .occupacy-bar {
-  height: 10px;
+  height: 1rem;
   flex: auto;
   background-color: var(--C9C);
   border-radius: 50px;
 }
 
 .poster-in-table {
-  height: 38px;
+  height: 3.8rem;
   width: auto;
   border-radius: 8px;
 }
 
 .poster-in-toplist {
-  height: 60px;
+  height: 6rem;
   width: auto;
   border-radius: 12px;
 }
@@ -234,48 +234,48 @@ td > div {
 .table-content-title {
   font-family: var(--font-space);
   font-weight: 600;
-  font-size: 14px;
+  font-size: 1.4rem;
   color: var(--2C3);
 }
 
 .table-content-caption {
   font-family: var(--font-space);
-  font-size: 12px;
+  font-size: 1.2rem;
   color: var(--4E5);
 }
 
 .occupacy-number {
   font-family: var(--font-space);
   font-weight: 600;
-  font-size: 11px;
+  font-size: 1.1rem;
   color: var(--4E5);
 }
 
 .top-movies-list > div {
   display: flex;
-  gap: 12px;
+  gap: 1.2rem;
   justify-content: space-between;
   align-items: center;
   background-color: var(--C9C);
   border-radius: 14px;
-  padding: 10px;
-  padding-right: 4px;
+  padding: 1rem;
+  padding-right: 0.4rem;
   margin-bottom: 10px;
 }
 
 .toplist-info {
   display: flex;
-  gap: 10px;
+  gap: 1rem;
   align-items: center;
 }
 
 .toplist-rank {
   font-family: var(--font-space);
   font-weight: 700;
-  font-size: 12px;
+  font-size: 1.2rem;
   color: var(--D9C);
-  width: 28px;
-  height: 28px;
+  width: 2.8rem;
+  height: 2.8rem;
   aspect-ratio: 1/1;
   background-color: var(--2C3);
   border-radius: 50%;
@@ -287,44 +287,44 @@ td > div {
 .bookings-code {
   font-family: var(--font-mono);
   font-weight: 700;
-  font-size: 14px;
+  font-size: 1.4rem;
   color: var(--2C3);
 }
 
 .bookings-movie-title {
   font-family: var(--font-space);
-  font-size: 14px;
+  font-size: 1.4rem;
   color: var(--2C3);
 }
 
 .bookings-total-price {
   font-family: var(--font-space);
   font-weight: 700;
-  font-size: 14px;
+  font-size: 1.4rem;
   color: var(--2C3);
 }
 
 .bookings-confirmed {
   font-family: var(--font-space);
   font-weight: 700;
-  font-size: 12px;
+  font-size: 1.2rem;
   color: var(--3D5);
   background-color: var(--D2D);
   display: flex;
   justify-content: center;
   align-items: center;
   border-radius: 50px;
-  height: 22px;
+  height: 2.2rem;
   width: fit-content;
-  padding-left: 10px;
-  padding-right: 10px;
+  padding-left: 1rem;
+  padding-right: 1rem;
 }
 
 .table-content-pills {
   display: flex;
   justify-content: start;
   align-items: start;
-  gap: 6px;
+  gap: 0.6rem;
   flex-wrap: wrap;
 }
 
@@ -332,24 +332,24 @@ td > div {
 .table-content-pills a {
   font-family: var(--font-space);
   font-weight: 600;
-  font-size: 12px;
+  font-size: 1.2rem;
   color: var(--2C3);
 }
 
 .table-content-pills.movie-actions button,
 .btn-edit {
-  font-size: 13px;
-  height: 30px;
-  padding: 8px 14px;
+  font-size: 1.3rem;
+  height: 3rem;
+  padding: 0.8rem 1.4rem;
   border: 1px solid rgba(44, 54, 57, 0.18);
   background-color: var(--C9C);
   box-shadow: 0 2px 6px 0 rgba(32, 40, 42, 0.18);
 }
 
 .btn-delete {
-  font-size: 13px;
-  height: 30px;
-  padding: 8px 14px;
+  font-size: 1.3rem;
+  height: 3rem;
+  padding: 0.8rem 1.4rem;
   box-shadow: 0 2px 6px 0 rgba(32, 40, 42, 0.18);
   border: 1px solid black;
   background-color: var(--8A4);
@@ -370,12 +370,12 @@ td > div {
 }
 
 .showtime-status {
-  min-height: 22px;
+  min-height: 2.2rem;
   font-family: var(--font-space);
   font-weight: 700;
-  font-size: 12px;
+  font-size: 1.2rem;
   color: var(--4E5);
-  padding: 4px 10px;
+  padding: 0.4rem 1rem;
   border-radius: 50px;
   width: max-content;
 }
@@ -458,7 +458,7 @@ td > div {
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 12px;
+  gap: 1.2rem;
 }
 
 .form-checkbox > input[type="checkbox"] {
@@ -473,23 +473,23 @@ td > div {
 .poster-preview-box {
   background-color: var(--C9C);
   border-radius: 14px;
-  padding: 12px;
+  padding: 1.2rem;
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 14px;
+  gap: 1.4rem;
 }
 
 .category-preview {
-  padding: 6px 8px;
+  padding: 0.6rem 0.8rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 6px;
+  gap: 0.6rem;
 
   font-family: var(--font-space);
   font-weight: 600;
-  font-size: 14px;
+  font-size: 1.4rem;
 
   background-color: #d9c8b5;
   border: 1px solid #2c363929;
@@ -499,7 +499,7 @@ td > div {
 .poster-icon-box {
   background-color: var(--E9E);
   border-radius: 14px;
-  padding: 10px;
+  padding: 1rem;
 }
 
 .poster-gradient-box > button {
@@ -507,14 +507,14 @@ td > div {
 }
 
 .poster-icon {
-  width: 38px;
+  width: 3.8rem;
   aspect-ratio: 1/1;
   border-radius: 10px;
 }
 
 .poster-preview-box > img {
   border-radius: 12px;
-  height: 102px;
+  height: 10.2rem;
   object-fit: contain;
 }
 
@@ -528,7 +528,7 @@ form.form-schedule-filter > div {
 }
 
 form.form-schedule-filter {
-  margin-bottom: 16px;
+  margin-bottom: 1.6rem;
 }
 
 form.form-schedule-filter > div:has(> button) {
@@ -537,29 +537,29 @@ form.form-schedule-filter > div:has(> button) {
 
 form.form-schedule-filter select,
 form.form-schedule-filter input {
-  height: 38px;
+  height: 3.8rem;
   line-height: 1.4;
-  font-size: 13px;
-  padding: 8px 12px;
+  font-size: 1.3rem;
+  padding: 0.8rem 1.2rem;
 }
 
 form.form-schedule-filter button {
   margin: 0;
   padding: 0;
-  height: 30px;
-  width: 80px;
+  height: 3rem;
+  width: 8rem;
   border-radius: 50px;
   border: 1px solid var(--2C3x24);
 
   font-family: var(--font-space);
   font-weight: 600;
-  font-size: 13px;
+  font-size: 1.3rem;
   color: var(--2C3);
   background-color: transparent;
 }
 
 .table-user-profile-image {
-  width: 34px;
+  width: 3.4rem;
 }
 
 .overlay-container {
@@ -585,18 +585,18 @@ form.form-schedule-filter button {
 
 .add-movie-actions > button {
   box-shadow: 0px 2px 6px 0px #20282a2e;
-  padding: 10px 20px;
+  padding: 1rem 2rem;
 }
 
 .exit-popup {
-  width: 36px;
+  width: 3.6rem;
   aspect-ratio: 1/1;
 }
 
 .relative {
   position: relative;
-  padding-bottom: 24px;
-  margin-bottom: 24px;
+  padding-bottom: 2.4rem;
+  margin-bottom: 2.4rem;
   border-bottom: 1px solid #2c363929;
 
   display: flex;
@@ -619,14 +619,14 @@ form.form-schedule-filter button {
   }
 
   .table-content-pills.movie-actions button {
-    font-size: 12px;
+    font-size: 1.2rem;
     height: fit-content;
-    padding: 4px 8px;
+    padding: 0.4rem 0.8rem;
   }
 
   .admin-dashboard {
     grid-template-columns: 1fr 2fr;
-    gap: 20px;
+    gap: 2rem;
   }
 }
 

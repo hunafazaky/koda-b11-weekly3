@@ -4,71 +4,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="/css/index.css">
-  <link rel="stylesheet" href="/css/admin.css">
   <title>CinePop</title>
+
+  <link rel="stylesheet" href="/style/reset.css">
+  <link rel="stylesheet" href="/style/variables.css">
+  <link rel="stylesheet" href="/style/icons.css">
+  <link rel="stylesheet" href="/style/main.css">
+  <link rel="stylesheet" href="/style/components.css">
+  <link rel="stylesheet" href="/style/admin.css">
+
+  <!-- <link rel="stylesheet" href="/css/index.css"> -->
+  <script type="module" src="/script/main.js"></script>
 </head>
 
 <body>
-  <nav>
-    <a href="/index.html" class="brand-logo">
-      <img src="/assets/icons/logo-header.svg" alt="logo">
-      <span>CinePop</span>
-    </a>
-    <div class="nav-menu">
-      <a href="/index.html" class="btn-40 text-c1c">
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path
-            d="M2.63317 1.25977H12.4864C13.2449 1.25977 13.8598 1.87466 13.8598 2.63317V12.4864C13.8598 13.2449 13.2449 13.8598 12.4864 13.8598H2.63317C1.87466 13.8598 1.25977 13.2449 1.25977 12.4864V2.63317C1.25977 1.87466 1.87466 1.25977 2.63317 1.25977Z"
-            stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-          <path d="M4.41003 1.25977V13.8598" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
-            stroke="#C1C4BC" />
-          <path d="M10.71 1.25977V13.8598" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
-            stroke="#C1C4BC" />
-          <path d="M1.26001 7.56006H13.86" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
-            stroke="#C1C4BC" />
-          <path d="M1.26001 4.41016H4.40943" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
-            stroke="#C1C4BC" />
-          <path d="M1.26001 10.71H4.40943" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
-            stroke="#C1C4BC" />
-          <path d="M10.71 10.71H13.8594" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
-            stroke="#C1C4BC" />
-          <path d="M10.71 4.41016H13.8594" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
-            stroke="#C1C4BC" />
-        </svg>
-        Now Showing</a>
-      <a href="/pages/movies/browse.html" class="btn-40 text-c1c">
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path
-            d="M11.97 6.93014C11.97 9.71365 9.71353 11.9701 6.93001 11.9701C4.1465 11.9701 1.89001 9.71365 1.89001 6.93014C1.89001 4.14662 4.1465 1.89014 6.93001 1.89014C9.71353 1.89014 11.97 4.14662 11.97 6.93014Z"
-            stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-          <path d="M13.2295 13.2293L10.4895 10.4893" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
-            stroke="#C1C4BC" />
-        </svg>
-        Search movies</a>
-      <a href="/pages/users/tickets.html" class="btn-40 bg-a27x">
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path
-            d="M3.15014 1.88965H11.9701C12.666 1.88965 13.2301 2.45377 13.2301 3.14965V11.9696C13.2301 12.6655 12.666 13.2296 11.9701 13.2296H3.15014C2.45426 13.2296 1.89014 12.6655 1.89014 11.9696V3.14965C1.89014 2.45377 2.45426 1.88965 3.15014 1.88965Z"
-            stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke="#D9C8B5" />
-          <path d="M1.89014 5.66992H13.2301" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
-            stroke="#D9C8B5" />
-          <path d="M5.66992 13.2299V5.66992" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"
-            stroke="#D9C8B5" />
-        </svg>
-        Admin panel</a>
-      <a href="/pages/users/profile-nav-popup.html" class="btn-user">
-        <div class="text-2c3">A</div>
-        <div>
-          <span class="text-dcd">Administrator</span>
-          <span class="text-d9c">ADMIN</span>
-        </div>
-        <div class="text-c1c">
-          <img src="/assets/icons/point-down.svg" alt="icon">
-        </div>
-      </a>
-    </div>
-  </nav>
   <main>
     <section class="admin-dashboard">
       <div class="admin-navigation">
@@ -78,169 +27,63 @@
         </div>
         <ul class="admin-navigation-menu">
           <li class="bg-a27">
-            <a href="/pages/admin/dashboard.html" class="text-202">
-              <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M3.07942 1.84766H11.7018C12.3821 1.84766 12.9336 2.39914 12.9336 3.07942V11.7018C12.9336 12.3821 12.3821 12.9336 11.7018 12.9336H3.07942C2.39914 12.9336 1.84766 12.3821 1.84766 11.7018V3.07942C1.84766 2.39914 2.39914 1.84766 3.07942 1.84766Z"
-                  stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#20282A" />
-                <path d="M1.84766 5.54297H12.9336" stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
-                  stroke="#20282A" />
-                <path d="M5.54248 12.9336V5.54297" stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
-                  stroke="#20282A" />
-              </svg>
-              Dashboard</a>
+            <a href="/pages/admin/dashboard.html" class="text-202 text-with-icon">
+              <span class="icon icon-layout"></span>
+              Dashboard
+            </a>
           </li>
           <li>
-            <a href="/pages/admin/movies.html">
-              <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <g clip-path="url(#clip0_12_6104)">
-                  <path
-                    d="M2.57445 1.23145H12.2061C12.9475 1.23145 13.5486 1.83251 13.5486 2.57396V12.2056C13.5486 12.947 12.9475 13.5481 12.2061 13.5481H2.57445C1.833 13.5481 1.23193 12.947 1.23193 12.2056V2.57396C1.23193 1.83251 1.833 1.23145 2.57445 1.23145Z"
-                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-                  <path d="M4.31104 1.23145V13.5481" stroke-width="1.23167" stroke-linecap="round"
-                    stroke-linejoin="round" stroke="#C1C4BC" />
-                  <path d="M10.4692 1.23145V13.5481" stroke-width="1.23167" stroke-linecap="round"
-                    stroke-linejoin="round" stroke="#C1C4BC" />
-                  <path d="M1.23145 7.38965H13.5481" stroke-width="1.23167" stroke-linecap="round"
-                    stroke-linejoin="round" stroke="#C1C4BC" />
-                  <path d="M1.23145 4.31055H4.31086" stroke-width="1.23167" stroke-linecap="round"
-                    stroke-linejoin="round" stroke="#C1C4BC" />
-                  <path d="M1.23145 10.4688H4.31086" stroke-width="1.23167" stroke-linecap="round"
-                    stroke-linejoin="round" stroke="#C1C4BC" />
-                  <path d="M10.4692 10.4688H13.5487" stroke-width="1.23167" stroke-linecap="round"
-                    stroke-linejoin="round" stroke="#C1C4BC" />
-                  <path d="M10.4692 4.31055H13.5487" stroke-width="1.23167" stroke-linecap="round"
-                    stroke-linejoin="round" stroke="#C1C4BC" />
-                </g>
-                <defs>
-                  <clipPath id="clip0_12_6104">
-                    <rect width="14.78" height="14.78" fill="white" />
-                  </clipPath>
-                </defs>
-              </svg>
-              Movies</a>
+            <a href="/pages/admin/movies.html" class="text-with-icon">
+              <span class="icon icon-film"></span>
+              Movies
+            </a>
             <span>50</span>
           </li>
           <li>
-            <a href="/pages/admin/categories.html">
-              <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M1.84766 1.84766H6.15884V6.15884H1.84766V1.84766Z" stroke-width="1.23167"
-                  stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-                <path d="M8.62158 1.84766H12.9328V6.15884H8.62158V1.84766Z" stroke-width="1.23167"
-                  stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-                <path d="M8.62158 8.62207H12.9328V12.9333H8.62158V8.62207Z" stroke-width="1.23167"
-                  stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-                <path d="M1.84766 8.62207H6.15884V12.9333H1.84766V8.62207Z" stroke-width="1.23167"
-                  stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-              </svg>
-              Categories</a>
+            <a href="/pages/admin/categories.html" class="text-with-icon">
+              <span class="icon icon-grid"></span>
+              Categories
+            </a>
             <span>10</span>
           </li>
           <li>
-            <a href="/pages/admin/studios.html">
-              <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <g clip-path="url(#clip0_12_6126)">
-                  <path
-                    d="M2.46311 4.31055H12.3164C12.9967 4.31055 13.5481 4.86198 13.5481 5.54221V12.3164C13.5481 12.9966 12.9967 13.548 12.3164 13.548H2.46311C1.78288 13.548 1.23145 12.9966 1.23145 12.3164V5.54221C1.23145 4.86198 1.78288 4.31055 2.46311 4.31055Z"
-                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-                  <path d="M10.4699 1.23145L7.39045 4.31086L4.31104 1.23145" stroke-width="1.23167"
-                    stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-                </g>
-                <defs>
-                  <clipPath id="clip0_12_6126">
-                    <rect width="14.78" height="14.78" fill="white" />
-                  </clipPath>
-                </defs>
-              </svg>
-              Studios</a>
+            <a href="/pages/admin/studios.html" class="text-with-icon">
+              <span class="icon icon-tv"></span>
+              Studios
+            </a>
             <span>2</span>
           </li>
           <li>
-            <a href="/pages/admin/schedules.html">
-              <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M3.07942 2.46387H11.7018C12.3821 2.46387 12.9336 3.01535 12.9336 3.69563V12.318C12.9336 12.9983 12.3821 13.5498 11.7018 13.5498H3.07942C2.39914 13.5498 1.84766 12.9983 1.84766 12.318V3.69563C1.84766 3.01535 2.39914 2.46387 3.07942 2.46387Z"
-                  stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-                <path d="M9.85352 1.23145V3.69498" stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
-                  stroke="#C1C4BC" />
-                <path d="M4.92676 1.23145V3.69498" stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
-                  stroke="#C1C4BC" />
-                <path d="M1.84766 6.1582H12.9336" stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
-                  stroke="#C1C4BC" />
-              </svg>
-              Schedules</a>
+            <a href="/pages/admin/schedules.html" class="text-with-icon">
+              <span class="icon icon-calendar"></span>
+              Schedules
+            </a>
             <span>42</span>
           </li>
           <li>
-            <a href="/pages/admin/promos.html">
-              <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M11.7015 3.0791L3.0791 11.7015" stroke-width="1.23167" stroke-linecap="round"
-                  stroke-linejoin="round" stroke="#C1C4BC" />
-                <path
-                  d="M5.5428 4.00358C5.5428 4.85393 4.85344 5.54328 4.00309 5.54328C3.15273 5.54328 2.46338 4.85393 2.46338 4.00358C2.46338 3.15322 3.15273 2.46387 4.00309 2.46387C4.85344 2.46387 5.5428 3.15322 5.5428 4.00358Z"
-                  stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-                <path
-                  d="M12.3167 10.777C12.3167 11.6274 11.6274 12.3167 10.777 12.3167C9.92666 12.3167 9.2373 11.6274 9.2373 10.777C9.2373 9.92666 9.92666 9.2373 10.777 9.2373C11.6274 9.2373 12.3167 9.92666 12.3167 10.777Z"
-                  stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-              </svg>
-              Promos</a>
+            <a href="/pages/admin/promos.html" class="text-with-icon">
+              <span class="icon icon-percent"></span>
+              Promos
+            </a>
             <span>3</span>
           </li>
           <li>
-            <a href="/pages/admin/bookings.html">
-              <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M11.7015 3.0791L3.0791 11.7015" stroke-width="1.23167" stroke-linecap="round"
-                  stroke-linejoin="round" stroke="#C1C4BC" />
-                <path
-                  d="M5.5428 4.00358C5.5428 4.85393 4.85344 5.54328 4.00309 5.54328C3.15273 5.54328 2.46338 4.85393 2.46338 4.00358C2.46338 3.15322 3.15273 2.46387 4.00309 2.46387C4.85344 2.46387 5.5428 3.15322 5.5428 4.00358Z"
-                  stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-                <path
-                  d="M12.3167 10.777C12.3167 11.6274 11.6274 12.3167 10.777 12.3167C9.92666 12.3167 9.2373 11.6274 9.2373 10.777C9.2373 9.92666 9.92666 9.2373 10.777 9.2373C11.6274 9.2373 12.3167 9.92666 12.3167 10.777Z"
-                  stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-              </svg>
-              Bookings</a>
+            <a href="/pages/admin/bookings.html" class="text-with-icon">
+              <span class="icon icon-tag"></span>
+              Bookings
+            </a>
             <span>4</span>
           </li>
           <li>
-            <a href="/pages/admin/users.html">
-              <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <g clip-path="url(#clip0_12_6157)">
-                  <path
-                    d="M10.4699 12.9326V11.7008C10.4699 11.0475 10.2103 10.4209 9.7483 9.95886C9.2863 9.49686 8.65969 9.2373 8.00632 9.2373H3.07926C2.42589 9.2373 1.79928 9.49686 1.33727 9.95886C0.875273 10.4209 0.615723 11.0475 0.615723 11.7008V12.9326"
-                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-                  <path
-                    d="M8.00617 4.31119C8.00617 5.67176 6.90321 6.77472 5.54263 6.77472C4.18206 6.77472 3.0791 5.67176 3.0791 4.31119C3.0791 2.95062 4.18206 1.84766 5.54263 1.84766C6.90321 1.84766 8.00617 2.95062 8.00617 4.31119Z"
-                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-                  <path
-                    d="M14.1645 12.9326V11.7009C14.1641 11.155 13.9825 10.6248 13.648 10.1934C13.3136 9.76196 12.8454 9.45384 12.3169 9.31738"
-                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-                  <path
-                    d="M9.85352 1.92773C10.3834 2.06341 10.8531 2.3716 11.1885 2.80371C11.5239 3.23582 11.706 3.76727 11.706 4.31428C11.706 4.86129 11.5239 5.39274 11.1885 5.82485C10.8531 6.25696 10.3834 6.56515 9.85352 6.70083"
-                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-                </g>
-                <defs>
-                  <clipPath id="clip0_12_6157">
-                    <rect width="14.78" height="14.78" fill="white" />
-                  </clipPath>
-                </defs>
-              </svg>
-              Users</a>
+            <a href="/pages/admin/users.html" class="text-with-icon">
+              <span class="icon icon-users"></span>
+              Users
+            </a>
             <span>2</span>
           </li>
         </ul>
-        <p class="admin-navigation-footer size-12 text-9da">
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <g clip-path="url(#clip0_12_6166)">
-              <path
-                d="M5.91981 10.853C5.91981 10.853 9.86648 8.87966 9.86648 5.91966V2.46633L5.91981 0.986328L1.97314 2.46633V5.91966C1.97314 8.87966 5.91981 10.853 5.91981 10.853Z"
-                stroke-width="0.986667" stroke-linecap="round" stroke-linejoin="round" stroke="#D9C8B5" />
-            </g>
-            <defs>
-              <clipPath id="clip0_12_6166">
-                <rect width="11.84" height="11.84" fill="white" />
-              </clipPath>
-            </defs>
-          </svg>
+        <p class="admin-navigation-footer size-12 text-9da text-with-icon">
+          <span class="icon icon-shield"></span>
           Signed in as admin
         </p>
       </div>
@@ -252,67 +95,21 @@
             </p>
           </div>
           <div>
-            <a href="" class="btn-40 p-12-20 font-space fw-600 text-dcd bg-blur">
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <g clip-path="url(#clip0_12_6173)">
-                  <path
-                    d="M2.39824 1.14746H11.3717C12.0625 1.14746 12.6225 1.70745 12.6225 2.39824V11.3717C12.6225 12.0625 12.0625 12.6225 11.3717 12.6225H2.39824C1.70745 12.6225 1.14746 12.0625 1.14746 11.3717V2.39824C1.14746 1.70745 1.70745 1.14746 2.39824 1.14746Z"
-                    stroke-width="1.1475" stroke-linecap="round" stroke-linejoin="round" stroke="#DCD7C9" />
-                  <path d="M4.01611 1.14746V12.6225" stroke-width="1.1475" stroke-linecap="round"
-                    stroke-linejoin="round" stroke="#DCD7C9" />
-                  <path d="M9.75391 1.14746V12.6225" stroke-width="1.1475" stroke-linecap="round"
-                    stroke-linejoin="round" stroke="#DCD7C9" />
-                  <path d="M1.14746 6.88477H12.6225" stroke-width="1.1475" stroke-linecap="round"
-                    stroke-linejoin="round" stroke="#DCD7C9" />
-                  <path d="M1.14746 4.0166H4.01692" stroke-width="1.1475" stroke-linecap="round" stroke-linejoin="round"
-                    stroke="#DCD7C9" />
-                  <path d="M1.14746 9.75391H4.01692" stroke-width="1.1475" stroke-linecap="round"
-                    stroke-linejoin="round" stroke="#DCD7C9" />
-                  <path d="M9.75391 9.75391H12.6234" stroke-width="1.1475" stroke-linecap="round"
-                    stroke-linejoin="round" stroke="#DCD7C9" />
-                  <path d="M9.75391 4.0166H12.6234" stroke-width="1.1475" stroke-linecap="round" stroke-linejoin="round"
-                    stroke="#DCD7C9" />
-                </g>
-                <defs>
-                  <clipPath id="clip0_12_6173">
-                    <rect width="13.77" height="13.77" fill="white" />
-                  </clipPath>
-                </defs>
-              </svg>
-              Movies</a>
-            <a href="" class="btn-40 p-12-20 font-space fw-600 text-202 bg-a27">
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.86869 2.29492H10.9012C11.5349 2.29492 12.0487 2.80868 12.0487 3.44242V11.4749C12.0487 12.1087 11.5349 12.6224 10.9012 12.6224H2.86869C2.23494 12.6224 1.72119 12.1087 1.72119 11.4749V3.44242C1.72119 2.80868 2.23494 2.29492 2.86869 2.29492Z"
-                  stroke-width="1.1475" stroke-linecap="round" stroke-linejoin="round" stroke="#20282A" />
-                <path d="M9.18018 1.14746V3.44303" stroke-width="1.1475" stroke-linecap="round" stroke-linejoin="round"
-                  stroke="#20282A" />
-                <path d="M4.58984 1.14746V3.44303" stroke-width="1.1475" stroke-linecap="round" stroke-linejoin="round"
-                  stroke="#20282A" />
-                <path d="M1.72119 5.7373H12.0487" stroke-width="1.1475" stroke-linecap="round" stroke-linejoin="round"
-                  stroke="#20282A" />
-              </svg>
-              Manage schedules</a>
+            <a href="" class="btn p-12-20 font-space fw-600 text-dcd bg-blur text-with-icon">
+              <span class="icon icon-film"></span>
+              Movies
+            </a>
+            <a href="" class="btn p-12-20 font-space fw-600 text-202 bg-a27 text-with-icon">
+              <span class="icon icon-calendar"></span>
+              Manage schedules
+            </a>
           </div>
         </div>
         <div class="pinned-content">
           <div>
-            <div class="card bg-dcd">
-              <div class="pin-icon bg-d2d">
-                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <g clip-path="url(#clip0_12_6192)">
-                    <path d="M9.6001 0.799805V18.3998" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
-                      stroke="#3D5646" />
-                    <path
-                      d="M13.5998 4H7.5998C6.8572 4 6.14501 4.295 5.61991 4.8201C5.0948 5.3452 4.7998 6.05739 4.7998 6.8C4.7998 7.54261 5.0948 8.2548 5.61991 8.7799C6.14501 9.305 6.8572 9.6 7.5998 9.6H11.5998C12.3424 9.6 13.0546 9.895 13.5797 10.4201C14.1048 10.9452 14.3998 11.6574 14.3998 12.4C14.3998 13.1426 14.1048 13.8548 13.5797 14.3799C13.0546 14.905 12.3424 15.2 11.5998 15.2H4.7998"
-                      stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="#3D5646" />
-                  </g>
-                  <defs>
-                    <clipPath id="clip0_12_6192">
-                      <rect width="19.2" height="19.2" fill="white" />
-                    </clipPath>
-                  </defs>
-                </svg>
+            <div class="card card-solid card-2 bg-dcd">
+              <div class="box-42 mb-10 d-flex flex-full-center bg-d2d">
+                <span class="icon icon-dollar-sign icon-mono text-3d5"></span>
               </div>
               <p class="display-count">
                 Rp 362.000
@@ -320,75 +117,25 @@
               <p class="caption-count">Confirmed revenue</p>
               <p class="comment-count">4 confirmed bookings</p>
             </div>
-            <div class="card bg-dcd">
-              <div class="pin-icon bg-3f4">
-                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <g clip-path="url(#clip0_12_6203)">
-                    <path
-                      d="M16.4721 10.7276L10.7361 16.4636C10.5875 16.6124 10.411 16.7304 10.2168 16.8109C10.0226 16.8914 9.81436 16.9329 9.6041 16.9329C9.39383 16.9329 9.18563 16.8914 8.99139 16.8109C8.79716 16.7304 8.62069 16.6124 8.4721 16.4636L1.6001 9.59961V1.59961H9.6001L16.4721 8.47161C16.7701 8.77139 16.9374 9.17691 16.9374 9.59961C16.9374 10.0223 16.7701 10.4278 16.4721 10.7276Z"
-                      stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="#DCD7C9" />
-                    <path d="M5.6001 5.59961H5.6081" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
-                      stroke="#DCD7C9" />
-                  </g>
-                  <defs>
-                    <clipPath id="clip0_12_6203">
-                      <rect width="19.2" height="19.2" fill="white" />
-                    </clipPath>
-                  </defs>
-                </svg>
+            <div class="card card-solid card-2 bg-dcd">
+              <div class="box-42 mb-10 d-flex flex-full-center bg-3f4">
+                <span class="icon icon-tag icon-mono text-dcd"></span>
               </div>
               <p class="display-count">9</p>
               <p class="caption-count">Tickets sold</p>
               <p class="comment-count">Across 3 movies</p>
             </div>
-            <div class="card bg-dcd">
-              <div class="pin-icon bg-d9c">
-                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <g clip-path="url(#clip0_12_6214)">
-                    <path
-                      d="M3.9999 3.2002H15.1999C16.0836 3.2002 16.7999 3.91654 16.7999 4.8002V16.0002C16.7999 16.8839 16.0836 17.6002 15.1999 17.6002H3.9999C3.11625 17.6002 2.3999 16.8839 2.3999 16.0002V4.8002C2.3999 3.91654 3.11625 3.2002 3.9999 3.2002Z"
-                      stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="#2C3639" />
-                    <path d="M12.7998 1.59961V4.79883" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
-                      stroke="#2C3639" />
-                    <path d="M6.3999 1.59961V4.79883" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
-                      stroke="#2C3639" />
-                    <path d="M2.3999 8H16.7999" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
-                      stroke="#2C3639" />
-                  </g>
-                  <defs>
-                    <clipPath id="clip0_12_6214">
-                      <rect width="19.2" height="19.2" fill="white" />
-                    </clipPath>
-                  </defs>
-                </svg>
+            <div class="card card-solid card-2 bg-dcd">
+              <div class="box-42 mb-10 d-flex flex-full-center bg-d9c">
+                <span class="icon icon-calendar icon-mono text-2c3"></span>
               </div>
               <p class="display-count">38</p>
               <p class="caption-count">Upcoming showtimes</p>
               <p class="comment-count">3 left today</p>
             </div>
-            <div class="card bg-dcd">
-              <div class="pin-icon bg-c9c">
-                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <g clip-path="url(#clip0_12_6227)">
-                    <path
-                      d="M13.5998 16.8V15.2C13.5998 14.3513 13.2627 13.5374 12.6625 12.9373C12.0624 12.3371 11.2485 12 10.3998 12H3.9998C3.15111 12 2.33718 12.3371 1.73706 12.9373C1.13695 13.5374 0.799805 14.3513 0.799805 15.2V16.8"
-                      stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="#2C3639" />
-                    <path
-                      d="M10.4 5.60039C10.4 7.3677 8.96731 8.80039 7.2 8.80039C5.43269 8.80039 4 7.3677 4 5.60039C4 3.83308 5.43269 2.40039 7.2 2.40039C8.96731 2.40039 10.4 3.83308 10.4 5.60039Z"
-                      stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="#2C3639" />
-                    <path
-                      d="M18.4 16.7995V15.1995C18.3995 14.4905 18.1635 13.8017 17.7291 13.2414C17.2947 12.681 16.6865 12.2808 16 12.1035"
-                      stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="#2C3639" />
-                    <path
-                      d="M12.7998 2.50391C13.4881 2.68015 14.0982 3.08047 14.5339 3.64175C14.9696 4.20304 15.2061 4.89337 15.2061 5.60391C15.2061 6.31444 14.9696 7.00477 14.5339 7.56606C14.0982 8.12734 13.4881 8.52767 12.7998 8.70391"
-                      stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="#2C3639" />
-                  </g>
-                  <defs>
-                    <clipPath id="clip0_12_6227">
-                      <rect width="19.2" height="19.2" fill="white" />
-                    </clipPath>
-                  </defs>
-                </svg>
+            <div class="card card-solid card-2 bg-dcd">
+              <div class="box-42 mb-10 d-flex flex-full-center bg-c9c">
+                <span class="icon icon-users icon-mono text-2c3"></span>
               </div>
               <p class="display-count">1</p>
               <p class="caption-count">Registered customers</p>
@@ -396,7 +143,7 @@
             </div>
           </div>
           <div>
-            <div class="upcoming-showtimes card bg-dcd">
+            <div class="upcoming-showtimes card card-solid card-2 bg-dcd">
               <h2 class="section-title">Upcoming showtimes</h2>
               <p class="section-caption flex-between">
                 The next screenings on the calendar
@@ -458,7 +205,7 @@
                 </table>
               </div>
             </div>
-            <div class="top-movies card bg-dcd">
+            <div class="top-movies card card-solid card-2 bg-dcd">
               <h2 class="section-title">Top movies</h2>
               <p class="section-caption">Best sellers by tickets sold</p>
               <div class="top-movies-list">
@@ -499,7 +246,7 @@
             </div>
           </div>
           <div>
-            <div class="card bg-dcd">
+            <div class="card card-solid card-2 bg-dcd">
               <h2 class="section-title">Recent bookings</h2>
               <p class="section-caption flex-between">
                 Latest ticket purchases across all customers
@@ -531,8 +278,8 @@
                       </td>
                       <td class="bookings-total-price">Rp 72.000</td>
                       <td>
-                        <p class="bookings-confirmed">
-                          <img src="/assets/svg/circle-check-green-11.svg" alt="svg-icon">
+                        <p class="bookings-confirmed text-with-icon">
+                          <span class="icon icon-check-circle"></span>
                           Confirmed
                         </p>
                       </td>
@@ -550,8 +297,8 @@
                       </td>
                       <td class="bookings-total-price">Rp 80.000</td>
                       <td>
-                        <p class="bookings-confirmed">
-                          <img src="/assets/svg/circle-check-green-11.svg" alt="svg-icon">
+                        <p class="bookings-confirmed text-with-icon">
+                          <span class="icon icon-check-circle"></span>
                           Confirmed
                         </p>
                       </td>
@@ -565,35 +312,6 @@
       </div>
     </section>
   </main>
-  <footer>
-    <div class="info">
-      <div>
-        <a href="/index.html" class="brand-logo">
-          <img src="/assets/icons/logo-header.svg" alt="logo">
-          <span>CinePop</span>
-        </a>
-        <p>Pick tonight's movie, choose your seat, and walk in <br>
-          with a ticket already in your pocket.</p>
-      </div>
-      <div>
-        <div class="footer-menu">
-          <h4>EXPLORE</h4>
-          <a href="">Now Showing</a>
-          <a href="">Browse all movies</a>
-          <a href="">Log In</a>
-          <a href="">Sign Up</a>
-        </div>
-        <div class="footer-menu">
-          <h4>BOX OFFICE</h4>
-          <a href="">Admin Panel</a>
-          <a href="">Schedules</a>
-        </div>
-      </div>
-    </div>
-    <span class="copyright">
-      @ 2026 CinePop.
-    </span>
-  </footer>
 </body>
 
 </html>
