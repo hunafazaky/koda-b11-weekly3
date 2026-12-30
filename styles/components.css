@@ -407,6 +407,36 @@
   align-items: center;
 }
 
+.btn-50 {
+  cursor: pointer;
+  height: 50px;
+  line-height: 25px;
+  padding: 14px 23px;
+  border: none;
+  border-radius: 40px;
+  background-color: transparent;
+  color: var(--202);
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.btn-40 {
+  cursor: pointer;
+  height: 40px;
+  line-height: 20px;
+  padding: 11px 12px;
+  border: none;
+  border-radius: 40px;
+  background-color: transparent;
+  color: var(--D9C);
+  font-weight: 600;
+  font-size: 14px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
 .btn-24 {
   cursor: pointer;
   height: 24px;
@@ -418,6 +448,11 @@
   color: var(--2C3x);
   font-weight: 600;
   font-size: 12px;
+}
+
+.bg-transparent-1 {
+  background-color: rgba(220, 215, 201, 0.08);
+  border-radius: 1px solid rgba(220, 215, 201, 0.28);
 }
 
 .profile-popup > a {
@@ -439,31 +474,4 @@
   border-radius: 14px;
   border: 1px solid rgba(220, 215, 201, 0.16);
   box-shadow: 0 8px 20px 0 rgba(32, 40, 42, 0.22);
-}
-
-@media (width < 1024px) {
-  .user-profile-main {
-    grid-template-columns: 1fr 2fr;
-    gap: 20px;
-  }
-
-  .profile-popup > a {
-    padding: 10px;
-    border-radius: 10px;
-  }
-
-  .profile-popup {
-    right: 20px;
-  }
-}
-
-@media (width < 768px) {
-  .user-profile-main {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-
-  .profile-popup {
-    top: 140px;
-  }
 }

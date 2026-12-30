@@ -11,7 +11,7 @@ const menus = [
   {
     icon: "search",
     name: "Search movies",
-    path: "/pages/guest/browse.html",
+    path: "/pages/movies/browse.html",
     auth: "all"
   },
   {

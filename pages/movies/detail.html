@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinePop</title>
+  <!-- <link rel="stylesheet" href="/styles/legacy/index.css"> -->
+
+  <link rel="stylesheet" href="/styles/reset.css">
+  <link rel="stylesheet" href="/styles/variables.css">
+  <link rel="stylesheet" href="/styles/icons.css">
+  <link rel="stylesheet" href="/styles/main.css">
+  <link rel="stylesheet" href="/styles/components.css">
+  <link rel="stylesheet" href="/styles/pages/movies-detail.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"
+    integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.23.0/dist/axios.min.js"
+    integrity="sha256-IV6ommkn2CjegjNMpmGt5FqnuV6uZA9M9Y14JJKwv4k=" crossorigin="anonymous"></script>
+  <script type="module" src="/scripts/main.js"></script>
+  <script type="module" src="/scripts/pages/movies-detail.js"></script>
+</head>
+
+<body>
+  <header class="header-detail">
+    <div>
+      <div class="movie-poster">
+        <span class="float-rating" id="movie-rating">PG-13</span>
+        <img id="movie-poster" src="" alt="movie-poster">
+      </div>
+      <article>
+        <span>Now Showing</span>
+        <div id="movie-genre-container">
+          <template id="movie-genre">
+            <button class="btn-24 text-dcd" style="background-color: rgba(220, 215, 201, 0.12);">Sci-Fi</button>
+          </template>
+        </div>
+        <h1 id="movie-title">-</h1>
+        <div class="info">
+          <span id="movie-rating-info">-</span>
+          <span id="movie-duration">-</span>
+          <span>-</span>
+          <span>-</span>
+        </div>
+        <p id="movie-synopsis">No data</p>
+        <div class="action">
+          <a href="/pages/users/seat-selection.html" class="btn-50 bg-a27 text-202">Pick a showtime</a>
+          <button class="btn-50 bg-transparent-1 text-dcd ">All movies</button>
+        </div>
+      </article>
+    </div>
+  </header>
+  <main>
+    <section class="d-flex-col gap-22">
+      <div>
+        <h2 class="font-baloo fw-700 size-38 line-44 text-dcd">Showtimes</h2>
+        <p class="font-space size-15 line-24 text-c1c">Upcoming screenings for this film.</p>
+      </div>
+      <div class="card-box-light">
+        <div class="no-showtime">
+          <img class="icon-circle" src="/assets/icons/calendar.svg" alt="callendar-icon">
+          <h3>No upcoming showtimes</h3>
+          <p>This movie has no scheduled screenings right now. <br>
+            Check back soon or explore another film.</p>
+          <button class="btn-40 bg-a27 text-202">Browse movies</button>
+        </div>
+      </div>
+    </section>
+    <section class="d-flex-col gap-22">
+      <div>
+        <h2 class="font-baloo fw-700 size-38 line-44 text-dcd">More on the marquee</h2>
+        <p class="font-space size-15 line-24 text-c1c">Other films playing at the palace.</p>
+      </div>
+      <div class="movie-cards-compact">
+        <section>
+          <div class="gradient-purple">
+            <img src="/assets/images/avengers-doomsday.jpg" alt="movie-poster-small">
+          </div>
+          <div>
+            <h3>Avengers: Doomsday</h3>
+            <span>2h 32m · PG-13 · From Rp 40.000</span>
+            <span>View film</span>
+          </div>
+        </section>
+        <section>
+          <div class="gradient-blue">
+            <img src="/assets/images/avengers-infinity-war.jpg" alt="movie-poster-small">
+          </div>
+          <div>
+            <h3>Avengers: Infinity War</h3>
+            <span>2h 29m · PG-13 · From Rp 55.000</span>
+            <span>View film</span>
+          </div>
+        </section>
+        <section>
+          <div class="gradient-yellow">
+            <img src="/assets/images/the-avengers.jpg" alt="movie-poster-small">
+          </div>
+          <div>
+            <h3>The Avengers</h3>
+            <span>2h 23m · PG-13 · From Rp 50.000</span>
+            <span>View film</span>
+          </div>
+        </section>
+        <section>
+          <div class="gradient-ff8-ff4">
+            <img src="/assets/images/fantastic-4-first-steps.jpg" alt="movie-poster-small">
+          </div>
+          <div>
+            <h3>The Fantastic 4: First
+              Steps</h3>
+            <span>1h 55m · PG-13 · From Rp 50.000</span>
+            <span>View film</span>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>
