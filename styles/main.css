@@ -334,7 +334,7 @@ footer {
   flex-direction: row;
   justify-content: center;
   align-items: center;
-  max-width: fit-content;
+  /* max-width: fit-content; */
   border-radius: 999px;
   font-family: var(--font-space);
   font-weight: 600;

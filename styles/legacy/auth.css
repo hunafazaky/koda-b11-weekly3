@@ -46,8 +46,7 @@
   background-color: rgba(220, 215, 201, 0.08);
   border: 1px solid rgba(220, 215, 201, 0.16);
   border-radius: 10px;
-  padding-top: 2px;
-  padding-left: 2px;
+  padding: 0.8rem;
 }
 
 .auth-container img[alt="movie-ticket"] {

@@ -730,7 +730,7 @@ img[alt="show-password-icon"] {
   box-shadow: 0px 2px 6px 0px color-mix(in srgb, var(--202) 18%, transparent);
 }
 
-.btn.btn-1 {
+/* .btn.btn-1 {
   font-size: 16px;
 
   padding: 18px 30px;
@@ -738,7 +738,7 @@ img[alt="show-password-icon"] {
   color: var(--202);
   border: 1px solid black;
   box-shadow: 0px 2px 6px 0px color-mix(in srgb, var(--202) 18%, transparent);
-}
+} */
 
 /*  */
 
@@ -883,7 +883,8 @@ main {
   background-color: var(--2C3);
 }
 
-.d-flex flex-full-center,
+.d-flex,
+.flex-full-center,
 .btn,
 .badge {
   display: flex;
@@ -899,7 +900,7 @@ main {
 }
 
 .fit-width,
-.btn,
+/* .btn, */
 .badge {
   max-width: fit-content;
 }

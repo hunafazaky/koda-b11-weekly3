@@ -4,9 +4,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinePop</title>
+
   <link rel="stylesheet" href="/styles/legacy/index.css">
   <link rel="stylesheet" href="/styles/legacy/auth.css">
-  <title>CinePop</title>
+
+  <link rel="stylesheet" href="/styles/reset.css">
+  <link rel="stylesheet" href="/styles/variables.css">
+  <link rel="stylesheet" href="/styles/icons.css">
+  <link rel="stylesheet" href="/styles/main.css">
+  <link rel="stylesheet" href="/styles/components.css">
+  <script type="module" src="/scripts/components/footer.js"></script>
 </head>
 
 <body>
@@ -23,8 +31,10 @@
     <section class="auth-container">
       <div class="card bg-green-light">
         <div class="welcome-btn font-space fw-600 size-12 text-d9c uppercase btn-28 bg-blur-2">
-          <img src="/assets/icons/film.svg" alt="film-icon">
-          <p>Welcome back</p>
+          <p class="text-with-icon">
+            <span class="icon icon-film"></span>
+            Welcome back
+          </p>
         </div>
         <p class="font-baloo fw-700 size-38 text-dcd">Your seat is still warm.</p>
         <p class="font-space size-14 text-c1c">Log in to grab tickets, pick your favorite spot, and keep every show
@@ -34,19 +44,19 @@
         <div class="login-promise">
           <div>
             <div class="icon-box">
-              <img src="/assets/icons/circle-check-login.svg" alt="circle-check-icon">
+              <span class="icon icon-check-circle icon-mono text-d9c"></span>
             </div>
             <div class="font-space fw-500 size-14 text-c1c">Pick seats from a live seat map</div>
           </div>
           <div>
             <div class="icon-box">
-              <img src="/assets/icons/percent-login.svg" alt="percent-icon">
+              <span class="icon icon-percent icon-mono text-d9c"></span>
             </div>
             <div class="font-space fw-500 size-14 text-c1c">Apply promo codes at checkout</div>
           </div>
           <div>
             <div class="icon-box">
-              <img src="/assets/icons/tag-login.svg" alt="tag-icon">
+              <span class="icon icon-tag icon-mono text-d9c"></span>
             </div>
             <div class="font-space fw-500 size-14 text-c1c">Keep digital tickets handy</div>
           </div>
@@ -66,7 +76,7 @@
             <input type="password" name="password" id="password" placeholder="Your password">
           </div>
           <div>
-            <button class="btn btn-login font-space fw-600 size-16" type="submit">Log in</button>
+            <button class="btn btn-1 py-12 bg-a27 font-space fw-600 size-16" type="submit">Log in</button>
           </div>
         </form>
         <p class="font-space size-14 text-mute text-center">
@@ -76,35 +86,6 @@
       </div>
     </section>
   </main>
-  <footer>
-    <div class="info">
-      <div>
-        <a href="/index.html" class="brand-logo">
-          <img src="/assets/icons/logo-header.svg" alt="logo">
-          <span>CinePop</span>
-        </a>
-        <p>Pick tonight's movie, choose your seat, and walk in <br>
-          with a ticket already in your pocket.</p>
-      </div>
-      <div>
-        <div class="footer-menu">
-          <h4>EXPLORE</h4>
-          <a href="">Now Showing</a>
-          <a href="">Browse all movies</a>
-          <a href="">Log In</a>
-          <a href="">Sign Up</a>
-        </div>
-        <div class="footer-menu">
-          <h4>BOX OFFICE</h4>
-          <a href="">Admin Panel</a>
-          <a href="">Schedules</a>
-        </div>
-      </div>
-    </div>
-    <span class="copyright">
-      @ 2026 CinePop.
-    </span>
-  </footer>
 </body>
 
 </html>
