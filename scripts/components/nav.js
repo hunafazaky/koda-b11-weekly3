@@ -41,17 +41,6 @@ const menus = [
   }
 ];
 
-const menuSp = [
-  {
-    auth: "Customer",
-    sp: true
-  },
-  {
-    auth: "Admin",
-    sp: true
-  }
-];
-
 const url = new URL(window.location.href);
 const body = document.querySelector("body");
 const span = document.createElement("span");
