@@ -444,15 +444,6 @@ header.home > div:nth-child(2) img {
     gap: 20px;
   }
 
-  .profile-popup > a {
-    padding: 10px;
-    border-radius: 10px;
-  }
-
-  .profile-popup {
-    right: 20px;
-  }
-
   .movie-cards-compact {
     grid-template-columns: repeat(3, 1fr);
   }

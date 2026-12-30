@@ -105,3 +105,7 @@
 .icon.icon-x-circle {
   mask-image: url(/assets/x-circle.svg);
 }
+
+.icon.icon-menu {
+  mask-image: url(/assets/menu.svg);
+}

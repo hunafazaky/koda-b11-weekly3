@@ -48,6 +48,7 @@ const nav = document.createElement("nav");
 const div = document.createElement("div");
 const img = document.createElement("img");
 const a = document.createElement("a");
+const button = document.createElement("button");
 
 let authStatus = "";
 if (credential === null) authStatus = "Guest";
@@ -104,7 +105,7 @@ selectedMenus.forEach((menu) => {
 });
 
 if (authStatus === "Admin" || authStatus === "Customer") {
-  const btn = document.createElement("button");
+  const btn = button.cloneNode();
   btn.type = "button";
   btn.classList.add("btn-user");
 
@@ -200,10 +201,13 @@ profilePopUp.append(toProfileMenu, toLogOut);
 </div> */
 }
 
+const burgerBtn = button.cloneNode();
+burgerBtn.classList.add("icon", "icon-menu", "icon-mono", "mini-burger");
+
 // ==============================
 // Appending Brand Logo and Menu List into Navbar
 // ==============================
-nav.append(brand, navMenulist);
+nav.append(brand, navMenulist, burgerBtn);
 
 // ==============================
 // Appending Navbar into Body

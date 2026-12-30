@@ -46,6 +46,115 @@ nav {
   z-index: 1;
 }
 
+.nav-menulist {
+  font-family: var(--font-space);
+  display: flex;
+  gap: 0.8rem;
+  justify-content: center;
+  align-items: center;
+
+  @media (width < 640px) {
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: 2rem;
+    height: 100dvh;
+    width: 30rem;
+    background-color: var(--202);
+
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+}
+
+.nav-menulist > *:last-child {
+  margin-top: auto;
+}
+
+.mini-burger {
+  width: 3rem !important;
+  height: 3rem !important;
+  display: none !important;
+  color: var(--DCD);
+
+  @media (width < 640px) {
+    display: block !important;
+  }
+}
+
+.brand-logo {
+  font-family: var(--font-baloo);
+  font-weight: 800;
+  font-size: 2.3rem;
+  color: var(--DCD);
+  text-decoration: none;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.brand-logo img {
+  width: 4rem;
+  aspect-ratio: 1/1;
+}
+
+.profile-popup > a {
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.profile-popup {
+  background: var(--202);
+  width: 210px;
+  position: fixed;
+  top: 66px;
+  right: 42px;
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  gap: 2px;
+
+  border-radius: 14px;
+  border: 1px solid rgba(220, 215, 201, 0.16);
+  box-shadow: 0 8px 20px 0 rgba(32, 40, 42, 0.22);
+}
+
+@media (width < 1024px) {
+  .user-profile-main {
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+  }
+
+  /* .profile-popup > a {
+    padding: 10px;
+    border-radius: 10px;
+  } */
+
+  .profile-popup {
+    right: 20px;
+  }
+}
+
+@media (width < 768px) {
+  .user-profile-main {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* .profile-popup {
+    top: 140px;
+  } */
+}
+
+@media (width < 640px) {
+  .profile-popup {
+    z-index: 1;
+    top: auto;
+    bottom: 8rem;
+  }
+}
+
 /* ============================== */
 /* FORM SETTINGS */
 /* ============================== */
@@ -124,30 +233,6 @@ form {
   select {
     line-height: 2rem;
   }
-}
-
-.nav-menulist {
-  font-family: var(--font-space);
-  display: flex;
-  gap: 0.8rem;
-  justify-content: center;
-  align-items: center;
-}
-
-.brand-logo {
-  font-family: var(--font-baloo);
-  font-weight: 800;
-  font-size: 2.3rem;
-  color: var(--DCD);
-  text-decoration: none;
-  display: flex;
-  gap: 1rem;
-  align-items: center;
-}
-
-.brand-logo img {
-  width: 4rem;
-  aspect-ratio: 1/1;
 }
 
 /* ============================== */

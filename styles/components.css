@@ -471,24 +471,3 @@
   background-color: rgba(220, 215, 201, 0.08);
   border-radius: 1px solid rgba(220, 215, 201, 0.28);
 }
-
-.profile-popup > a {
-  padding: 10px;
-  border-radius: 10px;
-}
-
-.profile-popup {
-  background: var(--202);
-  width: 210px;
-  position: fixed;
-  top: 66px;
-  right: 42px;
-  display: flex;
-  flex-direction: column;
-  padding: 8px;
-  gap: 2px;
-
-  border-radius: 14px;
-  border: 1px solid rgba(220, 215, 201, 0.16);
-  box-shadow: 0 8px 20px 0 rgba(32, 40, 42, 0.22);
-}
