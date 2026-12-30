@@ -96,9 +96,10 @@
 }
 
 .btn-user > div:nth-child(2) {
+  font-weight: 600;
   display: flex;
   flex-direction: column;
-  font-weight: 600;
+  align-items: start;
   vertical-align: middle;
 
   span:first-child {
