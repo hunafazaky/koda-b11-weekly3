@@ -1,0 +1,333 @@
+.seat-selection {
+  display: grid;
+  width: 100%;
+  gap: 20px;
+  grid-template-columns: 2.4fr 1fr;
+}
+
+.seat-selection .movie-poster {
+  width: 86px;
+  aspect-ratio: 86 / 128;
+  border-radius: 14px;
+  border: 1px solid rgba(44, 54, 57, 0.16);
+}
+
+.seat-selection .movie-poster img {
+  top: 1px;
+  left: 1px;
+  object-fit: contain;
+  border-radius: 14px;
+}
+
+.seat-selection > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ticket-picker.card.bg-dcd {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.ticket-picker.card.bg-202 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 36px 140px;
+}
+
+.ticket-picker.card.bg-202 > div:nth-child(1) {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--C1C);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+
+  > span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+  }
+}
+
+.ticket-picker.card.bg-202 > div:nth-child(2) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 24px;
+  width: 100%;
+  border: 1px solid rgba(220, 215, 201, 0.45);
+  border-radius: 15px 15px 0 0;
+
+  p {
+    font-family: var(--font-space);
+    color: var(--202);
+    font-weight: 700;
+    font-size: 10px;
+    line-height: 16px;
+    letter-spacing: 3.07px;
+    text-align: center;
+    vertical-align: middle;
+  }
+}
+
+.ticket-picker.card.bg-202 > p:last-child {
+  color: rgba(157, 165, 160, 1);
+  font-family: var(--font-space);
+  font-weight: 500;
+  font-size: 12.5px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  padding-left: 3%;
+}
+
+.ticket-picker.card.bg-dcd p {
+  color: var(--4E5);
+  font-weight: 500;
+  font-size: 13.4px;
+  line-height: 20.83px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+
+  display: flex;
+  gap: 8px;
+}
+
+.ticket-picker.card.bg-dcd > button:first-child {
+  border: 1px solid rgba(44, 54, 57, 0.24);
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.seat-layout {
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.seat-layout > div {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(6, 1fr);
+  grid-auto-flow: column;
+  gap: 5px;
+}
+
+.seat-row-tag {
+  color: rgba(157, 165, 160, 1);
+  font-family: var(--font-space);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.seat {
+  font-family: var(--font-space);
+  font-weight: 600;
+  font-size: 1rem;
+  color: color-mix(in srgb, var(--DCD) 78%, transparent);
+  background-color: rgba(63, 78, 79, 1);
+  aspect-ratio: 1/1;
+  border: 1px solid rgba(220, 215, 201, 0.28);
+  border-radius: 9px 9px 5px 5px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.seat-icon {
+  width: 17px;
+  aspect-ratio: 1/1;
+  border-radius: 5px 5px 3px 3px;
+}
+
+.seat.taken {
+  color: rgba(220, 215, 201, 0.32);
+  background-color: transparent;
+  border: 1px dashed rgba(220, 215, 201, 0.18);
+}
+
+.seat.selected {
+  color: rgba(32, 40, 42, 1);
+  background-color: rgba(162, 123, 92, 1);
+  border: 1px solid rgba(162, 123, 92, 1);
+}
+
+.movie-description {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.movie-description h1 {
+  font-family: var(--font-baloo);
+  font-weight: 700;
+  font-size: 26.4px;
+  line-height: 30.36px;
+  letter-spacing: 0.13px;
+  vertical-align: middle;
+}
+
+.card-order {
+  position: sticky;
+  top: 8rem;
+}
+
+.order-seat-total {
+  font-family: var(--font-baloo);
+  font-weight: 700;
+  font-size: 19.5px;
+  line-height: 30.26px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+
+  margin-top: 15px;
+  margin-bottom: 13px;
+  padding: 13px 0;
+  border-top: 1px dashed rgba(44, 54, 57, 0.32);
+  border-bottom: 1px solid rgba(44, 54, 57, 0.32);
+}
+
+form .input-promo {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 14px;
+}
+
+form .input-promo input {
+  border-radius: 50px;
+  height: 36px;
+  flex: auto;
+
+  font-family: var(--font-space);
+  font-weight: 600;
+  font-size: 13.4px;
+  line-height: 100%;
+  letter-spacing: 0.54px;
+  vertical-align: middle;
+  text-transform: uppercase;
+}
+
+form .input-promo button {
+  width: 68px;
+  height: 36px;
+  background-color: var(--A27);
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 14px;
+  letter-spacing: 0;
+}
+
+form .promo-offer {
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 2px;
+}
+
+.promo-tag {
+  color: var(--2C3);
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0;
+  background-color: var(--C9C);
+  padding: 5px 11px;
+  border: 1px dashed rgba(44, 54, 57, 0.32);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.payment-btn {
+  font-family: var(--font-space);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.payment-btn-cancel {
+  font-family: var(--font-space);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(44, 54, 57, 0.24);
+}
+
+.payment-notice {
+  font-family: var(--font-space);
+  color: var(--4E5);
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+
+  display: flex;
+  align-items: start;
+  gap: 8px;
+
+  img {
+    padding-top: 3px;
+  }
+}
+
+@media (width < 1024px) {
+  .seat-selection {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .seat-selection > div:first-child {
+    gap: 12px;
+  }
+
+  .ticket-picker.card.bg-202 {
+    gap: 18px;
+    padding: 20px 72px;
+  }
+}
+
+@media (width < 768px) {
+  .seat-selection {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+@media (width < 640px) {
+  .ticket-picker.card.bg-202 {
+    gap: 8px;
+    padding: 12px;
+  }
+}

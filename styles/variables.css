@@ -262,6 +262,35 @@
   background-color: var(--8A4) !important;
 }
 
+/* Gradient */
+.gradient-blue {
+  background: linear-gradient(rgba(62, 139, 255, 1), rgba(124, 92, 252, 1));
+}
+
+.gradient-gray {
+  background: linear-gradient(rgba(63, 78, 79, 1), rgba(44, 54, 57, 1));
+}
+
+.gradient-white {
+  background: linear-gradient(rgba(201, 194, 179, 1), rgba(201, 194, 179, 1));
+}
+
+.gradient-yellow {
+  background: linear-gradient(rgba(255, 122, 162, 1), rgba(255, 197, 49, 1));
+}
+
+.gradient-ff8-ff4 {
+  background: linear-gradient(#ff8a3d, #ff4d6d);
+}
+
+.gradient-38e-16c {
+  background: linear-gradient(#3e8bff, #16c7b6);
+}
+
+.gradient-purple {
+  background: linear-gradient(rgba(36, 23, 54, 1), rgba(124, 92, 252, 1));
+}
+
 /* FONT */
 .font-space {
   font-family: var(--font-space);
@@ -400,6 +429,11 @@
 }
 
 /* MARGIN */
+.my-28 {
+  margin-top: 2.8rem;
+  margin-bottom: 2.8rem;
+}
+
 .my-25 {
   margin-top: 2.5rem;
   margin-bottom: 2.5rem;
@@ -409,8 +443,20 @@
   margin-bottom: 1.8rem;
 }
 
+.mb-14 {
+  margin-bottom: 1.4rem;
+}
+
+.mb-12 {
+  margin-bottom: 1.2rem;
+}
+
 .mb-10 {
   margin-bottom: 1rem;
+}
+
+.mb-8 {
+  margin-bottom: 0.8rem;
 }
 
 .mb-6 {
@@ -499,4 +545,10 @@
 
 .transparent {
   opacity: 0;
+  pointer-events: none;
+}
+
+.muted {
+  opacity: 50%;
+  pointer-events: none;
 }

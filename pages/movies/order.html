@@ -4,38 +4,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="/styles/legacy/index.css">
   <title>CinePop</title>
+  <!-- <link rel="stylesheet" href="/styles/legacy/index.css"> -->
+
+  <link rel="stylesheet" href="/styles/reset.css">
+  <link rel="stylesheet" href="/styles/variables.css">
+  <link rel="stylesheet" href="/styles/icons.css">
+  <link rel="stylesheet" href="/styles/main.css">
+  <link rel="stylesheet" href="/styles/components.css">
+  <link rel="stylesheet" href="/styles/pages/movies-order.css">
+
+  <script type="module" src="/scripts/main.js"></script>
+  <script type="module" src="/scripts/pages/order.js"></script>
 </head>
 
 <body>
-  <nav>
-    <a href="/index.html" class="brand-logo">
-      <img src="/assets/icons/logo-header.svg" alt="logo">
-      <span>CinePop</span>
-    </a>
-    <div class="nav-menu">
-      <a href="/index.html" class="btn-40 bg-a27x icon-film">Now Showing</a>
-      <a href="/pages/movies/browse.html" class="btn-40 text-c1c icon-search">Search movies</a>
-      <a href="/pages/users/tickets.html" class="btn-40 text-c1c icon-tag-light">My Tickets</a>
-      <a class="btn-user">
-        <div>B</div>
-        <div>
-          <span class="text-dcd">Bruce</span>
-          <span class="text-d9c">CUSTOMER</span>
-        </div>
-        <div class="text-c1c">
-          <img src="/assets/icons/point-down.svg" alt="icon">
-        </div>
-      </a>
-    </div>
-  </nav>
   <main>
-    <section>
+    <section class="d-flex-col gap-22 my-28">
       <div class="seat-selection">
         <div>
-          <div class="ticket-picker card bg-dcd">
-            <button class="btn-30 icon-arrow-left">Movie</button>
+          <div class="ticket-picker card card-solid card-2 bg-dcd w-100 d-flex">
+            <button class="btn-30">Movie</button>
             <div class="movie-poster gradient-gray">
               <img src="/assets/images/avengers-doomsday.jpg" alt="movie-poster">
             </div>
@@ -54,7 +43,7 @@
               </p>
             </div>
           </div>
-          <div class="ticket-picker card bg-202">
+          <div class="ticket-picker card card-outlined card-2 bg-202">
             <div>
               <span>
                 <span class="seat seat-icon"></span>
@@ -151,21 +140,36 @@
               </div>
             </div>
             <p>Tap a seat to pick it. Swipe or use arrow keys to move around the map.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis ducimus praesentium in architecto iusto
+              totam rerum eum dolorum odio quasi vitae doloremque debitis assumenda, mollitia commodi obcaecati odit
+              aliquam possimus ullam qui maxime! Quam delectus, natus voluptatum dicta quo maxime sunt repudiandae minus
+              reiciendis omnis, minima dolores? Perspiciatis delectus dolore soluta non libero vitae doloribus vero
+              eligendi facere. Esse voluptates ex autem, saepe consequatur laboriosam quia aspernatur recusandae a
+              consequuntur magni explicabo eligendi nam expedita sunt cumque ipsum nemo amet doloribus. Repellat
+              delectus ad voluptatibus sunt autem odit deserunt corrupti, quisquam, tempore nisi aperiam reiciendis unde
+              quas velit nesciunt rem voluptate. Odio nesciunt eum quasi! Aliquid nemo quo amet impedit ducimus iure
+              mollitia corrupti vitae culpa commodi similique ipsum, harum libero? Quae distinctio expedita veritatis
+              mollitia aut iure consectetur fuga dolores non reiciendis, voluptatum tempora accusamus quisquam aliquid
+              cum voluptatem quasi esse impedit. Dolore quasi at repellat commodi. Ex et quis sed officia voluptatum,
+              accusamus pariatur cum dolor debitis libero nisi adipisci est ad recusandae vero ipsam, culpa illum.
+              Labore quibusdam est quam nulla cupiditate officiis, reiciendis eaque dolorem veniam ad exercitationem
+              alias dicta voluptas nesciunt itaque similique unde nam minima reprehenderit. Magni repellendus tenetur
+              eveniet cum sequi quae error.</p>
           </div>
         </div>
         <div>
-          <div class="payment-detail card bg-dcd" style="position: sticky; top: 0;">
-            <p class="title-sm icon-tag-md">
+          <div class="card-order card card-solid card-2 bg-dcd">
+            <p class="font-baloo fw-700 size-18 text-2c3 mb-14">
               Your order
             </p>
-            <p class="caption-sm">No seats picked yet</p>
-            <p class="flex-between order-seat-info">
+            <p class="font-space size-14 text-4e5 mb-12">No seats picked yet</p>
+            <p class="font-space fw-500 size-14 text-2c3 d-flex flex-space-between mb-8">
               <span>Seats (0 × Rp 40.000)</span>
               <span>Rp 0</span>
             </p>
-            <p class="flex-between order-seat-info">
+            <p class="font-space fw-500 size-14 text-2c3 d-flex flex-space-between mb-8">
               <span>Promo discount</span>
-              <span class="text-3d5">Rp 0</span>
+              <span class="fw-700 text-3d5">Rp 0</span>
             </p>
             <p class="flex-between order-seat-total">
               <span>Total</span>
@@ -184,7 +188,6 @@
               <button class="btn-50 bg-a27 muted payment-btn icon-card-md">
                 Select seats to continue</button>
               <p class="payment-notice">
-                <img src="/assets/icons/shield.svg" alt="icon">
                 <span>Payment comes next: choose a payment method on the payment page.</span>
               </p>
             </form>
@@ -193,35 +196,6 @@
       </div>
     </section>
   </main>
-  <footer>
-    <div class="info">
-      <div>
-        <a href="/index.html" class="brand-logo">
-          <img src="/assets/icons/logo-header.svg" alt="logo">
-          <span>CinePop</span>
-        </a>
-        <p>Pick tonight's movie, choose your seat, and walk in <br>
-          with a ticket already in your pocket.</p>
-      </div>
-      <div>
-        <div class="footer-menu">
-          <h4>EXPLORE</h4>
-          <a href="">Now Showing</a>
-          <a href="">Browse all movies</a>
-          <a href="">Log In</a>
-          <a href="">Sign Up</a>
-        </div>
-        <div class="footer-menu">
-          <h4>BOX OFFICE</h4>
-          <a href="">Admin Panel</a>
-          <a href="">Schedules</a>
-        </div>
-      </div>
-    </div>
-    <span class="copyright">
-      @ 2026 CinePop.
-    </span>
-  </footer>
 </body>
 
 </html>

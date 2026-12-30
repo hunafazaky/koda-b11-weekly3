@@ -437,6 +437,23 @@
   gap: 8px;
 }
 
+.btn-30 {
+  cursor: pointer;
+  height: 30px;
+  line-height: 15px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 30px;
+  background-color: transparent;
+  color: var(--202);
+  font-weight: 600;
+  font-size: 13px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
 .btn-24 {
   cursor: pointer;
   height: 24px;
