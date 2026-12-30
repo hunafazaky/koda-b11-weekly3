@@ -10,8 +10,16 @@
   mask-image: url(/assets/log-in.svg);
 }
 
+.icon.icon-log-out {
+  mask-image: url(/assets/log-out.svg);
+}
+
 .icon.icon-user-plus {
   mask-image: url(/assets/user-plus.svg);
+}
+
+.icon.icon-user {
+  mask-image: url(/assets/user.svg);
 }
 
 .icon.icon-play-circle {

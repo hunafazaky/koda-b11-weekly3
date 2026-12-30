@@ -149,6 +149,57 @@ if (authStatus === "Admin" || authStatus === "Customer") {
   //   </div>
   // </a>
 }
+
+const profilePopUp = div.cloneNode();
+profilePopUp.classList.add("profile-popup", "hide");
+
+const toProfileMenu = a.cloneNode();
+toProfileMenu.href = "/pages/users/profile.html";
+toProfileMenu.classList.add(
+  "font-space",
+  "fw-600",
+  "size-14",
+  "text-dcd",
+  "bg-a27blur-24",
+  "text-with-icon"
+);
+
+const iconUser = span.cloneNode();
+iconUser.classList.add("icon", "icon-user");
+toProfileMenu.append(iconUser, "Profile");
+
+const toLogOut = a.cloneNode();
+toLogOut.href = "/pages/auth/login.html";
+toLogOut.classList.add(
+  "font-space",
+  "fw-600",
+  "size-14",
+  "text-dcd",
+  "text-with-icon"
+);
+
+const iconLogOut = span.cloneNode();
+iconLogOut.classList.add("icon", "icon-log-out");
+toLogOut.append(iconLogOut, "Logout");
+
+profilePopUp.append(toProfileMenu, toLogOut);
+
+{
+  /* <div class="profile-popup">
+  <a
+    href="/pages/users/profile.html"
+    class="font-space fw-600 size-14 text-dcd bg-a27blur-24 text-with-icon"
+  >
+    <span class="icon icon-user"></span>
+    Profile
+  </a>
+  <a class="font-space fw-600 size-14 text-dcd text-with-icon">
+    <span class="icon icon-log-out"></span>
+    Logout
+  </a>
+</div> */
+}
+
 // ==============================
 // Appending Brand Logo and Menu List into Navbar
 // ==============================
@@ -158,3 +209,12 @@ nav.append(brand, navMenulist);
 // Appending Navbar into Body
 // ==============================
 body.prepend(nav);
+body.append(profilePopUp);
+
+// ==============================
+// Action when the button clicked
+// ==============================
+const userMenu = document.querySelector(".btn-user");
+userMenu.addEventListener("click", () => {
+  profilePopUp.classList.toggle("hide");
+});
