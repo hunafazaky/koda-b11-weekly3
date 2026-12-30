@@ -14,8 +14,12 @@
   <link rel="stylesheet" href="/styles/components.css">
   <link rel="stylesheet" href="/styles/pages/movies-order.css">
 
+  <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"
+    integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.23.0/dist/axios.min.js"
+    integrity="sha256-IV6ommkn2CjegjNMpmGt5FqnuV6uZA9M9Y14JJKwv4k=" crossorigin="anonymous"></script>
   <script type="module" src="/scripts/main.js"></script>
-  <script type="module" src="/scripts/pages/order.js"></script>
+  <script type="module" src="/scripts/pages/movies-order.js"></script>
 </head>
 
 <body>
@@ -24,21 +28,21 @@
       <div class="seat-selection">
         <div>
           <div class="ticket-picker card card-solid card-2 bg-dcd w-100 d-flex">
-            <button class="btn-30">Movie</button>
+            <a href="#" id="movie-detail" class="btn-30">Movie</a>
             <div class="movie-poster gradient-gray">
-              <img src="/assets/images/avengers-doomsday.jpg" alt="movie-poster">
+              <img id="movie-poster" src="/assets/images/avengers-doomsday.jpg" alt="movie-poster">
             </div>
             <div class="movie-description">
               <div>
                 <span class="btn-24 no-pointer bg-d9c text-2c3 icon-calendar-sm">Tue, 22
                   Dec</span>
                 <span class="btn-24 no-pointer bg-c9c text-4e5 icon-clock-sm">12:30</span>
-                <span class="btn-24 no-pointer bg-c9c text-4e5">PG-13</span>
+                <span id="movie-rating" class="btn-24 no-pointer bg-c9c text-4e5">PG-13</span>
               </div>
-              <h1>Avengers: Doomsday</h1>
+              <h1 id="movie-title">Avengers: Doomsday</h1>
               <p>
                 <span class="icon-tv">Studio 2 - Velvet Room</span>
-                <span class="icon-clock">2h 32m</span>
+                <span id="movie-duration" class="icon-clock">2h 32m</span>
                 <span class="icon-card">Rp 40.000 / seat</span>
               </p>
             </div>
@@ -46,15 +50,15 @@
           <div class="ticket-picker card card-outlined card-2 bg-202">
             <div>
               <span>
-                <span class="seat seat-icon"></span>
+                <span class="seat no-pointer seat-icon"></span>
                 <span>Available</span>
               </span>
               <span>
-                <span class="seat seat-icon selected"></span>
+                <span class="seat no-pointer seat-icon selected"></span>
                 <span>Selected</span>
               </span>
               <span>
-                <span class="seat seat-icon taken">x</span>
+                <span class="seat no-pointer seat-icon taken">x</span>
                 <span>Taken</span>
               </span>
               <span>
@@ -140,21 +144,6 @@
               </div>
             </div>
             <p>Tap a seat to pick it. Swipe or use arrow keys to move around the map.</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis ducimus praesentium in architecto iusto
-              totam rerum eum dolorum odio quasi vitae doloremque debitis assumenda, mollitia commodi obcaecati odit
-              aliquam possimus ullam qui maxime! Quam delectus, natus voluptatum dicta quo maxime sunt repudiandae minus
-              reiciendis omnis, minima dolores? Perspiciatis delectus dolore soluta non libero vitae doloribus vero
-              eligendi facere. Esse voluptates ex autem, saepe consequatur laboriosam quia aspernatur recusandae a
-              consequuntur magni explicabo eligendi nam expedita sunt cumque ipsum nemo amet doloribus. Repellat
-              delectus ad voluptatibus sunt autem odit deserunt corrupti, quisquam, tempore nisi aperiam reiciendis unde
-              quas velit nesciunt rem voluptate. Odio nesciunt eum quasi! Aliquid nemo quo amet impedit ducimus iure
-              mollitia corrupti vitae culpa commodi similique ipsum, harum libero? Quae distinctio expedita veritatis
-              mollitia aut iure consectetur fuga dolores non reiciendis, voluptatum tempora accusamus quisquam aliquid
-              cum voluptatem quasi esse impedit. Dolore quasi at repellat commodi. Ex et quis sed officia voluptatum,
-              accusamus pariatur cum dolor debitis libero nisi adipisci est ad recusandae vero ipsam, culpa illum.
-              Labore quibusdam est quam nulla cupiditate officiis, reiciendis eaque dolorem veniam ad exercitationem
-              alias dicta voluptas nesciunt itaque similique unde nam minima reprehenderit. Magni repellendus tenetur
-              eveniet cum sequi quae error.</p>
           </div>
         </div>
         <div>

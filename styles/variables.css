@@ -552,3 +552,7 @@
   opacity: 50%;
   pointer-events: none;
 }
+
+.no-pointer {
+  cursor: default !important;
+}

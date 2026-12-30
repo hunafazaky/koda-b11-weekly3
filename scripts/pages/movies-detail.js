@@ -39,6 +39,11 @@ $("#movie-poster").attr(
   `https://image.tmdb.org/t/p/original${response.data.poster_path}`
 );
 
+$("#movie-order").attr(
+  "href",
+  `/pages/movies/order.html?id=${response.data.id}`
+);
+
 const genreContainer = $("#movie-genre-container");
 const genreOriginal = $("#movie-genre").contents();
 response.data.genres.forEach((element) => {

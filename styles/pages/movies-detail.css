@@ -391,8 +391,9 @@ header.home > div:nth-child(2) img {
   }
 }
 
-.movie-cards-compact div:first-child {
+.movie-cards-compact .mini-poster {
   width: 64px;
+  height: fit-content;
   aspect-ratio: 64 / 95;
   border: 1px solid rgba(44, 54, 57, 0.16);
   border-radius: 12px;
