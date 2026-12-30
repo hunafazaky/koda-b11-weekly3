@@ -167,6 +167,8 @@ async function movieShowing() {
 
     // Display the Movie Price
     movieCard.querySelector("#movie-ticket-price").append("Rp -");
+    movieCard.querySelector("#movie-get-ticket").href =
+      `/pages/movies/order.html?id=${item.id}`;
 
     // Append all data to the container
     container.append(movieCard);
