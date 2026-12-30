@@ -28,10 +28,11 @@ const rating = response.data.adult ? "R" : "PG-13";
 $("#movie-rating").text(rating);
 $("#movie-title").text(response.data.title);
 $("#movie-rating-info").text(`Rated ${rating}`);
+$("#movie-synopsis").text(response.data.overview);
+
 $("#movie-duration").text(
   `${Math.floor(response.data.runtime / 60)}h ${response.data.runtime % 60}m`
 );
-$("#movie-synopsis").text(response.data.overview);
 
 $("#movie-poster").attr(
   "src",
