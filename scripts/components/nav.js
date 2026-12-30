@@ -1,3 +1,5 @@
+const credential = JSON.parse(window.localStorage.getItem("credential"));
+
 const logo = "/assets/icons/logo-header.svg";
 const menus = [
   {
@@ -16,24 +18,52 @@ const menus = [
     icon: "log-in",
     name: "Log in",
     path: "/pages/auth/login.html",
-    auth: "guest"
+    auth: "Guest"
+  },
+  {
+    icon: "Tag",
+    name: "My tickets",
+    path: "/pages/users/tickets.html",
+    auth: "Customer"
+  },
+  {
+    icon: "layout",
+    name: "Admin panel",
+    path: "/pages/admin/dashboard.html",
+    auth: "Admin"
   },
   {
     icon: "user-plus",
     name: "Sign up",
     path: "/pages/auth/register.html",
-    auth: "guest",
+    auth: "Guest",
     sp: true
   }
 ];
+
+const menuSp = [
+  {
+    auth: "Customer",
+    sp: true
+  },
+  {
+    auth: "Admin",
+    sp: true
+  }
+];
+
 const url = new URL(window.location.href);
-const authStatus = url.pathname.split("/")[2] || "guest";
 const body = document.querySelector("body");
 const span = document.createElement("span");
 const nav = document.createElement("nav");
 const div = document.createElement("div");
 const img = document.createElement("img");
 const a = document.createElement("a");
+
+let authStatus = "";
+if (credential === null) authStatus = "Guest";
+else if (credential.email === "admin@user.com") authStatus = "Admin";
+else authStatus = "Customer";
 
 const selectedMenus = menus.filter((item) => {
   return item.auth === "all" || item.auth === authStatus;
@@ -84,6 +114,52 @@ selectedMenus.forEach((menu) => {
   navMenulist.append(temp);
 });
 
+if (authStatus === "Admin" || authStatus === "Customer") {
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.classList.add("btn-user");
+
+  const profilePict = div.cloneNode();
+  profilePict.classList.add("text-2c3");
+  profilePict.textContent = credential.fullName[0].toUpperCase();
+
+  const infoName = span.cloneNode();
+  infoName.classList.add("text-dcd");
+  infoName.textContent = credential.fullName;
+
+  const infoAuth = span.cloneNode();
+  infoAuth.classList.add("text-d9c");
+  infoAuth.textContent = authStatus;
+
+  const profileInfo = div.cloneNode();
+  profileInfo.append(infoName, infoAuth);
+
+  const profileIcon = span.cloneNode();
+  profileIcon.classList.add(
+    "icon",
+    "icon-chevron-down",
+    "icon-mono",
+    "text-c1c"
+  );
+
+  const xx = div.cloneNode();
+  xx.classList.add("w-15", "h-15");
+  xx.append(profileIcon);
+
+  btn.append(profilePict, profileInfo, xx);
+  navMenulist.append(btn);
+
+  // <a href="/pages/users/profile-nav-popup.html" class="btn-user">
+  //   <div class="text-2c3">A</div>
+  //   <div>
+  //     <span class="text-dcd">Administrator</span>
+  //     <span class="text-d9c">ADMIN</span>
+  //   </div>
+  //   <div class="text-c1c">
+  //     <img src="/assets/icons/point-down.svg" alt="icon">
+  //   </div>
+  // </a>
+}
 // ==============================
 // Appending Brand Logo and Menu List into Navbar
 // ==============================

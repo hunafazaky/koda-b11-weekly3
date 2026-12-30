@@ -54,6 +54,10 @@
   mask-image: url(/assets/chevron-up.svg);
 }
 
+.icon.icon-chevron-down {
+  mask-image: url(/assets/chevron-down.svg);
+}
+
 .icon.icon-layout {
   mask-image: url(/assets/layout.svg);
 }
