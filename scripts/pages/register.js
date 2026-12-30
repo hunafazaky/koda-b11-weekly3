@@ -48,4 +48,5 @@ $("form").on("submit", function (event) {
   window.localStorage.setItem("users", JSON.stringify(store));
   window.localStorage.setItem("credential", JSON.stringify(cleanData));
   this.reset();
+  window.location.href = "/index.html";
 });

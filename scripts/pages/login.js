@@ -19,4 +19,5 @@ $("form").on("submit", function (event) {
   $(".text-danger").addClass("transparent");
   window.localStorage.setItem("credential", JSON.stringify(userExist));
   this.reset();
+  window.location.href = "/index.html";
 });
