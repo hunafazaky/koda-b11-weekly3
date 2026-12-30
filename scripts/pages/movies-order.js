@@ -41,3 +41,51 @@ $("#movie-detail").attr(
   "href",
   `/pages/movies/detail.html?id=${response.data.id}`
 );
+
+// Seat selection
+
+// const render = function () {
+//   const containerTemp = $(".seat-selected-list").clone();
+//   selectedSeat.forEach((item) => {
+//     const baadgeTemp = badgeOrigin.clone();
+//     baadgeTemp.text(item.toUpperCase());
+//     containerTemp.append(baadgeTemp);
+//   });
+//   container.replaceWith(containerTemp);
+// };
+
+let selectedSeat = [];
+$(".seat").on("click", function () {
+  // console.log(this.id);
+  if ($(this).hasClass("taken")) return;
+
+  if ($(this).hasClass("selected")) {
+    $(this).removeClass("selected");
+    selectedSeat = selectedSeat.filter((item) => item !== this.id);
+    console.log(selectedSeat);
+    // return;
+  } else if (selectedSeat.length < 8) {
+    $(this).addClass("selected");
+    selectedSeat.push(this.id);
+    console.log(selectedSeat);
+    // return;
+  }
+
+  // console.log(container);
+  const container = $(".seat-selected-list");
+  const noSeat = $("#seat-not-selected");
+  container.removeClass("hide");
+  noSeat.addClass("hide");
+  const badgeOrigin = $("template").contents();
+  container.html("");
+  if (selectedSeat.length > 0) {
+    selectedSeat.forEach((item) => {
+      const baadgeTemp = badgeOrigin.clone();
+      baadgeTemp.text(item.toUpperCase());
+      container.append(baadgeTemp);
+    });
+  } else {
+    container.addClass("hide");
+    noSeat.removeClass("hide");
+  }
+});

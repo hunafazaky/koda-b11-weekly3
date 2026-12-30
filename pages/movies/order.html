@@ -100,13 +100,13 @@
                 <div class="seat" id="a4">4</div>
                 <div class="seat" id="b4">4</div>
                 <div class="seat" id="c4">4</div>
-                <a href="/pages/users/seat-selection-selected.html" class="seat" id="d4">4</a>
+                <div class="seat" id="d4">4</div>
                 <div class="seat" id="e4">4</div>
                 <div class="seat" id="f4">4</div>
-                <div class="seat taken" id="a5">x</div>
+                <div class="seat" id="a5">x</div>
                 <div class="seat" id="b5">5</div>
                 <div class="seat" id="c5">5</div>
-                <a href="/pages/users/seat-selection-selected-2.html" class="seat" id="d5">5</a>
+                <div class="seat" id="d5">5</div>
                 <div class="seat" id="e5">5</div>
                 <div class="seat" id="f5">5</div>
               </div>
@@ -151,7 +151,13 @@
             <p class="font-baloo fw-700 size-18 text-2c3 mb-14">
               Your order
             </p>
-            <p class="font-space size-14 text-4e5 mb-12">No seats picked yet</p>
+            <div class="h-40">
+              <p id="seat-not-selected" class="font-space size-14 text-4e5">No seats picked yet</p>
+              <div class="seat-selected-list hide"></div>
+            </div>
+            <template>
+              <span class="btn-24 bg-2c3 text-dcd">D4</span>
+            </template>
             <p class="font-space fw-500 size-14 text-2c3 d-flex flex-space-between mb-8">
               <span>Seats (0 × Rp 40.000)</span>
               <span>Rp 0</span>

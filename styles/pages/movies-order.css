@@ -168,6 +168,7 @@
   color: rgba(220, 215, 201, 0.32);
   background-color: transparent;
   border: 1px dashed rgba(220, 215, 201, 0.18);
+  pointer-events: none;
 }
 
 .seat.selected {

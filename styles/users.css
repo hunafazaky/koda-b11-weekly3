@@ -78,8 +78,17 @@
   justify-content: space-between;
 }
 
-.user-tickets-main .seat-selected-list {
+.seat-selected-list {
   margin: 10px 0;
+}
+
+.seat-selected-list {
+  margin-bottom: 10px;
+  font-family: var(--font-space);
+}
+
+.seat-selected-list > span {
+  padding: 5px 10px;
 }
 
 .user-tickets-main .action,
