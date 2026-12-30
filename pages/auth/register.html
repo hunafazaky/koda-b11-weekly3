@@ -6,6 +6,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="/styles/legacy/index.css">
   <link rel="stylesheet" href="/styles/legacy/auth.css">
+
+  <link rel="stylesheet" href="/styles/reset.css">
+  <link rel="stylesheet" href="/styles/variables.css">
+  <link rel="stylesheet" href="/styles/icons.css">
+  <link rel="stylesheet" href="/styles/main.css">
+  <link rel="stylesheet" href="/styles/components.css">
+  <script type="module" src="/scripts/components/footer.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"
+    integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+  <script type="module" src="/scripts/pages/register.js"></script>
   <title>CinePop</title>
 </head>
 
@@ -59,26 +70,29 @@
         <p class="font-space size-14 text-mute">It takes less than a minute. No credit card needed.</p>
         <form action="/index.html">
           <div>
-            <label for="text">Full Name</label>
-            <input type="full-name" name="full-name" id="full-name" placeholder="e.g. Maya Putri">
+            <label for="fullName">Full Name</label>
+            <input type="text" name="fullName" id="fullName" placeholder="e.g. Maya Putri">
           </div>
           <div>
             <label for="email">Email address</label>
-            <input type="email" name="email" id="email" placeholder="you@example.com">
+            <input type="text" name="email" id="email" autocomplete="username" placeholder="you@example.com">
           </div>
           <div>
             <label for="password">Password</label>
-            <input type="password" name="password" id="password" placeholder="At least 6 characters">
+            <input type="password" name="password" id="password" autocomplete="new-password"
+              placeholder="At least 6 characters">
             <img src="/assets/icons/password-eye.svg" alt="show-password-icon">
             <p class="input-note font-space size-12 text-mute">Use at least 6 characters.</p>
           </div>
           <div>
-            <label for="password-confirm">Password</label>
-            <input type="password" name="password" id="password-confirm" placeholder="Repeat your password">
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" name="confirmPassword" id="confirmPassword" autocomplete="new-password"
+              placeholder="Repeat your password">
           </div>
           <div>
             <button class="btn btn-login font-space fw-600 size-16" type="submit">Create account</button>
           </div>
+          <p class="d-flex text-danger transparent">Email or Password are incorrent.</p>
         </form>
         <p class="font-space size-14 text-mute text-center">
           Already have an account?
@@ -87,35 +101,6 @@
       </div>
     </section>
   </main>
-  <footer>
-    <div class="info">
-      <div>
-        <a href="/index.html" class="brand-logo">
-          <img src="/assets/icons/logo-header.svg" alt="logo">
-          <span>CinePop</span>
-        </a>
-        <p>Pick tonight's movie, choose your seat, and walk in <br>
-          with a ticket already in your pocket.</p>
-      </div>
-      <div>
-        <div class="footer-menu">
-          <h4>EXPLORE</h4>
-          <a href="">Now Showing</a>
-          <a href="">Browse all movies</a>
-          <a href="">Log In</a>
-          <a href="">Sign Up</a>
-        </div>
-        <div class="footer-menu">
-          <h4>BOX OFFICE</h4>
-          <a href="">Admin Panel</a>
-          <a href="">Schedules</a>
-        </div>
-      </div>
-    </div>
-    <span class="copyright">
-      @ 2026 CinePop.
-    </span>
-  </footer>
 </body>
 
 </html>
