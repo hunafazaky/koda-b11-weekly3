@@ -154,6 +154,8 @@ async function movieShowing() {
 
     // Display the Movie Title
     movieCard.querySelector("#movie-title").textContent = item.title;
+    movieCard.querySelector("#movie-title").href =
+      `/pages/movies/detail.html?id=${item.id}`;
 
     // Display the Movie Duration
     movieCard

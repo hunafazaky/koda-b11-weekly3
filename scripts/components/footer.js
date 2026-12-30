@@ -1,41 +1,41 @@
-const footer1 = `
-  <footer>
-    <div class="foot-info">
-      <div>
-        <a href="/index.html" class="brand-logo">
-          <img src="/assets/icons/logo-header.svg" alt="logo">
-          <span>CinePop</span>
-        </a>
-        <p>Pick tonight's movie, choose your seat, and walk in <br>
-          with a ticket already in your pocket.</p>
+{
+  /* <footer>
+  <div class="foot-info">
+    <div>
+      <a href="/index.html" class="brand-logo">
+        <img src="/assets/icons/logo-header.svg" alt="logo">
+        <span>CinePop</span>
+      </a>
+      <p>Pick tonight's movie, choose your seat, and walk in <br>
+        with a ticket already in your pocket.</p>
+    </div>
+    <div>
+      <div class="foot-menulist">
+        <span>EXPLORE</span>
+        <a href="">Now Showing</a>
+        <a href="">Browse all movies</a>
+        <a href="/pages/auth/login.html">Log In</a>
+        <a href="/pages/auth/register.html">Sign Up</a>
       </div>
-      <div>
-        <div class="foot-menulist">
-          <span>EXPLORE</span>
-          <a href="">Now Showing</a>
-          <a href="">Browse all movies</a>
-          <a href="/pages/auth/login.html">Log In</a>
-          <a href="/pages/auth/register.html">Sign Up</a>
-        </div>
-        <div class="foot-menulist">
-          <span>BOX OFFICE</span>
-          <a href="/pages/admin/dashboard.html">Admin Panel</a>
-          <a href="/pages/admin/schedules.html">Schedules</a>
-        </div>
+      <div class="foot-menulist">
+        <span>BOX OFFICE</span>
+        <a href="/pages/admin/dashboard.html">Admin Panel</a>
+        <a href="/pages/admin/schedules.html">Schedules</a>
       </div>
     </div>
-    <span class="foot-copy">
-      @ 2026 CinePop.
-    </span>
-  </footer>
-`;
+  </div>
+  <span class="foot-copy">
+    @ 2026 CinePop.
+  </span>
+</footer> */
+}
 
 const logo = "/assets/icons/logo-header.svg";
 const menus = {
   explore: [
     {
       name: "Now showing",
-      path: "/pages/movies/browse.html"
+      path: "/index.html"
     },
     {
       name: "Browse all movies",
