@@ -428,7 +428,7 @@
 .profile-popup {
   background: var(--202);
   width: 210px;
-  position: sticky;
+  position: fixed;
   top: 66px;
   right: 42px;
   display: flex;
