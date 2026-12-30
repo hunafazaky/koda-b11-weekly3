@@ -21,7 +21,7 @@ const menus = [
     auth: "Guest"
   },
   {
-    icon: "Tag",
+    icon: "tag",
     name: "My tickets",
     path: "/pages/users/tickets.html",
     auth: "Customer"
