@@ -27,7 +27,7 @@
     <div>
       <div class="popup-header card card-solid card-1 bg-dcd">
         <p class="font-baloo fw-700 size-20 text-2c3">Your ticket</p>
-        <button type="button" href="/pages/users/tickets.html" class="btn exit-popup bg-c9c p-10">
+        <button type="button" href="/pages/users/tickets.html" class="btn exit-popup hide-popup bg-c9c p-10">
           <span class="icon icon-x icon-mono"></span>
         </button>
       </div>
@@ -90,7 +90,7 @@
         </div>
       </div>
       <div class="popup-footer card card-solid card-1 bg-e9e">
-        <a class="btn bg-c9c font-space fw-600 size-14 text-2c3" href="/pages/users/tickets.html">Close</a>
+        <a class="btn bg-c9c font-space fw-600 size-14 text-2c3 hide-popup" href="/pages/users/tickets.html">Close</a>
         <a class="btn bg-a27 font-space fw-600 size-14 text-202 icon-print" href="">Print ticket</a>
       </div>
     </div>
@@ -103,9 +103,11 @@
           my tickets
         </span>
         <h1 class="font-baloo fw-700 size-38 line-44 text-dcd">My Tickets</h1>
-        <p class="font-space size-15 line-24 text-c1c d-flex flex-space-between">
-          Every booking you have made: view the ticket, print it, or cancel an upcoming show.
-          <span class="filter-tickets">
+        <p class="font-space size-15 line-24 text-c1c d-flex flex-space-between mobile-flex-col">
+          <span class="flex-1">
+            Every booking you have made: view the ticket, print it, or cancel an upcoming show.
+          </span>
+          <span class="filter-tickets flex-1">
             <button class="font-space fw-600 size-12 text-202 bg-a27">All</button>
             <button class="font-space fw-600 size-12 text-c1c">Confirmed</button>
             <button class="font-space fw-600 size-12 text-c1c">Cancelled</button>

@@ -20,6 +20,7 @@
 
 .filter-tickets {
   display: flex;
+  justify-content: end;
   gap: 0;
 }
 
@@ -250,7 +251,20 @@ form input[disabled] {
 }
 
 .ticket-popup > div {
-  width: 60%;
+  width: 50%;
+
+  @media (width < 1024px) {
+    width: 60%;
+  }
+
+  @media (width < 768px) {
+    width: 80%;
+  }
+
+  @media (width < 640px) {
+    width: 100%;
+    padding: 2rem;
+  }
   /* transform: scale(80%); */
 }
 

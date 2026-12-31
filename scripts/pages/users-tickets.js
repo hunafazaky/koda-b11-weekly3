@@ -1,5 +1,5 @@
 const ticketPopUp = $(".ticket-popup");
-$(".exit-popup").on("click", function () {
+$(".hide-popup").on("click", function () {
   ticketPopUp.addClass("hide");
 });
 
