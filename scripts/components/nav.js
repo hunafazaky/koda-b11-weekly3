@@ -170,7 +170,8 @@ iconUser.classList.add("icon", "icon-user");
 toProfileMenu.append(iconUser, "Profile");
 
 const toLogOut = a.cloneNode();
-toLogOut.href = "/pages/auth/login.html";
+toLogOut.href = "#";
+toLogOut.setAttribute("id", "logout");
 toLogOut.classList.add(
   "font-space",
   "fw-600",
@@ -234,4 +235,12 @@ body.append(profilePopUp, overlayNavContainer);
 const userMenu = document.querySelector(".btn-user");
 userMenu.addEventListener("click", () => {
   profilePopUp.classList.toggle("hide");
+});
+
+document.querySelector("#logout").addEventListener("click", () => {
+  const confirmation = window.confirm("Do you want to remove Sign In data?");
+  if (confirmation) {
+    window.localStorage.removeItem("credential");
+    window.location.href = "/pages/auth/login.html";
+  }
 });
