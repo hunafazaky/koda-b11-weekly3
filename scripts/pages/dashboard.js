@@ -73,7 +73,12 @@ const url = new URL(window.location.href);
 $("li").each(function (el) {
   const menu = $(this).find("a");
   if (menu.attr("href") === url.pathname) {
+    const count = $(this).find("> span");
     $(this).addClass("bg-a27");
     menu.addClass("text-202");
+
+    if (count) {
+      count.addClass("text-202", "bg-2c3x16");
+    }
   }
 });
