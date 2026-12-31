@@ -1,4 +1,4 @@
-const adminSidebar = `<div class="admin-navigation">
+const adminSidebar = `<aside class="admin-navigation">
     <div class="admin-navigation-header">
       <p class="font-space fw-600 size-10 text-d9c text-uppercase letter-spacing-18">
         box office
@@ -66,7 +66,7 @@ const adminSidebar = `<div class="admin-navigation">
       <span class="icon icon-shield"></span>
       Signed in as admin
     </p>
-  </div>`;
+  </aside>`;
 $("#admin-sidebar").replaceWith(adminSidebar);
 
 const url = new URL(window.location.href);
