@@ -233,9 +233,11 @@ body.append(profilePopUp, overlayNavContainer);
 // Action when the button clicked
 // ==============================
 const userMenu = document.querySelector(".btn-user");
-userMenu.addEventListener("click", () => {
-  profilePopUp.classList.toggle("hide");
-});
+if (userMenu) {
+  userMenu.addEventListener("click", () => {
+    profilePopUp.classList.toggle("hide");
+  });
+}
 
 document.querySelector("#logout").addEventListener("click", () => {
   const confirmation = window.confirm("Do you want to remove Sign In data?");
