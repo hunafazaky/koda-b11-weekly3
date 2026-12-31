@@ -20,10 +20,66 @@
 
   <script type="module" src="/scripts/main.js"></script>
   <script type="module" src="/scripts/components/sidebar.js"></script>
+  <script type="module" src="/scripts/pages/admin-categories.js"></script>
 </head>
 
-<body>
-  <main>
+<body class="position-relative">
+  <div class="dialog-popup dialog-form">
+    <div>
+      <div class="popup-header card card-solid card-1 bg-dcd">
+        <p class="font-baloo fw-700 size-20 text-2c3">Add category</p>
+        <button type="button" href="/pages/users/tickets.html" class="btn exit-popup hide-popup bg-c9c p-10">
+          <span class="icon icon-x icon-mono"></span>
+        </button>
+      </div>
+      <div class="popup-main card card-solid card-1 bg-dcd">
+        <form id="add-category">
+          <div>
+            <label for="">Name</label>
+            <input type="text" name="" id="" placeholder="e.g. Documentary">
+          </div>
+          <div>
+            <p class="label-style">Preview</p>
+            <div class="poster-preview-box">
+              <p class="category-preview">
+                <img src="/assets/svg/tag-dark-14.svg" alt="svg">
+                Category name
+              </p>
+              <p class="font-space size-13 text-4e5">How this category looks on movie
+                cards and filters.</p>
+            </div>
+          </div>
+          <div>
+            <p class="label-style">Icon</p>
+            <div class="box-icon-container d-flex flex-justify-start">
+              <button type="button" class="btn box-icon selected">
+                <span class="icon icon-film icon-mono"></span>
+              </button>
+              <button type="button" class="btn box-icon">
+                <span class="icon icon-zap icon-mono"></span>
+              </button>
+            </div>
+          </div>
+          <div>
+            <p class="label-style">Color</p>
+            <div class="d-flex flex-justify-start">
+              <button type="button" class="btn box-color bg-d9c selected"></button>
+              <button type="button" class="btn box-color bg-e9e"></button>
+            </div>
+          </div>
+        </form>
+      </div>
+      <div class="popup-footer card card-solid card-1 bg-e9e">
+        <button type="button" form="add-category" class="btn bg-c9c font-space fw-600 size-14 text-2c3 hide-popup">
+          Cancel
+        </button>
+        <button type="submit" form="add-category" class="btn bg-a27 font-space fw-600 size-14 text-202">
+          Add category
+        </button>
+      </div>
+    </div>
+  </div>
+  <main class="min-h-100">
     <section class="admin-dashboard">
       <div id="admin-sidebar"></div>
       <div class="admin-display">
@@ -35,7 +91,7 @@
           </div>
           <div class="mt-auto d-flex flex-justify-end gap-10">
             <button type="button"
-              class="btn btn-1 py-8 px-14  font-space fw-600 size-13 text-202 bg-a27 text-with-icon">
+              class="btn show-popup btn-1 py-8 px-14 font-space fw-600 size-13 text-202 bg-a27 text-with-icon">
               <span class="icon icon-plus"></span>
               Add category</button>
           </div>

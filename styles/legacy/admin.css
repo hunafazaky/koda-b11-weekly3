@@ -496,17 +496,17 @@ td > div {
   border-radius: 50px;
 }
 
-.poster-icon-box {
+.box-icon-container {
   background-color: var(--E9E);
   border-radius: 14px;
   padding: 1rem;
 }
 
-.poster-gradient-box > button {
+.box-color-box > button {
   border: 2px solid var(--2C3x20);
 }
 
-.poster-icon {
+.box-icon {
   width: 3.8rem;
   aspect-ratio: 1/1;
   border-radius: 10px;
@@ -518,7 +518,7 @@ td > div {
   object-fit: contain;
 }
 
-.poster-gradient-active {
+.box-color-active {
   outline: 2px solid #2c3639;
   outline-offset: 2px;
 }
