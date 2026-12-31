@@ -36,10 +36,11 @@ async function fetchData(pageNum, genres) {
   return await res.json();
 }
 
+const container = document.querySelector("#movie-filter-genre-container");
+
 async function genres() {
   console.log(cleanData.moviesGenre.genres);
 
-  const container = document.querySelector("#movie-filter-genre-container");
   const movieFilterGenre = document.querySelector("#movie-filter-genre");
 
   cleanData.moviesGenre.genres.forEach((element) => {
@@ -80,7 +81,7 @@ async function movieShowing() {
     console.log("Current: ", currentAPIPage);
 
     try {
-      const data = await fetchData(currentAPIPage, "10751,12");
+      const data = await fetchData(currentAPIPage);
       console.log("data:", data);
 
       totalPage =
@@ -236,6 +237,16 @@ async function movieShowing() {
     pagination.append(last);
   }
 }
+
+// let selectedGenre = [];
+// container.addEventListener("click", (event) => {
+//   if (
+//     event.target.closest("span[id='movie-filter-genre']") &&
+//     event.target.hasAttribute("id")
+//   ) {
+//     console.log(event.target.getAttribute("id"));
+//   }
+// });
 
 await genres();
 await movieShowing();
