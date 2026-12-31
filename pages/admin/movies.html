@@ -23,8 +23,8 @@
   <script type="module" src="/scripts/pages/admin-movies.js"></script>
 </head>
 
-<body>
-  <div class="dialog-popup hide">
+<body class="position-relative">
+  <div class="dialog-popup">
     <div>
       <div class="popup-header card card-solid card-1 bg-dcd">
         <p class="font-baloo fw-700 size-20 text-2c3">Your ticket</p>
@@ -33,66 +33,115 @@
         </button>
       </div>
       <div class="popup-main card card-solid card-1 bg-dcd">
-        <div class="payment-receipt">
-          <div class="card card-solid card-1 bg-green-light bg-3f4 d-flex">
+        <form action="">
+          <div>
+            <label for="">Title</label>
+            <input type="text" name="" id="" placeholder="e.g. Midnight at Studio 9">
+          </div>
+          <div>
+            <label for="">Synopsis</label>
+            <textarea name="" id="" placeholder="A short hook customers will read on the movie card."></textarea>
+            <p class="input-note font-space size-12 text-4e5">Max 600 characters.</p>
+          </div>
+          <div class="form-horizontal">
             <div>
-              <p class="font-baloo text-dcd size-22 fw-700">Avengers: Doomsday</p>
-              <p class="font-space text-dcd size-12 fw-500">Tue, 22 Dec · 12:30</p>
+              <label for="">Duration</label>
+              <input type="text" name="" id="" placeholder="e.g. 112">
             </div>
-            <div class="confirmed-pill">Confirmed</div>
+            <div>
+              <label for="">Age Rating</label>
+              <select name="" id="">
+                <option value="">PG-13</option>
+              </select>
+            </div>
           </div>
-          <div class="card card-solid card-1 bg-dcd">
-            <p class="font-space text-4e5 size-10 fw-600 text-uppercase letter-spacing-10">Booking
-              code</p>
-            <p class="font-mono fw-700 size-22 text-2c3 letter-spacing-10">CP-DNKMN9</p>
-            <div class="receipt-info mb-14">
-
-              <div>
-                <p class="font-space text-4e5 size-10 fw-600 text-uppercase letter-spacing-10">Date</p>
-                <p class="font-space fw-600 size-16 text-2c3">Tuesday, 22 December 2026</p>
+          <div>
+            <label for="">Categories</label>
+            <div class="d-flex flex-justify-start gap-16 flex-wrap">
+              <div class="form-checkbox">
+                <input type="checkbox" name="" id="">
+                <label for="">Action</label>
               </div>
-              <div>
-                <p class="font-space text-4e5 size-10 fw-600 text-uppercase letter-spacing-10">Studio</p>
-                <p class="font-space fw-600 size-16 text-2c3">Studio 2 - Velvet Room</p>
+              <div class="form-checkbox">
+                <input type="checkbox" name="" id="">
+                <label for="">Comedy</label>
               </div>
-              <div>
-                <p class="font-space text-4e5 size-10 fw-600 text-uppercase letter-spacing-10">Payment method</p>
-                <p class="font-space fw-600 size-16 text-2c3">Card</p>
+              <div class="form-checkbox">
+                <input type="checkbox" name="" id="">
+                <label for="">Sci-Fi</label>
               </div>
-              <div>
-                <p class="font-space text-4e5 size-10 fw-600 text-uppercase letter-spacing-10">Seats</p>
-                <div class="seat-selected-list">
-                  <span class="btn-24 bg-2c3 text-dcd">D4</span>
-                  <span class="btn-24 bg-2c3 text-dcd">D5</span>
-                </div>
+              <div class="form-checkbox">
+                <input type="checkbox" name="" id="">
+                <label for="">Action</label>
               </div>
-              <div>
-                <p class="font-space text-4e5 size-10 fw-600 text-uppercase letter-spacing-10">Showtime</p>
-                <p class="font-space fw-600 size-16 text-2c3">12:30</p>
+              <div class="form-checkbox">
+                <input type="checkbox" name="" id="">
+                <label for="">Drama</label>
               </div>
-              <div>
-                <p class="font-space text-4e5 size-10 fw-600 text-uppercase letter-spacing-10">Total Paid</p>
-                <p class="font-space fw-600 size-16 text-2c3">Rp 72.000</p>
+              <div class="form-checkbox">
+                <input type="checkbox" name="" id="">
+                <label for="">Horror</label>
+              </div>
+              <div class="form-checkbox">
+                <input type="checkbox" name="" id="">
+                <label for="">Animation</label>
+              </div>
+              <div class="form-checkbox">
+                <input type="checkbox" name="" id="">
+                <label for="">Comedy</label>
+              </div>
+              <div class="form-checkbox">
+                <input type="checkbox" name="" id="">
+                <label for="">Sci-Fi</label>
+              </div>
+              <div class="form-checkbox">
+                <input type="checkbox" name="" id="">
+                <label for="">Sci-Fi</label>
               </div>
             </div>
-            <p class="receipt-total flex-between flex-align-center">
-              <span class="font-space size-14">
-                <span class="fw-600 text-2c3">2 seats × Rp 40.000 ·</span>
-                <span class="fw-700 text-3d5">POPCORN10 - Rp 8.000</span>
-              </span>
-              <span class="font-baloo fw-900 size-20 text-2c3">Rp 72.000</span>
-            </p>
-            <img class="barcode" src="/assets/images/barcode.png" alt="barcode">
-            <p class="font-space size-12 text-4e5 text-center">Show this code at the door and arrive 10 minutes
-              before
-              showtime.
-            </p>
           </div>
-        </div>
+          <div>
+            <label for="">Poster image</label>
+            <input type="file" name="" id="">
+          </div>
+          <div>
+            <label for="">Poster image URL <span class="fw-500 size-12 text-6f7">optional</span></label>
+            <input type="text" name="" id="" placeholder="https://example.com/poster.jpg">
+          </div>
+          <div>
+            <p class="label-style">Poster preview</p>
+            <div class="poster-preview-box">
+              <img src="/assets/pictures/poster-preview.png" alt="poster-preview">
+              <p class="font-space size-13 text-4e5">Icon "film" on the selected gradient.</p>
+            </div>
+          </div>
+          <div>
+            <p class="label-style">Poster Icon</p>
+            <div class="poster-icon-box flex-justify-start">
+              <button type="button" class="btn poster-icon bg-2c3">
+                <img src="/assets/svg/movie-light-18.svg" alt="svg-poster-icon">
+              </button>
+              <button type="button" class="btn poster-icon bg-c9c">
+                <img src="/assets/svg/bolt-dark-18.svg" alt="svg-poster-icon">
+              </button>
+            </div>
+          </div>
+          <div>
+            <p class="label-style">Poster gradient</p>
+            <div class="poster-gradient-box flex-justify-start">
+              <button type="button" class="btn poster-icon gradient-ff8-ff4 poster-gradient-active"></button>
+              <button type="button" class="btn poster-icon gradient-38e-16c"></button>
+            </div>
+          </div>
+          <div class="form-checkbox">
+            <input type="checkbox" name="" id="" class="accent-6fa">
+            <label for="" class="font-space fw-600 size-13 text-2c3">Show on Now Showing (visible to customers)</label>
+          </div>
+        </form>
       </div>
       <div class="popup-footer card card-solid card-1 bg-e9e">
-        <a class="btn bg-c9c font-space fw-600 size-14 text-2c3 hide-popup" href="/pages/users/tickets.html">Close</a>
-        <a class="btn bg-a27 font-space fw-600 size-14 text-202 icon-print" href="">Print ticket</a>
+        <button type="button" class="btn bg-c9c font-space fw-600 size-14 text-2c3 hide-popup">Cancel</button>
+        <button type="submit" class="btn bg-a27 font-space fw-600 size-14 text-202" href="">Add movie</button>
       </div>
     </div>
   </div>
@@ -108,7 +157,7 @@
             </p>
           </div>
           <div class="mt-auto d-flex flex-justify-end gap-10">
-            <button type="button"
+            <button type="button" id="add-movie"
               class="btn btn-1 py-8 px-14  font-space fw-600 size-13 text-202 bg-a27 text-with-icon">
               <span class="icon icon-plus"></span>
               Add movie</button>

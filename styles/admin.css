@@ -464,10 +464,12 @@ td > div {
   flex-direction: row;
   align-items: center;
   gap: 1.2rem;
+  margin-right: 1.2rem;
 }
 
 .form-checkbox > input[type="checkbox"] {
   display: block;
+  appearance: auto;
 }
 
 .form-checkbox > label,

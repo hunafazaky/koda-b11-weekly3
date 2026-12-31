@@ -509,6 +509,14 @@ footer {
   flex-wrap: wrap;
 }
 
+.flex-justify-start {
+  justify-content: start;
+  /* display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px; */
+}
+
 .flex-justify-end {
   justify-content: end;
 }

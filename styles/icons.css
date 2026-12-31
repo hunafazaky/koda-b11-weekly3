@@ -117,3 +117,7 @@
 .icon.icon-plus {
   mask-image: url(/assets/plus.svg);
 }
+
+.icon.icon-save {
+  mask-image: url(/assets/save.svg);
+}
