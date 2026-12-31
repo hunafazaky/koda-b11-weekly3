@@ -517,6 +517,15 @@ td > div {
   width: 3.8rem;
   aspect-ratio: 1/1;
   border-radius: 10px;
+  padding: 1rem;
+  color: var(--2C3);
+  background-color: var(--C9C);
+  border: 1px solid transparent;
+}
+
+.poster-icon.selected {
+  color: var(--D9C);
+  background-color: var(--2C3);
 }
 
 .poster-preview-box > img {

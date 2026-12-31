@@ -121,3 +121,31 @@
 .icon.icon-save {
   mask-image: url(/assets/save.svg);
 }
+
+.icon.icon-eye {
+  mask-image: url(/assets/eye.svg);
+}
+
+.icon.icon-eye-off {
+  mask-image: url(/assets/eye-off.svg);
+}
+
+.icon.icon-compass {
+  mask-image: url(/assets/compass.svg);
+}
+
+.icon.icon-activity {
+  mask-image: url(/assets/activity.svg);
+}
+
+.icon.icon-trash-2 {
+  mask-image: url(/assets/trash-2.svg);
+}
+
+.icon.icon-edit-3 {
+  mask-image: url(/assets/edit-3.svg);
+}
+
+.icon.icon-external-link {
+  mask-image: url(/assets/external-link.svg);
+}
