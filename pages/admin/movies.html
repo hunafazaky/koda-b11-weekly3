@@ -24,7 +24,7 @@
 </head>
 
 <body class="position-relative">
-  <div class="dialog-popup hide">
+  <div class="dialog-popup dialog-form hide">
     <div>
       <div class="popup-header card card-solid card-1 bg-dcd">
         <p class="font-baloo fw-700 size-20 text-2c3">Add movie</p>
@@ -107,8 +107,10 @@
             <input type="file" name="moviePoster" id="form-movie-poster">
           </div>
           <div>
-            <label for="form-movie-poster-url">Poster image URL <span
-                class="fw-500 size-12 text-6f7">optional</span></label>
+            <label for="form-movie-poster-url">
+              <span class="mr-10">Poster image URL</span>
+              <span class="fw-500 size-12 text-6f7">optional</span>
+            </label>
             <input type="text" name="moviePosterUrl" id="form-movie-poster-url"
               placeholder="https://example.com/poster.jpg">
           </div>
@@ -133,8 +135,8 @@
           <div>
             <p class="label-style">Poster gradient</p>
             <div class="poster-gradient-box d-flex flex-justify-start">
-              <button type="button" class="btn poster-icon gradient-ff8-ff4 poster-gradient-active"></button>
-              <button type="button" class="btn poster-icon gradient-38e-16c"></button>
+              <button type="button" class="btn gradient-ff8-ff4 poster-gradient selected"></button>
+              <button type="button" class="btn gradient-38e-16c poster-gradient"></button>
             </div>
           </div>
           <div class="form-checkbox">

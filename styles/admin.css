@@ -514,7 +514,8 @@ td > div {
   border: 2px solid var(--2C3x20);
 }
 
-.poster-icon {
+.poster-icon,
+.poster-gradient {
   width: 3.8rem;
   aspect-ratio: 1/1;
   border-radius: 10px;
@@ -529,15 +530,15 @@ td > div {
   background-color: var(--2C3);
 }
 
+.poster-gradient.selected {
+  outline: 2px solid #2c3639;
+  outline-offset: 2px;
+}
+
 .poster-preview-box > img {
   border-radius: 12px;
   height: 10.2rem;
   object-fit: contain;
-}
-
-.poster-gradient-active {
-  outline: 2px solid #2c3639;
-  outline-offset: 2px;
 }
 
 form.form-schedule-filter > div {

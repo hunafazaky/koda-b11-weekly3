@@ -28,7 +28,6 @@ data
   });
 
 async function fetchData(pageNum, genres) {
-  console.log("pagenum: ", pageNum);
   const res = await fetch(
     `https://api.themoviedb.org/3/discover/movie?include_adult=false&include_video=false&language=en-US&sort_by=popularity.desc&page=${pageNum}${genres ? "&with_genres=" + genres : ""}`,
     options
@@ -76,22 +75,13 @@ async function movieShowing() {
   let startingIndex = startingMovieId % limitAPI;
 
   do {
-    console.log(currentUIPage);
-    console.log(limitUI);
-    console.log("Current: ", currentAPIPage);
-
     try {
       const data = await fetchData(currentAPIPage);
-      console.log("data:", data);
 
       totalPage =
         data.total_pages > maxAPIPage
           ? Math.ceil((maxAPIPage * limitAPI) / limitUI)
           : Math.ceil(data.total_results / limitUI);
-
-      console.log(data.total_pages);
-      console.log(data.total_results / 6);
-      console.log(totalPage);
 
       currentUIPageMovies.push(
         ...data.results.slice(startingIndex, startingIndex + dataNeeded)
@@ -124,8 +114,6 @@ async function movieShowing() {
 
   movies.forEach((item) => {
     // Clone
-    console.log(item);
-
     const movieCard = temp.content.cloneNode(true);
     // Get Elements
     const genreContainer = movieCard.querySelector("#movie-genre-container");
@@ -237,16 +225,6 @@ async function movieShowing() {
     pagination.append(last);
   }
 }
-
-// let selectedGenre = [];
-// container.addEventListener("click", (event) => {
-//   if (
-//     event.target.closest("span[id='movie-filter-genre']") &&
-//     event.target.hasAttribute("id")
-//   ) {
-//     console.log(event.target.getAttribute("id"));
-//   }
-// });
 
 await genres();
 await movieShowing();
