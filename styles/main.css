@@ -186,77 +186,78 @@ form {
   display: flex;
   flex-direction: column;
   gap: 1.4rem;
+}
 
-  fieldset {
-    border: 1px solid rgba(44, 54, 57, 0.22);
-    border-radius: 14px;
-    padding: 3.3rem 1.5rem;
-    padding-bottom: 0.6rem;
+fieldset {
+  border: 1px solid rgba(44, 54, 57, 0.22);
+  border-radius: 14px;
+  padding: 3.3rem 1.5rem;
+  padding-bottom: 0.6rem;
+}
 
-    legend {
-      font-weight: 600;
-      font-size: 1.4rem;
-      line-height: 2.1rem;
-      letter-spacing: 0;
-    }
+fieldset legend {
+  font-weight: 600;
+  font-size: 1.4rem;
+  line-height: 2.1rem;
+  letter-spacing: 0;
+}
 
-    p {
-      margin: 1rem 0;
-    }
+fieldset p {
+  margin: 1rem 0;
+}
 
-    .genre-option {
-      display: inline-block;
-      padding: 0.5rem 0.8rem;
-      margin-bottom: 0.6rem;
+fieldset .genre-option {
+  display: inline-block;
+  padding: 0.5rem 0.8rem;
+  margin-bottom: 0.6rem;
+}
 
-      label {
-        line-height: 1.4rem;
-      }
-    }
-  }
+fieldset .genre-option label {
+  line-height: 1.4rem;
+}
 
-  div {
-    display: flex;
-    flex-direction: column;
-    gap: 0.6rem;
-  }
+form div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
 
-  label,
-  p.label-style {
-    font-family: var(--font-space);
-    font-weight: 600;
-    font-size: 1.4rem;
-    line-height: 2.1rem;
-    letter-spacing: 0;
-  }
+label,
+form .label-style {
+  font-family: var(--font-space);
+  font-weight: 600;
+  font-size: 1.4rem;
+  line-height: 2.1rem;
+  letter-spacing: 0;
+  color: var(--2C3);
+}
 
-  input,
-  select,
-  textarea {
-    background-color: var(--E9E);
-    border: 1px solid rgba(44, 54, 57, 0.22);
-    height: 4.4rem;
-    border-radius: 10px;
-    padding: 1.2rem 1.4rem;
-    font-size: 1.4rem;
-    letter-spacing: 0;
-  }
+form input,
+form select,
+form textarea {
+  background-color: var(--E9E);
+  border: 1px solid rgba(44, 54, 57, 0.22);
+  height: 4.4rem;
+  border-radius: 10px;
+  padding: 1.2rem 1.4rem;
+  font-size: 1.4rem;
+  letter-spacing: 0;
+}
 
-  textarea {
-    min-height: 10rem;
-  }
+form textarea {
+  min-height: 10rem;
+}
 
-  input {
-    line-height: 100%;
-  }
+form input {
+  line-height: 100%;
+}
 
-  input[type="checkbox"] {
-    display: none;
-  }
+form input[type="checkbox"] {
+  display: none;
+}
 
-  select {
-    line-height: 2rem;
-  }
+form select {
+  line-height: 2rem;
 }
 
 /* ============================== */
@@ -267,7 +268,6 @@ footer {
   font-family: var(--font-space);
   background-color: var(--202);
   color: var(--C1C);
-  /* height: 28.5rem; */
   padding: 4.5rem var(--gapx);
   padding-bottom: 1.8rem;
   display: flex;

@@ -33,7 +33,7 @@
         </button>
       </div>
       <div class="popup-main card card-solid card-1 bg-dcd">
-        <form action="">
+        <form id="add-movie">
           <div>
             <label for="">Title</label>
             <input type="text" name="" id="" placeholder="e.g. Midnight at Studio 9">
@@ -140,12 +140,16 @@
         </form>
       </div>
       <div class="popup-footer card card-solid card-1 bg-e9e">
-        <button type="button" class="btn bg-c9c font-space fw-600 size-14 text-2c3 hide-popup">Cancel</button>
-        <button type="submit" class="btn bg-a27 font-space fw-600 size-14 text-202" href="">Add movie</button>
+        <button type="button" form="add-movie" class="btn bg-c9c font-space fw-600 size-14 text-2c3 hide-popup">
+          Cancel
+        </button>
+        <button type="submit" form="add-movie" class="btn bg-a27 font-space fw-600 size-14 text-202">
+          Add movie
+        </button>
       </div>
     </div>
   </div>
-  <main>
+  <main class="min-h-100">
     <section class="admin-dashboard">
       <div id="admin-sidebar"></div>
       <div class="admin-display">

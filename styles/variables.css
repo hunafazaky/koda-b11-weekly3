@@ -575,6 +575,10 @@
   height: 100%;
 }
 
+.min-h-100 {
+  min-height: 100rem;
+}
+
 .h-40 {
   height: 4rem;
 }
