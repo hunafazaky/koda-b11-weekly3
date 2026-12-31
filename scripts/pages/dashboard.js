@@ -1,6 +1,6 @@
 const adminSidebar = `<div class="admin-navigation">
     <div class="admin-navigation-header">
-      <p class="font-space fw-600 size-10 text-d9c uppercase letter-2">
+      <p class="font-space fw-600 size-10 text-d9c text-uppercase letter-spacing-18">
         box office
       </p>
       <p class="font-baloo fw-700 size-20 text-dcd">CinePop</p>

@@ -113,3 +113,7 @@
 .icon.icon-menu {
   mask-image: url(/assets/menu.svg);
 }
+
+.icon.icon-plus {
+  mask-image: url(/assets/plus.svg);
+}

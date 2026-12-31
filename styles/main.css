@@ -509,6 +509,10 @@ footer {
   flex-wrap: wrap;
 }
 
+.flex-justify-end {
+  justify-content: end;
+}
+
 .flex-space-between {
   justify-content: space-between;
   align-items: center;
