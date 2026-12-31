@@ -27,9 +27,10 @@ data
     cleanData[prop] = item.value;
   });
 
-async function fetchData(pageNum) {
+async function fetchData(pageNum, genres) {
+  console.log("pagenum: ", pageNum);
   const res = await fetch(
-    `https://api.themoviedb.org/3/discover/movie?include_adult=true&page=${pageNum}`,
+    `https://api.themoviedb.org/3/discover/movie?include_adult=false&include_video=false&language=en-US&sort_by=popularity.desc&page=${pageNum}${genres ? "&with_genres=" + genres : ""}`,
     options
   );
   return await res.json();
@@ -74,15 +75,21 @@ async function movieShowing() {
   let startingIndex = startingMovieId % limitAPI;
 
   do {
+    console.log(currentUIPage);
+    console.log(limitUI);
+    console.log("Current: ", currentAPIPage);
+
     try {
-      const data = await fetchData(currentAPIPage);
+      const data = await fetchData(currentAPIPage, "10751,12");
       console.log("data:", data);
 
       totalPage =
-        Math.ceil(data.total_results / 6) > maxAPIPage
+        data.total_pages > maxAPIPage
           ? Math.ceil((maxAPIPage * limitAPI) / limitUI)
-          : Math.ceil(data.total_results / 6);
+          : Math.ceil(data.total_results / limitUI);
 
+      console.log(data.total_pages);
+      console.log(data.total_results / 6);
       console.log(totalPage);
 
       currentUIPageMovies.push(
@@ -98,7 +105,8 @@ async function movieShowing() {
     }
   } while (
     currentUIPageMovies.length < limitUI &&
-    currentAPIPage <= maxAPIPage
+    currentAPIPage <= maxAPIPage &&
+    currentAPIPage <= data.total_pages
   );
 
   // Fetch of 4 movies
