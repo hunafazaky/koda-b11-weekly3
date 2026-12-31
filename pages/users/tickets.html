@@ -15,10 +15,86 @@
 
   <link rel="stylesheet" href="/styles/users.css">
 
+  <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"
+    integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+
   <script type="module" src="/scripts/main.js"></script>
+  <script type="module" src="/scripts/pages/users-tickets.js"></script>
 </head>
 
-<body>
+<body class="position-relative">
+  <div class="ticket-popup hide">
+    <div>
+      <div class="popup-header card card-solid card-1 bg-dcd">
+        <p class="font-baloo fw-700 size-20 text-2c3">Your ticket</p>
+        <button type="button" href="/pages/users/tickets.html" class="btn exit-popup bg-c9c p-10">
+          <span class="icon icon-x icon-mono"></span>
+        </button>
+      </div>
+      <div class="popup-main card card-solid card-1 bg-dcd">
+        <div class="payment-receipt">
+          <div class="card card-solid card-1 bg-green-light bg-3f4 d-flex">
+            <div>
+              <p class="font-baloo text-dcd size-22 fw-700">Avengers: Doomsday</p>
+              <p class="font-space text-dcd size-12 fw-500">Tue, 22 Dec · 12:30</p>
+            </div>
+            <div class="confirmed-pill">Confirmed</div>
+          </div>
+          <div class="card card-solid card-1 bg-dcd">
+            <p class="font-space text-4e5 size-10 fw-600 text-uppercase letter-spacing-1">Booking
+              code</p>
+            <p class="font-mono fw-700 size-22 text-2c3 letter-spacing-1">CP-DNKMN9</p>
+            <div class="receipt-info mb-14">
+
+              <div>
+                <p class="font-space text-4e5 size-10 fw-600 text-uppercase letter-spacing-1">Date</p>
+                <p class="font-space fw-600 size-16 text-2c3">Tuesday, 22 December 2026</p>
+              </div>
+              <div>
+                <p class="font-space text-4e5 size-10 fw-600 text-uppercase letter-spacing-1">Studio</p>
+                <p class="font-space fw-600 size-16 text-2c3">Studio 2 - Velvet Room</p>
+              </div>
+              <div>
+                <p class="font-space text-4e5 size-10 fw-600 text-uppercase letter-spacing-1">Payment method</p>
+                <p class="font-space fw-600 size-16 text-2c3">Card</p>
+              </div>
+              <div>
+                <p class="font-space text-4e5 size-10 fw-600 text-uppercase letter-spacing-1">Seats</p>
+                <div class="seat-selected-list">
+                  <span class="btn-24 bg-2c3 text-dcd">D4</span>
+                  <span class="btn-24 bg-2c3 text-dcd">D5</span>
+                </div>
+              </div>
+              <div>
+                <p class="font-space text-4e5 size-10 fw-600 text-uppercase letter-spacing-1">Showtime</p>
+                <p class="font-space fw-600 size-16 text-2c3">12:30</p>
+              </div>
+              <div>
+                <p class="font-space text-4e5 size-10 fw-600 text-uppercase letter-spacing-1">Total Paid</p>
+                <p class="font-space fw-600 size-16 text-2c3">Rp 72.000</p>
+              </div>
+            </div>
+            <p class="receipt-total flex-between flex-align-center">
+              <span class="font-space size-14">
+                <span class="fw-600 text-2c3">2 seats × Rp 40.000 ·</span>
+                <span class="fw-700 text-3d5">POPCORN10 - Rp 8.000</span>
+              </span>
+              <span class="font-baloo fw-900 size-20 text-2c3">Rp 72.000</span>
+            </p>
+            <img class="barcode" src="/assets/images/barcode.png" alt="barcode">
+            <p class="font-space size-12 text-4e5 text-center">Show this code at the door and arrive 10 minutes
+              before
+              showtime.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="popup-footer card card-solid card-1 bg-e9e">
+        <a class="btn bg-c9c font-space fw-600 size-14 text-2c3" href="/pages/users/tickets.html">Close</a>
+        <a class="btn bg-a27 font-space fw-600 size-14 text-202 icon-print" href="">Print ticket</a>
+      </div>
+    </div>
+  </div>
   <main>
     <section class="d-flex-col gap-22">
       <div class="d-flex-col gap-12 w-100 my-25">
@@ -49,9 +125,9 @@
             </div>
             <div class="card bg-dcd">
               <h2 class="font-baloo fw-700 size-20 text-2c3 mb-10">Avengers: Doomsday</h2>
-              <p class="font-space fw-500 size-13 text-mute mb-6 text-4e5">Tue, 22 Dec 2026 · 12:30</p>
-              <p class="font-space fw-500 size-13 text-mute mb-6 text-4e5">Studio 2 - Velvet Room</p>
-              <p class="font-space fw-500 size-13 text-mute mb-6 text-4e5">Promo POPCORN10 · saved Rp 8.000</p>
+              <p class="font-space fw-500 size-13 text-4e5 mb-6 text-4e5">Tue, 22 Dec 2026 · 12:30</p>
+              <p class="font-space fw-500 size-13 text-4e5 mb-6 text-4e5">Studio 2 - Velvet Room</p>
+              <p class="font-space fw-500 size-13 text-4e5 mb-6 text-4e5">Promo POPCORN10 · saved Rp 8.000</p>
               <div class="seat-selected-list">
                 <span class="btn-24 bg-2c3 text-dcd">D4</span>
                 <span class="btn-24 bg-2c3 text-dcd">D5</span>
@@ -62,11 +138,11 @@
                   <p class="font-baloo fw-700 size-18 text-2c3">Rp 72.000</p>
                 </div>
                 <div>
-                  <a href="/pages/users/tickets-view.html"
-                    class="btn bg-c9c font-space fw-600 size-14 text-2c3 text-with-icon" href="">
+                  <button type="button" class="btn show-popup bg-c9c font-space fw-600 size-14 text-2c3 text-with-icon"
+                    href="">
                     <span class="icon icon-tag"></span>
                     View
-                    ticket</a>
+                    ticket</button>
                   <a class="btn bg-8a4 font-space fw-600 size-14 text-dcd text-with-icon" href="">
                     <span class="icon icon-x-circle"></span>
                     Cancel</a>
@@ -84,9 +160,9 @@
             </div>
             <div class="card bg-dcd">
               <h2 class="font-baloo fw-700 size-20 text-2c3 mb-10">Project Hail Mary</h2>
-              <p class="font-space fw-500 size-13 text-mute mb-6 text-4e5">Tue, 22 Dec 2026 · 19:30</p>
-              <p class="font-space fw-500 size-13 text-mute mb-6 text-4e5">Studio 2 - Velvet Room</p>
-              <p class="font-space fw-500 size-13 text-mute mb-6 text-4e5">Promo POPCORN10 · saved Rp 10.000</p>
+              <p class="font-space fw-500 size-13 text-4e5 mb-6 text-4e5">Tue, 22 Dec 2026 · 19:30</p>
+              <p class="font-space fw-500 size-13 text-4e5 mb-6 text-4e5">Studio 2 - Velvet Room</p>
+              <p class="font-space fw-500 size-13 text-4e5 mb-6 text-4e5">Promo POPCORN10 · saved Rp 10.000</p>
               <div class="seat-selected-list">
                 <span class="btn-24 bg-2c3 text-dcd">E7</span>
                 <span class="btn-24 bg-2c3 text-dcd">E8</span>
@@ -97,10 +173,11 @@
                   <p class="font-baloo fw-700 size-18 text-2c3">Rp 90.000</p>
                 </div>
                 <div>
-                  <a class="btn bg-c9c font-space fw-600 size-14 text-2c3 text-with-icon" href="">
+                  <button type="button" class="btn show-popup bg-c9c font-space fw-600 size-14 text-2c3 text-with-icon"
+                    href="">
                     <span class="icon icon-tag"></span>
                     View
-                    ticket</a>
+                    ticket</button>
                   <a class="btn bg-8a4 font-space fw-600 size-14 text-dcd text-with-icon" href="">
                     <span class="icon icon-x-circle"></span>
                     Cancel</a>
@@ -118,8 +195,8 @@
             </div>
             <div class="card bg-dcd">
               <h2 class="font-baloo fw-700 size-20 text-2c3 mb-10">Dune: Part Three</h2>
-              <p class="font-space fw-500 size-13 text-mute mb-6 text-4e5">Tue, 22 Dec 2026 · 16:00</p>
-              <p class="font-space fw-500 size-13 text-mute mb-6 text-4e5">Studio 2 - Velvet Room</p>
+              <p class="font-space fw-500 size-13 text-4e5 mb-6 text-4e5">Tue, 22 Dec 2026 · 16:00</p>
+              <p class="font-space fw-500 size-13 text-4e5 mb-6 text-4e5">Studio 2 - Velvet Room</p>
               <div class="seat-selected-list">
                 <span class="btn-24 bg-2c3 text-dcd">B4</span>
                 <span class="btn-24 bg-2c3 text-dcd">B5</span>
@@ -131,10 +208,11 @@
                   <p class="font-baloo fw-700 size-18 text-2c3">Rp 120.000</p>
                 </div>
                 <div>
-                  <a class="btn bg-c9c font-space fw-600 size-14 text-2c3 text-with-icon" href="">
+                  <button type="button" class="btn show-popup bg-c9c font-space fw-600 size-14 text-2c3 text-with-icon"
+                    href="">
                     <span class="icon icon-tag"></span>
                     View
-                    ticket</a>
+                    ticket</button>
                   <a class="btn bg-8a4 font-space fw-600 size-14 text-dcd text-with-icon" href="">
                     <span class="icon icon-x-circle"></span>
                     Cancel</a>
@@ -152,8 +230,8 @@
             </div>
             <div class="card bg-dcd">
               <h2 class="font-baloo fw-700 size-20 text-2c3 mb-10">Avengers: Doomsday</h2>
-              <p class="font-space fw-500 size-13 text-mute mb-6 text-4e5">Tue, 22 Dec 2026 · 12:30</p>
-              <p class="font-space fw-500 size-13 text-mute mb-6 text-4e5">Studio 2 - Velvet Room</p>
+              <p class="font-space fw-500 size-13 text-4e5 mb-6 text-4e5">Tue, 22 Dec 2026 · 12:30</p>
+              <p class="font-space fw-500 size-13 text-4e5 mb-6 text-4e5">Studio 2 - Velvet Room</p>
               <div class="seat-selected-list">
                 <span class="btn-24 bg-2c3 text-dcd">A5</span>
                 <span class="btn-24 bg-2c3 text-dcd">A6</span>
@@ -164,10 +242,11 @@
                   <p class="font-baloo fw-700 size-18 text-2c3">Rp 80.000</p>
                 </div>
                 <div>
-                  <a class="btn bg-c9c font-space fw-600 size-14 text-2c3 text-with-icon" href="">
+                  <button type="button" class="btn show-popup bg-c9c font-space fw-600 size-14 text-2c3 text-with-icon"
+                    href="">
                     <span class="icon icon-tag"></span>
                     View
-                    ticket</a>
+                    ticket</button>
                   <a class="btn bg-8a4 font-space fw-600 size-14 text-dcd text-with-icon" href="">
                     <span class="icon icon-x-circle"></span>
                     Cancel</a>

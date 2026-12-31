@@ -321,6 +321,10 @@
   font-weight: 500;
 }
 
+.letter-spacing-1 {
+  letter-spacing: 0.1rem;
+}
+
 /* FONT SIZE */
 .size-42 {
   font-size: 4.2rem;
@@ -332,6 +336,10 @@
 
 .size-24 {
   font-size: 2.4rem;
+}
+
+.size-22 {
+  font-size: 2.2rem;
 }
 
 .size-20 {
@@ -390,6 +398,10 @@
 /* PADDING */
 .p-16 {
   padding: 1.6rem;
+}
+
+.p-10 {
+  padding: 1rem;
 }
 
 .px-30 {
@@ -485,7 +497,7 @@
 }
 
 .gap-14 {
-  gap: 1.2rem;
+  gap: 1.4rem;
 }
 
 .gap-12 {
@@ -559,4 +571,8 @@
 
 .no-pointer {
   cursor: default !important;
+}
+
+.position-relative {
+  position: relative;
 }
