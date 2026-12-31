@@ -214,7 +214,7 @@ td > div {
   display: flex;
   justify-content: start;
   align-items: center;
-  gap: 2rem;
+  gap: 1rem;
 }
 
 .occupacy-bar {
@@ -225,9 +225,10 @@ td > div {
 }
 
 .poster-in-table {
-  height: 3.8rem;
-  width: auto;
+  width: 3.8rem;
+  height: auto;
   border-radius: 8px;
+  flex-shrink: 0;
 }
 
 .poster-in-toplist {
