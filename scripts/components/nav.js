@@ -210,10 +210,23 @@ burgerBtn.classList.add("icon", "icon-menu", "icon-mono", "mini-burger");
 nav.append(brand, navMenulist, burgerBtn);
 
 // ==============================
+// Triggering an overlay
+// ==============================
+const overlayNavContainer = div.cloneNode();
+overlayNavContainer.classList.add("overlay-container", "hide");
+
+burgerBtn.addEventListener("click", () => {
+  overlayNavContainer.classList.toggle("hide");
+  burgerBtn.classList.toggle("icon-menu");
+  burgerBtn.classList.toggle("icon-x");
+  navMenulist.classList.toggle("show");
+});
+
+// ==============================
 // Appending Navbar into Body
 // ==============================
 body.prepend(nav);
-body.append(profilePopUp);
+body.append(profilePopUp, overlayNavContainer);
 
 // ==============================
 // Action when the button clicked

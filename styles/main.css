@@ -43,7 +43,7 @@ nav {
   border-bottom: 1px solid color-mix(in srgb, var(--DCD) 16%, transparent);
   position: sticky;
   top: 0;
-  z-index: 1;
+  z-index: 2;
 }
 
 .nav-menulist {
@@ -52,24 +52,6 @@ nav {
   gap: 0.8rem;
   justify-content: center;
   align-items: center;
-
-  @media (width < 640px) {
-    flex-direction: column;
-    justify-content: start;
-    align-items: start;
-    padding: 2rem;
-    height: 100dvh;
-    width: 30rem;
-    background-color: var(--202);
-
-    position: absolute;
-    top: 0;
-    right: 0;
-  }
-}
-
-.nav-menulist > *:last-child {
-  margin-top: auto;
 }
 
 .mini-burger {
@@ -78,7 +60,7 @@ nav {
   display: none !important;
   color: var(--DCD);
 
-  @media (width < 640px) {
+  @media (width < 768px) {
     display: block !important;
   }
 }
@@ -114,7 +96,6 @@ nav {
   flex-direction: column;
   padding: 8px;
   gap: 2px;
-
   border-radius: 14px;
   border: 1px solid rgba(220, 215, 201, 0.16);
   box-shadow: 0 8px 20px 0 rgba(32, 40, 42, 0.22);
@@ -142,17 +123,60 @@ nav {
     gap: 20px;
   }
 
-  /* .profile-popup {
-    top: 140px;
-  } */
-}
-
-@media (width < 640px) {
-  .profile-popup {
+  .overlay-container {
+    position: fixed;
+    inset: 0;
     z-index: 1;
+    background-color: color-mix(in srgb, var(--202) 80%, transparent);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: max-content;
+  }
+
+  .nav-menulist {
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: 2rem;
+    padding-top: 7rem;
+    height: 100dvh;
+    width: 30rem;
+    background-color: var(--202);
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-left: 1px solid color-mix(in srgb, var(--DCD) 16%, transparent);
+    display: none;
+  }
+
+  .nav-menulist.show {
+    display: flex;
+  }
+
+  .nav-menulist > a {
+    width: 100%;
+    justify-content: start;
+  }
+
+  .nav-menulist > button {
+    width: 100%;
+    margin-top: auto;
+  }
+
+  .nav-menulist > button > div:last-child {
+    margin-left: auto;
+  }
+
+  .profile-popup {
+    z-index: 2;
     top: auto;
     bottom: 8rem;
   }
+
+  /* .profile-popup {
+    top: 140px;
+  } */
 }
 
 /* ============================== */
@@ -457,6 +481,15 @@ footer {
 .d-flex-col {
   display: flex;
   flex-direction: column;
+}
+
+@media (width < 768px) {
+  .mobile-flex-col {
+    display: flex;
+    flex-direction: column !important;
+    align-items: start !important;
+    gap: 4rem;
+  }
 }
 
 .flex-1 {

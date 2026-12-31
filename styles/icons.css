@@ -106,6 +106,10 @@
   mask-image: url(/assets/x-circle.svg);
 }
 
+.icon.icon-x {
+  mask-image: url(/assets/x.svg);
+}
+
 .icon.icon-menu {
   mask-image: url(/assets/menu.svg);
 }
