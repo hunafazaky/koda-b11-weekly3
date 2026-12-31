@@ -27,7 +27,7 @@
   <div class="dialog-popup hide">
     <div>
       <div class="popup-header card card-solid card-1 bg-dcd">
-        <p class="font-baloo fw-700 size-20 text-2c3">Your ticket</p>
+        <p class="font-baloo fw-700 size-20 text-2c3">Add movie</p>
         <button type="button" href="/pages/users/tickets.html" class="btn exit-popup hide-popup bg-c9c p-10">
           <span class="icon icon-x icon-mono"></span>
         </button>
@@ -35,83 +35,87 @@
       <div class="popup-main card card-solid card-1 bg-dcd">
         <form id="add-movie">
           <div>
-            <label for="">Title</label>
-            <input type="text" name="" id="" placeholder="e.g. Midnight at Studio 9">
+            <label for="form-movie-title">Title</label>
+            <input type="text" name="movieTitle" id="form-movie-title" placeholder="e.g. Midnight at Studio 9">
           </div>
           <div>
-            <label for="">Synopsis</label>
-            <textarea name="" id="" placeholder="A short hook customers will read on the movie card."></textarea>
+            <label for="form-movie-synopsis">Synopsis</label>
+            <textarea name="movieSynopsis" id="form-movie-synopsis"
+              placeholder="A short hook customers will read on the movie card."></textarea>
             <p class="input-note font-space size-12 text-4e5">Max 600 characters.</p>
           </div>
           <div class="form-horizontal">
             <div>
-              <label for="">Duration</label>
-              <input type="text" name="" id="" placeholder="e.g. 112">
+              <label for="form-movie-duration">Duration (minutes)</label>
+              <input type="text" name="movieDuration" id="form-movie-duration" placeholder="e.g. 112">
             </div>
             <div>
-              <label for="">Age Rating</label>
-              <select name="" id="">
-                <option value="">PG-13</option>
+              <label for="form-movie-rating">Age Rating</label>
+              <select name="movieRating" id="form-movie-rating">
+                <option value="pg-13">PG-13</option>
+                <option value="r">R</option>
               </select>
             </div>
           </div>
           <div>
-            <label for="">Categories</label>
+            <p class="label-style">Categories</p>
             <div class="d-flex flex-justify-start gap-16 flex-wrap">
               <div class="form-checkbox">
-                <input type="checkbox" name="" id="">
-                <label for="">Action</label>
+                <input type="checkbox" name="movieCategories" id="cat-action" value="action">
+                <label for="cat-action">Action</label>
               </div>
               <div class="form-checkbox">
-                <input type="checkbox" name="" id="">
-                <label for="">Comedy</label>
+                <input type="checkbox" name="movieCategories" id="cat-comedy" value="comedy">
+                <label for="cat-comedy">Comedy</label>
               </div>
               <div class="form-checkbox">
-                <input type="checkbox" name="" id="">
-                <label for="">Sci-Fi</label>
+                <input type="checkbox" name="movieCategories" id="cat-sci-fi" value="sci-fi">
+                <label for="cat-sci-fi">Sci-Fi</label>
               </div>
               <div class="form-checkbox">
-                <input type="checkbox" name="" id="">
-                <label for="">Action</label>
+                <input type="checkbox" name="movieCategories" id="cat-drama" value="drama">
+                <label for="cat-drama">Drama</label>
               </div>
               <div class="form-checkbox">
-                <input type="checkbox" name="" id="">
-                <label for="">Drama</label>
+                <input type="checkbox" name="movieCategories" id="cat-horror" value="horror">
+                <label for="cat-horror">Horror</label>
               </div>
               <div class="form-checkbox">
-                <input type="checkbox" name="" id="">
-                <label for="">Horror</label>
+                <input type="checkbox" name="movieCategories" id="cat-animation" value="animation">
+                <label for="cat-animation">Animation</label>
               </div>
               <div class="form-checkbox">
-                <input type="checkbox" name="" id="">
-                <label for="">Animation</label>
+                <input type="checkbox" name="movieCategories" id="cat-adventure" value="adventure">
+                <label for="cat-adventure">Adventure</label>
               </div>
               <div class="form-checkbox">
-                <input type="checkbox" name="" id="">
-                <label for="">Comedy</label>
+                <input type="checkbox" name="movieCategories" id="cat-romance" value="romance">
+                <label for="cat-romance">Romance</label>
               </div>
               <div class="form-checkbox">
-                <input type="checkbox" name="" id="">
-                <label for="">Sci-Fi</label>
+                <input type="checkbox" name="movieCategories" id="cat-thriller" value="thriller">
+                <label for="cat-thriller">Thriller</label>
               </div>
               <div class="form-checkbox">
-                <input type="checkbox" name="" id="">
-                <label for="">Sci-Fi</label>
+                <input type="checkbox" name="movieCategories" id="cat-crime" value="crime">
+                <label for="cat-crime">Crime</label>
               </div>
             </div>
           </div>
           <div>
-            <label for="">Poster image</label>
-            <input type="file" name="" id="">
+            <label for="form-movie-poster">Poster image</label>
+            <input type="file" name="moviePoster" id="form-movie-poster">
           </div>
           <div>
-            <label for="">Poster image URL <span class="fw-500 size-12 text-6f7">optional</span></label>
-            <input type="text" name="" id="" placeholder="https://example.com/poster.jpg">
+            <label for="form-movie-poster-url">Poster image URL <span
+                class="fw-500 size-12 text-6f7">optional</span></label>
+            <input type="text" name="moviePosterUrl" id="form-movie-poster-url"
+              placeholder="https://example.com/poster.jpg">
           </div>
           <div>
             <p class="label-style">Poster preview</p>
             <div class="poster-preview-box">
-              <img src="/assets/pictures/poster-preview.png" alt="poster-preview">
+              <img src="/assets/images/poster-preview.png" alt="poster-preview">
               <p class="font-space size-13 text-4e5">Icon "film" on the selected gradient.</p>
             </div>
           </div>
@@ -134,8 +138,9 @@
             </div>
           </div>
           <div class="form-checkbox">
-            <input type="checkbox" name="" id="" class="accent-6fa">
-            <label for="" class="font-space fw-600 size-13 text-2c3">Show on Now Showing (visible to customers)</label>
+            <input type="checkbox" name="movieStatus" id="form-movie-status" class="accent-6fa">
+            <label for="form-movie-status" class="font-space fw-600 size-13 text-2c3">Show on Now Showing (visible to
+              customers)</label>
           </div>
         </form>
       </div>
