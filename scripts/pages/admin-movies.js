@@ -1,5 +1,8 @@
-const dialog = $(".dialog-popup");
+const addMoviePopUp = $(".dialog-popup");
+$(".hide-popup").on("click", function () {
+  addMoviePopUp.addClass("hide");
+});
 
-$("#add-movie").on("click", function (params) {
-  dialog.removeClass("hide");
+$(".show-popup").on("click", function () {
+  addMoviePopUp.removeClass("hide");
 });
