@@ -1,4 +1,4 @@
-const ticketPopUp = $(".ticket-popup");
+const ticketPopUp = $(".dialog-popup");
 $(".hide-popup").on("click", function () {
   ticketPopUp.addClass("hide");
 });
