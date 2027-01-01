@@ -20,138 +20,104 @@
 
   <script type="module" src="/scripts/main.js"></script>
   <script type="module" src="/scripts/components/sidebar.js"></script>
+  <script type="module" src="/scripts/utils/dialog.js"></script>
   <script type="module" src="/scripts/pages/admin-schedules.js"></script>
 </head>
 
 <body class="position-relative">
-  <div class="dialog-popup dialog-form hide">
+  <div class="dialog-popup dialog-confirmation hide">
     <div>
       <div class="popup-header card card-2 bg-dcd">
-        <p class="font-baloo fw-700 size-20 text-2c3">Add movie</p>
-        <button type="button" href="/pages/users/tickets.html" class="btn exit-popup hide-popup bg-c9c p-10">
+        <p class="font-baloo fw-700 size-20 text-2c3">Delete showtime?</p>
+        <button type="button" href="/pages/users/tickets.html"
+          class="btn exit-popup hide-dialog-confirmation bg-c9c p-10">
           <span class="icon icon-x icon-mono"></span>
         </button>
       </div>
       <div class="popup-main card card-solid card-1 bg-dcd">
-        <form id="add-movie">
-          <div>
-            <label for="form-movie-title">Title</label>
-            <input type="text" name="movieTitle" id="form-movie-title" placeholder="e.g. Midnight at Studio 9">
-          </div>
-          <div>
-            <label for="form-movie-synopsis">Synopsis</label>
-            <textarea name="movieSynopsis" id="form-movie-synopsis"
-              placeholder="A short hook customers will read on the movie card."></textarea>
-            <p class="input-note font-space size-12 text-4e5">Max 600 characters.</p>
-          </div>
+        <p class="font-space size-16 text-2c3">
+          Delete <span class="fw-700">Avengers: Doomsday</span> at <span class="fw-700">18:00</span> on Wed, 30 Dec
+          2026 (Studio 1 - Popcorn Hall)? This cannot be undone.
+          Past cancelled bookings keep their ticket history.
+        </p>
+      </div>
+      <div class="popup-footer card card-solid card-2 bg-e9e">
+        <button type="button" form="add-studio"
+          class="btn bg-c9c font-space fw-600 size-14 text-2c3 hide-dialog-confirmation">
+          Cancel
+        </button>
+        <button type="submit" form="add-studio" class="btn bg-8a4 font-space fw-600 size-14 text-dcd">
+          Delete showtime
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="dialog-popup dialog-form hide">
+    <div>
+      <div class="popup-header card card-2 bg-dcd">
+        <p class="font-baloo fw-700 size-20 text-2c3 text-with-icon">
+          <span class="icon icon-calendar"></span>
+          Add showtime
+        </p>
+        <button type="button" href="/pages/users/tickets.html" class="btn exit-popup hide-dialog-form bg-c9c p-10">
+          <span class="icon icon-x icon-mono"></span>
+        </button>
+      </div>
+      <div class="popup-main card card-solid card-1 bg-dcd">
+        <p class="form-warning">
+          <span class="icon icon-alert-triangle"></span>
+          <span>
+            Overlaps with <strong> Clayface </strong> at 18:00 (Fri, 18 Dec) in this studio. Pick another time or
+            studio.
+          </span>
+        </p>
+        <form id="add-schedule">
           <div class="form-horizontal">
             <div>
-              <label for="form-movie-duration">Duration (minutes)</label>
-              <input type="text" name="movieDuration" id="form-movie-duration" placeholder="e.g. 112">
+              <label for="form-movie-rating">Movie</label>
+              <select name="movieRating" id="form-movie-rating">
+                <option value="pg-13">PG-13</option>
+                <option value="r">R</option>
+              </select>
             </div>
             <div>
-              <label for="form-movie-rating">Age Rating</label>
+              <label for="form-movie-rating">Studio</label>
               <select name="movieRating" id="form-movie-rating">
                 <option value="pg-13">PG-13</option>
                 <option value="r">R</option>
               </select>
             </div>
           </div>
-          <div>
-            <p class="label-style">Categories</p>
-            <div class="d-flex flex-justify-start gap-16 flex-wrap">
-              <div class="form-checkbox">
-                <input type="checkbox" name="movieCategories" id="cat-action" value="action">
-                <label for="cat-action">Action</label>
-              </div>
-              <div class="form-checkbox">
-                <input type="checkbox" name="movieCategories" id="cat-comedy" value="comedy">
-                <label for="cat-comedy">Comedy</label>
-              </div>
-              <div class="form-checkbox">
-                <input type="checkbox" name="movieCategories" id="cat-sci-fi" value="sci-fi">
-                <label for="cat-sci-fi">Sci-Fi</label>
-              </div>
-              <div class="form-checkbox">
-                <input type="checkbox" name="movieCategories" id="cat-drama" value="drama">
-                <label for="cat-drama">Drama</label>
-              </div>
-              <div class="form-checkbox">
-                <input type="checkbox" name="movieCategories" id="cat-horror" value="horror">
-                <label for="cat-horror">Horror</label>
-              </div>
-              <div class="form-checkbox">
-                <input type="checkbox" name="movieCategories" id="cat-animation" value="animation">
-                <label for="cat-animation">Animation</label>
-              </div>
-              <div class="form-checkbox">
-                <input type="checkbox" name="movieCategories" id="cat-adventure" value="adventure">
-                <label for="cat-adventure">Adventure</label>
-              </div>
-              <div class="form-checkbox">
-                <input type="checkbox" name="movieCategories" id="cat-romance" value="romance">
-                <label for="cat-romance">Romance</label>
-              </div>
-              <div class="form-checkbox">
-                <input type="checkbox" name="movieCategories" id="cat-thriller" value="thriller">
-                <label for="cat-thriller">Thriller</label>
-              </div>
-              <div class="form-checkbox">
-                <input type="checkbox" name="movieCategories" id="cat-crime" value="crime">
-                <label for="cat-crime">Crime</label>
-              </div>
+          <div class="form-horizontal">
+            <div>
+              <label for="form-movie-rating">Date</label>
+              <input type="date" name="" id="">
+            </div>
+            <div>
+              <label for="form-movie-rating">Time</label>
+              <input type="time" name="" id="">
             </div>
           </div>
-          <div>
-            <label for="form-movie-poster">Poster image</label>
-            <input type="file" name="moviePoster" id="form-movie-poster">
-          </div>
-          <div>
-            <label for="form-movie-poster-url">
-              <span class="mr-10">Poster image URL</span>
-              <span class="fw-500 size-12 text-6f7">optional</span>
-            </label>
-            <input type="text" name="moviePosterUrl" id="form-movie-poster-url"
-              placeholder="https://example.com/poster.jpg">
-          </div>
-          <div>
-            <p class="label-style">Poster preview</p>
-            <div class="preview-container">
-              <img src="/assets/images/poster-preview.png" alt="poster-preview">
-              <p class="font-space size-13 text-4e5">Icon "film" on the selected gradient.</p>
+          <div class="form-horizontal">
+            <div>
+              <label for="form-movie-rating">Ticket price (Rp)</label>
+              <input type="number" name="" id="">
             </div>
+            <div></div>
           </div>
-          <div>
-            <p class="label-style">Poster Icon</p>
-            <div class="box-icon-container d-flex flex-justify-start">
-              <button type="button" class="btn box-icon selected">
-                <span class="icon icon-film icon-mono"></span>
-              </button>
-              <button type="button" class="btn box-icon">
-                <span class="icon icon-zap icon-mono"></span>
-              </button>
-            </div>
-          </div>
-          <div>
-            <p class="label-style">Poster gradient</p>
-            <div class="box-color-box d-flex flex-justify-start">
-              <button type="button" class="btn gradient-ff8-ff4 box-color selected"></button>
-              <button type="button" class="btn gradient-38e-16c box-color"></button>
-            </div>
-          </div>
-          <div class="form-checkbox">
-            <input type="checkbox" name="movieStatus" id="form-movie-status" class="accent-6fa">
-            <label for="form-movie-status" class="font-space fw-600 size-13 text-2c3">Show on Now Showing (visible to
-              customers)</label>
-          </div>
+          <p class="font-space size-13 text-4e5">A showtime blocks its studio for the movie’s full duration. Slots may
+            run back-to-back, but they
+            may not overlap.</p>
         </form>
       </div>
       <div class="popup-footer card card-solid card-2 bg-e9e">
-        <button type="button" form="add-movie" class="btn bg-c9c font-space fw-600 size-14 text-2c3 hide-popup">
+        <button type="button" form="add-schedule"
+          class="btn bg-c9c font-space fw-600 size-14 text-2c3 hide-dialog-form">
           Cancel
         </button>
-        <button type="submit" form="add-movie" class="btn bg-a27 font-space fw-600 size-14 text-202">
-          Add movie
+        <button type="submit" form="add-schedule" class="btn bg-a27 font-space fw-600 size-14 text-202">
+          <span class="icon icon-save"></span>
+          Add showtime
         </button>
       </div>
     </div>
@@ -169,7 +135,7 @@
           </div>
           <div class="mt-auto d-flex flex-justify-end gap-10">
             <button type="button"
-              class="btn show-popup btn-1 py-8 px-14 font-space fw-600 size-13 text-202 bg-a27 text-with-icon">
+              class="btn show-dialog-form btn-1 py-8 px-14 font-space fw-600 size-13 text-202 bg-a27 text-with-icon">
               <span class="icon icon-plus"></span>
               Add schedule</button>
           </div>
@@ -178,7 +144,7 @@
           <div>
             <div class="card card-solid card-2 bg-dcd">
               <div>
-                <form action="" class="form-schedule-filter">
+                <form id="filter-schedule" class="form-schedule-filter">
                   <div>
                     <label for="">Movie</label>
                     <select name="" id="">
@@ -202,8 +168,8 @@
                     <input type="date" name="" id="">
                   </div>
                   <div>
-                    <button type="reset">
-                      <img src="/assets/svg/spin-dark-14.svg" alt="svg-icon">
+                    <button type="reset" class="btn btn-4">
+                      <span class="icon icon-rotate-ccw"></span>
                       Clear</button>
                   </div>
                 </form>
@@ -241,11 +207,11 @@
                       </td>
                       <td>
                         <div class="table-content-pills">
-                          <button type="button" class="btn btn-edit">
-                            <img src="/assets/svg/edit-dark-14.svg" alt="svg-icon">
+                          <button type="button" class="btn btn-edit text-with-icon">
+                            <span class="icon icon-edit-3"></span>
                             Edit</button>
-                          <button type="button" class="btn btn-delete">
-                            <img src="/assets/svg/trash-light-14.svg" alt="svg-icon">
+                          <button type="button" class="btn btn-delete text-with-icon show-dialog-confirmation">
+                            <span class="icon icon-trash-2"></span>
                             Delete</button>
                         </div>
                       </td>
@@ -272,11 +238,11 @@
                       </td>
                       <td>
                         <div class="table-content-pills">
-                          <button type="button" class="btn btn-edit">
-                            <img src="/assets/svg/edit-dark-14.svg" alt="svg-icon">
+                          <button type="button" class="btn btn-edit text-with-icon">
+                            <span class="icon icon-edit-3"></span>
                             Edit</button>
-                          <button type="button" class="btn btn-delete">
-                            <img src="/assets/svg/trash-light-14.svg" alt="svg-icon">
+                          <button type="button" class="btn btn-delete text-with-icon show-dialog-confirmation">
+                            <span class="icon icon-trash-2"></span>
                             Delete</button>
                         </div>
                       </td>

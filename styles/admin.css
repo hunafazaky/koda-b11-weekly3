@@ -441,13 +441,6 @@ td > div {
   cursor: default;
 }
 
-.form-schedule-filter {
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: end;
-  margin: 0;
-}
-
 .form-horizontal {
   display: flex;
   flex-direction: row;
@@ -549,27 +542,44 @@ td > div {
   object-fit: contain;
 }
 
-form.form-schedule-filter > div {
+.form-schedule-filter {
+  display: flex;
+  flex-direction: row;
   width: 100%;
+  justify-content: space-evenly;
+  gap: 1rem;
+  align-items: stretch;
+  margin: 0;
 }
 
-form.form-schedule-filter {
+.form-schedule-filter > div {
+  flex: 1;
+}
+
+.form-schedule-filter > div:last-child {
+  /* background-color: blue; */
+  margin-top: auto;
+  max-width: fit-content;
+  flex: content;
+}
+
+.form-schedule-filter {
   margin-bottom: 1.6rem;
 }
 
-form.form-schedule-filter > div:has(> button) {
+.form-schedule-filter > div:has(> button) {
   width: fit-content;
 }
 
-form.form-schedule-filter select,
-form.form-schedule-filter input {
+.form-schedule-filter select,
+.form-schedule-filter input {
   height: 3.8rem;
   line-height: 1.4;
   font-size: 1.3rem;
   padding: 0.8rem 1.2rem;
 }
 
-form.form-schedule-filter button {
+.form-schedule-filter button {
   margin: 0;
   padding: 0;
   height: 3rem;
@@ -582,6 +592,25 @@ form.form-schedule-filter button {
   font-size: 1.3rem;
   color: var(--2C3);
   background-color: transparent;
+}
+
+.form-warning {
+  padding: 1.2rem 1.6rem;
+  background-color: var(--E7D);
+  border-radius: 10px;
+  border-left: 3px solid var(--8A4);
+  font-family: var(--font-space);
+  font-weight: 600;
+  font-size: 1.3rem;
+  color: var(--5E2);
+
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.4rem;
+}
+
+.form-warning > strong {
+  font-weight: 900;
 }
 
 .table-user-profile-image {

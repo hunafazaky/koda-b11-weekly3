@@ -138,6 +138,14 @@
   border: 1px solid color-mix(in srgb, var(--2C3) 20%, transparent);
 }
 
+.btn.btn-4 {
+  font-size: 1.3rem;
+  padding: 0.8rem 1.4rem;
+  color: var(--2C3);
+  background-color: transparent;
+  border: 1px solid color-mix(in srgb, var(--2C3) 24%, transparent);
+}
+
 .btn.btn-3.active {
   color: var(--DCD);
   background-color: var(--2C3);

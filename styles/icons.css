@@ -149,3 +149,7 @@
 .icon.icon-external-link {
   mask-image: url(/assets/external-link.svg);
 }
+
+.icon.icon-alert-triangle {
+  mask-image: url(/assets/alert-triangle.svg);
+}
