@@ -153,3 +153,11 @@
 .icon.icon-alert-triangle {
   mask-image: url(/assets/alert-triangle.svg);
 }
+
+.icon.icon-play {
+  mask-image: url(/assets/play.svg);
+}
+
+.icon.icon-pause {
+  mask-image: url(/assets/pause.svg);
+}

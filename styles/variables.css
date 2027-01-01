@@ -160,6 +160,10 @@
   background-color: var(--2C3x) !important;
 }
 
+.bg-2c3x10 {
+  background-color: #2c36391a !important;
+}
+
 .bg-2c3x20 {
   background-color: var(--2C3x20) !important;
 }
