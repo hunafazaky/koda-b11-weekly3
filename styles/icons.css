@@ -181,3 +181,11 @@
 .icon.icon-lock {
   mask-image: url(/assets/lock.svg);
 }
+
+.icon.icon-credit-card {
+  mask-image: url(/assets/credit-card.svg);
+}
+
+.icon.icon-smartphone {
+  mask-image: url(/assets/smartphone.svg);
+}
