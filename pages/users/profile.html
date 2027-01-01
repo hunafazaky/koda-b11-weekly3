@@ -21,68 +21,38 @@
 
 <body>
   <main>
-    <section>
-      <div class="user-tickets-header">
-        <div>
-          <div class="welcome-btn font-space fw-600 size-12 text-d9c uppercase btn-28 bg-blur-2">
-            <p><svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M10.8499 11.3927V10.3077C10.8499 9.73218 10.6213 9.18023 10.2143 8.77327C9.80739 8.36632 9.25544 8.1377 8.67992 8.1377H4.33992C3.7644 8.1377 3.21245 8.36632 2.8055 8.77327C2.39855 9.18023 2.16992 9.73218 2.16992 10.3077V11.3927"
-                  stroke-width="1.085" stroke-linecap="round" stroke-linejoin="round" stroke="#D9C8B5" />
-                <path
-                  d="M8.68009 3.79744C8.68009 4.9959 7.70855 5.96744 6.51009 5.96744C5.31163 5.96744 4.34009 4.9959 4.34009 3.79744C4.34009 2.59898 5.31163 1.62744 6.51009 1.62744C7.70855 1.62744 8.68009 2.59898 8.68009 3.79744Z"
-                  stroke-width="1.085" stroke-linecap="round" stroke-linejoin="round" stroke="#D9C8B5" />
-              </svg>
-              My account</p>
-          </div>
-          <h1 class="font-baloo fw-700 size-42 text-dcd">Your profile</h1>
-          <p class="font-space size-14 text-c1c">Update your personal details, photo, email address, and password.
-          </p>
-        </div>
-        <div>
-          <a href="/index.html" class="btn-40 p-12-20 font-space text-dcd bg-blur icon-arrow-left-light-md">Back to
-            movies</a>
-        </div>
+    <section class="d-flex-col gap-22">
+      <div class="d-flex-col gap-12 w-100 mt-25">
+        <span class="badge badge-1">
+          <span class="icon icon-user"></span>
+          my account
+        </span>
+        <h1 class="font-baloo fw-700 size-38 line-44 text-dcd">Your Profile</h1>
+        <p class="font-space size-15 line-24 text-c1c d-flex flex-space-between mobile-flex-col">
+          <span>Update your personal details, photo, email address, and password.</span>
+          <a href="/pages/movies/browse.html" class="btn btn-2 size-13 py-8 px-14 text-dcd">
+            <span class="icon icon-arrow-left"></span>
+            Back to movies
+          </a>
+        </p>
       </div>
       <div class="user-profile-main">
         <div>
-          <div class="card bg-dcd personal-card">
-            <div>
+          <div class="card card-solid card-2 bg-dcd personal-card">
+            <div class="profile-picture">
               <img src="/assets/images/profile-picture.png" alt="profile-picture">
             </div>
-            <p class="font-baloo fw-700 size-24 text-2c3">Bruce</p>
-            <p class="font-space size-14 text-4e5">bruce@cinepop.net</p>
-            <p class="font-space fw-700 size-12 py-4 px-10 rounded bg-d9c text-6f5">
-              <svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M9.1167 9.5724V8.66074C9.1167 8.17716 8.9246 7.71339 8.58266 7.37144C8.24071 7.0295 7.77694 6.8374 7.29336 6.8374H3.6467C3.16312 6.8374 2.69935 7.0295 2.35741 7.37144C2.01546 7.71339 1.82336 8.17716 1.82336 8.66074V9.5724"
-                  stroke-width="0.911667" stroke-linecap="round" stroke-linejoin="round" stroke="#6F523A" />
-                <path
-                  d="M7.29244 3.19059C7.29244 4.19736 6.47629 5.01351 5.46952 5.01351C4.46275 5.01351 3.64661 4.19736 3.64661 3.19059C3.64661 2.18382 4.46275 1.36768 5.46952 1.36768C6.47629 1.36768 7.29244 2.18382 7.29244 3.19059Z"
-                  stroke-width="0.911667" stroke-linecap="round" stroke-linejoin="round" stroke="#6F523A" />
-              </svg>
+            <div class="d-flex-col flex-full-center gap-6">
+              <p class="font-baloo fw-700 size-24 text-2c3">Bruce</p>
+              <p class="font-space size-13 text-4e5">bruce@cinepop.net</p>
+            </div>
+            <p class="font-space fw-700 size-12 py-4 px-10 badge bg-d9c text-6f5 text-with-icon">
+              <span class="icon icon-user"></span>
               Customer
             </p>
             <div class="action">
-              <p class="font-space fw-600 size-12 text-6f7 uppercase">
-                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <g clip-path="url(#clip0_12_5447)">
-                    <path
-                      d="M2.33336 1.8667H8.86669C9.38216 1.8667 9.80002 2.28457 9.80002 2.80003V9.33337C9.80002 9.84883 9.38216 10.2667 8.86669 10.2667H2.33336C1.81789 10.2667 1.40002 9.84883 1.40002 9.33337V2.80003C1.40002 2.28457 1.81789 1.8667 2.33336 1.8667Z"
-                      stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round" stroke="#6F7B79" />
-                    <path d="M7.46667 0.933105V2.79899" stroke-width="0.933333" stroke-linecap="round"
-                      stroke-linejoin="round" stroke="#6F7B79" />
-                    <path d="M3.73328 0.933105V2.79899" stroke-width="0.933333" stroke-linecap="round"
-                      stroke-linejoin="round" stroke="#6F7B79" />
-                    <path d="M1.40002 4.6665H9.80002" stroke-width="0.933333" stroke-linecap="round"
-                      stroke-linejoin="round" stroke="#6F7B79" />
-                  </g>
-                  <defs>
-                    <clipPath id="clip0_12_5447">
-                      <rect width="11.2" height="11.2" fill="white" />
-                    </clipPath>
-                  </defs>
-                </svg>
+              <p class="font-space fw-600 size-12 text-6f7 text-uppercase text-with-icon">
+                <span class="icon icon-calendar"></span>
                 Member since
               </p>
               <p class="font-space fw-600 size-14 text-2c3">Thu, 17 Dec 2026</p>
@@ -90,64 +60,40 @@
           </div>
         </div>
         <div>
-          <div class="card bg-dcd personal-info">
-            <h2 class="font-baloo fw-700 size-20 text-2c3">
-              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M18.2 19.1099V17.2899C18.2 16.3245 17.8165 15.3987 17.1339 14.716C16.4513 14.0334 15.5254 13.6499 14.56 13.6499H7.28001C6.31463 13.6499 5.38878 14.0334 4.70615 14.716C4.02351 15.3987 3.64001 16.3245 3.64001 17.2899V19.1099"
-                  stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#6F523A" />
-                <path
-                  d="M14.56 6.36998C14.56 8.3803 12.9303 10.01 10.92 10.01C8.90971 10.01 7.28003 8.3803 7.28003 6.36998C7.28003 4.35966 8.90971 2.72998 10.92 2.72998C12.9303 2.72998 14.56 4.35966 14.56 6.36998Z"
-                  stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#6F523A" />
-              </svg>
-              Personal info
-            </h2>
-            <p class="font-space size-14 text-4e5">Your name, phone number, and profile photo.</p>
-            <div class="profile-picture-manager">
-              <img src="/assets/images/profile-picture.png" alt="profile-picture">
-              <div>
-                <p class="font-space fw-600 size-14 text-2c3">Profile photo</p>
-                <p class="font-space size-12 text-4e5">PNG, JPEG, or WebP up to 5 MB. Your photo is cropped to a
-                  square.
-                </p>
-                <div class="flex-row">
-                  <button type="button" class="btn-30 bg-a27 font-space fw-600 size-14 text-202">
-                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path
-                        d="M11.48 8.2002V10.3869C11.48 10.6768 11.3648 10.9549 11.1598 11.16C10.9547 11.365 10.6767 11.4802 10.3867 11.4802H2.73335C2.44338 11.4802 2.16528 11.365 1.96024 11.16C1.7552 10.9549 1.64001 10.6768 1.64001 10.3869V8.2002"
-                        stroke-width="1.09333" stroke-linecap="round" stroke-linejoin="round" stroke="#20282A" />
-                      <path d="M9.29333 4.37347L6.55999 1.64014L3.82666 4.37347" stroke-width="1.09333"
-                        stroke-linecap="round" stroke-linejoin="round" stroke="#20282A" />
-                      <path d="M6.56006 1.64014V8.20014" stroke-width="1.09333" stroke-linecap="round"
-                        stroke-linejoin="round" stroke="#20282A" />
-                    </svg>
-                    Upload photo
-                  </button>
-                  <button type="button" class="btn-30 bg-c9c font-space fw-600 size-14 text-2c3">
-                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <g clip-path="url(#clip0_12_5473)">
-                        <path d="M1.64001 3.27979H2.73335H11.48" stroke-width="1.09333" stroke-linecap="round"
-                          stroke-linejoin="round" stroke="#2C3639" />
-                        <path
-                          d="M10.3866 3.27993V10.9333C10.3866 11.2232 10.2714 11.5013 10.0664 11.7064C9.86134 11.9114 9.58325 12.0266 9.29328 12.0266H3.82661C3.53664 12.0266 3.25855 11.9114 3.05351 11.7064C2.84847 11.5013 2.73328 11.2232 2.73328 10.9333V3.27993M4.37328 3.27993V2.1866C4.37328 1.89663 4.48847 1.61853 4.69351 1.41349C4.89855 1.20845 5.17664 1.09326 5.46661 1.09326H7.65328C7.94325 1.09326 8.22134 1.20845 8.42638 1.41349C8.63142 1.61853 8.74661 1.89663 8.74661 2.1866V3.27993"
-                          stroke-width="1.09333" stroke-linecap="round" stroke-linejoin="round" stroke="#2C3639" />
-                        <path d="M5.46667 6.01318V9.29248" stroke-width="1.09333" stroke-linecap="round"
-                          stroke-linejoin="round" stroke="#2C3639" />
-                        <path d="M7.65332 6.01318V9.29248" stroke-width="1.09333" stroke-linecap="round"
-                          stroke-linejoin="round" stroke="#2C3639" />
-                      </g>
-                      <defs>
-                        <clipPath id="clip0_12_5473">
-                          <rect width="13.12" height="13.12" fill="white" />
-                        </clipPath>
-                      </defs>
-                    </svg>
-                    Remove photo
-                  </button>
+          <div class="card card-solid card-2 bg-dcd personal-info">
+            <div>
+              <h2 class="font-baloo fw-700 size-20 text-2c3 text-with-icon mb-4">
+                <span class="icon icon-user text-6f5"></span>
+                Personal info
+              </h2>
+              <p class="font-space size-14 text-4e5">Your name, phone number, and profile photo.</p>
+            </div>
+            <form action="" class="gap-22">
+              <div class="profile-picture-manager">
+                <div class="profile-picture preview">
+                  <img src="/assets/images/profile-picture.png" alt="profile-picture">
+                </div>
+                <div>
+                  <p class="font-space fw-600 size-14 text-2c3">Profile photo</p>
+                  <p class="font-space size-12 text-4e5">PNG, JPEG, or WebP up to 5 MB. Your photo is cropped to a
+                    square.
+                  </p>
+                  <div class="d-flex py-4">
+                    <div>
+                      <input class="hidden-file-input" type="file" name="" id="upload-profile-photo">
+                      <label for="upload-profile-photo"
+                        class="btn btn-30 gap-0 bg-a27 font-space fw-600 size-14 text-202 text-with-icon">
+                        <span class="icon icon-upload"></span>
+                        Upload photo
+                      </label>
+                    </div>
+                    <button type="button" class="btn btn-30 gap-0 bg-c9c font-space fw-600 size-14 text-2c3">
+                      <span class="icon icon-trash-2"></span>
+                      Remove photo
+                    </button>
+                  </div>
                 </div>
               </div>
-            </div>
-            <form action="">
               <div>
                 <label for="full-name">Full name</label>
                 <input type="text" name="full-name" id="full-name" value="Bruce">
@@ -159,23 +105,93 @@
                 <p class="font-space size-12 text-4e5">Digits, spaces, + and - are allowed. Leave empty to remove it.
                 </p>
               </div>
-              <div class="flex-row">
-                <button type="submit" class="btn-40 p-12-20 bg-a27 font-space fw-600 size-14 text-202">
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path
-                      d="M12.2313 13.5191H3.21877C2.87731 13.5191 2.54983 13.3835 2.30837 13.142C2.06692 12.9006 1.93127 12.5731 1.93127 12.2316V3.21914C1.93127 2.87767 2.06692 2.55019 2.30837 2.30874C2.54983 2.06729 2.87731 1.93164 3.21877 1.93164H10.3L13.5188 5.15039V12.2316C13.5188 12.5731 13.3831 12.9006 13.1417 13.142C12.9002 13.3835 12.5727 13.5191 12.2313 13.5191Z"
-                      stroke-width="1.2875" stroke-linecap="round" stroke-linejoin="round" stroke="#20282A" />
-                    <path d="M10.9437 13.5191V8.36914H4.50623V13.5191" stroke-width="1.2875" stroke-linecap="round"
-                      stroke-linejoin="round" stroke="#20282A" />
-                    <path d="M4.50623 1.93164V5.15039H9.65623" stroke-width="1.2875" stroke-linecap="round"
-                      stroke-linejoin="round" stroke="#20282A" />
-                  </svg>
-                  Save personal
-                  info</button>
+              <div class="d-flex">
+                <button type="submit" class="btn btn-40 gap-0 p-12-20 bg-a27 font-space fw-600 size-14 text-202">
+                  <span class="icon icon-save"></span>
+                  Save personal info
+                </button>
               </div>
             </form>
           </div>
-          <div class="card bg-dcd personal-info">
+          <div class="card card-solid card-2 bg-dcd personal-info">
+            <div>
+              <h2 class="font-baloo fw-700 size-20 text-2c3 text-with-icon mb-4">
+                <span class="icon icon-mail text-6f5"></span>
+                Email address
+              </h2>
+              <p class="font-space size-14 text-4e5">Change the email address you use to sign in.</p>
+            </div>
+            <form action="" class="gap-22">
+              <div>
+                <label for="current-email">Current email</label>
+                <input type="text" name="currentEmail" id="current-email" value="bruce@cinepop.net" disabled>
+              </div>
+              <div>
+                <label for="new-email">New email address</span></label>
+                <input type="text" name="newEmail" id="new-email" placeholder="you@example.com">
+                <p class="font-space size-12 text-4e5">
+                  You will use this email to log in from now on.
+                </p>
+              </div>
+              <div>
+                <label for="password">Current password</label>
+                <div class="position-relative">
+                  <input type="password" name="newEmail" id="password" placeholder="your current password">
+                  <span class="icon icon-eye icon-in-input"></span>
+                </div>
+              </div>
+              <div class="d-flex">
+                <button type="submit" class="btn btn-40 gap-0 p-12-20 bg-a27 font-space fw-600 size-14 text-202">
+                  <span class="icon icon-mail"></span>
+                  Update email
+                </button>
+              </div>
+            </form>
+          </div>
+          <div class="card card-solid card-2 bg-dcd personal-info">
+            <div>
+              <h2 class="font-baloo fw-700 size-20 text-2c3 text-with-icon mb-4">
+                <span class="icon icon-lock text-6f5"></span>
+                Password
+              </h2>
+              <p class="font-space size-14 text-4e5">Choose a new password for your account.</p>
+            </div>
+            <form action="" class="gap-22">
+              <div>
+                <label for="current-password">Current password</label>
+                <div class="position-relative">
+                  <input type="password" name="currentPassword" id="current-password"
+                    placeholder="your current password">
+                  <span class="icon icon-eye icon-in-input"></span>
+                </div>
+              </div>
+              <div>
+                <label for="new-password">New password</label>
+                <div class="position-relative">
+                  <input type="password" name="newPassword" id="new-password" placeholder="At least 6 characters">
+                  <span class="icon icon-eye icon-in-input"></span>
+                </div>
+                <p class="font-space size-12 text-4e5">
+                  Use at least 6 characters.
+                </p>
+              </div>
+              <div>
+                <label for="confirm-new-password">Confirm new password</label>
+                <div class="position-relative">
+                  <input type="password" name="confirmNewPassword" id="confirm-new-password"
+                    placeholder="Repeat your new password">
+                  <span class="icon icon-eye icon-in-input"></span>
+                </div>
+              </div>
+              <div class="d-flex">
+                <button type="submit" class="btn btn-40 gap-0 p-12-20 bg-a27 font-space fw-600 size-14 text-202">
+                  <span class="icon icon-film"></span>
+                  Update password
+                </button>
+              </div>
+            </form>
+          </div>
+          <!-- <div class="card card-solid card-2 bg-dcd personal-info">
             <h2 class="font-baloo fw-700 size-20 text-2c3">
               <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path
@@ -203,7 +219,7 @@
                 <img src="/assets/icons/password-eye.svg" alt="show-password-icon">
               </div>
               <div class="flex-row">
-                <button type="submit" class="btn-40 p-12-20 bg-a27 font-space fw-600 size-14 text-202">
+                <button type="submit" class="btn btn-40 p-12-20 bg-a27 font-space fw-600 size-14 text-202">
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <g clip-path="url(#clip0_12_5522)">
                       <path
@@ -223,7 +239,7 @@
               </div>
             </form>
           </div>
-          <div class="card bg-dcd personal-info">
+          <div class="card card-solid card-2 bg-dcd personal-info">
             <h2 class="font-baloo fw-700 size-20 text-2c3">
               <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path
@@ -256,7 +272,7 @@
                 <img src="/assets/icons/password-eye.svg" alt="show-password-icon">
               </div>
               <div class="flex-row">
-                <button type="submit" class="btn-40 p-12-20 bg-a27 font-space fw-600 size-14 text-202">
+                <button type="submit" class="btn btn-40 p-12-20 bg-a27 font-space fw-600 size-14 text-202">
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <g clip-path="url(#clip0_12_5554)">
                       <path
@@ -287,7 +303,7 @@
                   password</button>
               </div>
             </form>
-          </div>
+          </div> -->
         </div>
       </div>
     </section>

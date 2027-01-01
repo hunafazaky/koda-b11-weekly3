@@ -485,6 +485,10 @@
   margin-bottom: 2.5rem;
 }
 
+.mt-25 {
+  margin-top: 2.5rem;
+}
+
 .mt-auto {
   margin-top: auto;
 }
@@ -511,6 +515,10 @@
 
 .mb-6 {
   margin-bottom: 0.6rem;
+}
+
+.mb-4 {
+  margin-bottom: 0.4rem;
 }
 
 .mr-10 {
@@ -564,6 +572,10 @@
 
 .gap-4 {
   gap: 0.4rem;
+}
+
+.gap-0 {
+  gap: 0 !important;
 }
 
 /* BORDER */

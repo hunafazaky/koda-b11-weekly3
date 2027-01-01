@@ -473,7 +473,7 @@
   cursor: pointer;
   height: 30px;
   line-height: 15px;
-  padding: 8px 12px;
+  padding: 8px 14px;
   border: none;
   border-radius: 30px;
   background-color: transparent;
@@ -853,20 +853,43 @@
   gap: 4px;
 }
 
+.profile-picture {
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--E9E);
+  width: 10rem;
+  height: 10rem;
+  aspect-ratio: 1/1;
+}
+
+.profile-picture.preview {
+  width: 7.2rem;
+  height: 7.2rem;
+  aspect-ratio: 1/1;
+  box-shadow: 0 0 0 3px var(--DCD);
+}
+
+.profile-picture > img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
 .profile-picture-manager {
   width: 100%;
   display: flex;
-  gap: 20px;
+  flex-direction: row;
   justify-content: start;
-  padding: 26px 16px;
+  align-items: center;
+  gap: 20px;
+  padding: 16px;
   background-color: var(--E9E);
   border: 1px solid rgba(44, 54, 57, 0.16);
   border-radius: 16px;
-  margin: 18px 0;
 }
 
 .profile-picture-manager > div {
-  flex: auto;
   display: flex;
   flex-direction: column;
   justify-content: space-around;

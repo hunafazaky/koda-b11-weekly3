@@ -256,13 +256,16 @@ form input[type="checkbox"] {
   display: none;
 }
 
+input[type="file"].hidden-file-input {
+  position: absolute;
+  pointer-events: none;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+}
+
 form input[type="file"] {
-  /* width: 100%; */
-  /* background-color: blue; */
-  /* display: flex;
-  flex-direction: row;
-  justify-content: start;
-  align-items: center; */
   padding: 0.4rem;
 }
 
@@ -640,4 +643,15 @@ footer {
   width: 100%;
   height: 100%;
   margin: 0;
+}
+
+.icon.icon-in-input {
+  width: 1.4rem;
+  height: 1.4rem;
+  margin: 0;
+  position: absolute;
+  transform: translateY(-50%);
+  top: 50%;
+  right: 1.4rem;
+  cursor: pointer;
 }

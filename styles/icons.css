@@ -169,3 +169,15 @@
 .icon.icon-printer {
   mask-image: url(/assets/printer.svg);
 }
+
+.icon.icon-upload {
+  mask-image: url(/assets/upload.svg);
+}
+
+.icon.icon-mail {
+  mask-image: url(/assets/mail.svg);
+}
+
+.icon.icon-lock {
+  mask-image: url(/assets/lock.svg);
+}
