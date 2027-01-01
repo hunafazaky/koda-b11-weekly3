@@ -28,7 +28,10 @@
   <div class="dialog-popup dialog-confirmation hide">
     <div>
       <div class="popup-header card card-2 bg-dcd">
-        <p class="font-baloo fw-700 size-20 text-2c3">Delete showtime?</p>
+        <p class="font-baloo fw-700 size-20 text-2c3 text-with-icon">
+          <span class="icon icon-trash-2"></span>
+          Delete showtime?
+        </p>
         <button type="button" href="/pages/users/tickets.html"
           class="btn exit-popup hide-dialog-confirmation bg-c9c p-10">
           <span class="icon icon-x icon-mono"></span>
@@ -64,14 +67,14 @@
         </button>
       </div>
       <div class="popup-main card card-solid card-1 bg-dcd">
-        <p class="form-warning">
-          <span class="icon icon-alert-triangle"></span>
-          <span>
-            Overlaps with <strong> Clayface </strong> at 18:00 (Fri, 18 Dec) in this studio. Pick another time or
-            studio.
-          </span>
-        </p>
         <form id="add-schedule">
+          <p class="form-warning">
+            <span class="icon icon-alert-triangle"></span>
+            <span>
+              Overlaps with <strong> Clayface </strong> at 18:00 (Fri, 18 Dec) in this studio. Pick another time or
+              studio.
+            </span>
+          </p>
           <div class="form-horizontal">
             <div>
               <label for="form-movie-rating">Movie</label>

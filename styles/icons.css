@@ -154,6 +154,10 @@
   mask-image: url(/assets/alert-triangle.svg);
 }
 
+.icon.icon-alert-circle {
+  mask-image: url(/assets/alert-circle.svg);
+}
+
 .icon.icon-play {
   mask-image: url(/assets/play.svg);
 }
