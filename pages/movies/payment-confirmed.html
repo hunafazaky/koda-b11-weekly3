@@ -4,46 +4,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="/styles/legacy/index.css">
+  <!-- <link rel="stylesheet" href="/styles/legacy/index.css"> -->
   <title>CinePop</title>
+
+  <link rel="stylesheet" href="/styles/reset.css">
+  <link rel="stylesheet" href="/styles/variables.css">
+  <link rel="stylesheet" href="/styles/icons.css">
+  <link rel="stylesheet" href="/styles/main.css">
+  <link rel="stylesheet" href="/styles/components.css">
+  <link rel="stylesheet" href="/styles/pages/movies-order.css">
+
+  <script type="module" src="/scripts/main.js"></script>
 </head>
 
 <body>
-  <nav>
-    <a href="/index.html" class="brand-logo">
-      <img src="/assets/icons/logo-header.svg" alt="logo">
-      <span>CinePop</span>
-    </a>
-    <div class="nav-menu">
-      <a href="/index.html" class="btn-40 bg-a27x icon-film">Now Showing</a>
-      <a href="/pages/movies/browse.html" class="btn-40 text-c1c icon-search">Search movies</a>
-      <a href="/pages/users/tickets.html" class="btn-40 text-c1c icon-tag-light">My Tickets</a>
-      <a class="btn-user">
-        <div>B</div>
-        <div>
-          <span class="text-dcd">Bruce</span>
-          <span class="text-d9c">CUSTOMER</span>
-        </div>
-        <div class="text-c1c">
-          <img src="/assets/icons/point-down.svg" alt="icon">
-        </div>
-      </a>
-    </div>
-  </nav>
   <main>
-    <section class="payment-receipt">
-      <img class="check-icon" src="/assets/icons/check.svg" alt="check">
+    <section class="payment-receipt mt-25">
+      <div class="d-flex flex-full-center">
+        <div class="check-icon">
+          <span class="icon icon-check icon-mono"></span>
+        </div>
+      </div>
       <div class="card">
         <p class="font-baloo text-dcd text-center size-36 fw-700">Payment confirmed!</p>
         <p class="font-space text-c1c text-center size-16">Booking CP-DNKMN9 is confirmed with Card. 2 seats at
           12:30.</p>
       </div>
-      <div class="card bg-green-light">
+      <div class="card card-outlined card-2 bg-green-light d-flex">
         <div>
           <p class="font-baloo text-dcd size-22 fw-700">Avengers: Doomsday</p>
           <p class="font-space text-dcd size-12 fw-500">Tue, 22 Dec · 12:30</p>
         </div>
-        <div class="confirmed-pill icon-circle-check">Confirmed</div>
+        <span class="confirmed-pill text-with-icon">
+          <span class="icon icon-check-circle"></span>
+          Confirmed
+        </span>
       </div>
       <div class="card card-solid card-2 bg-dcd">
         <p class="font-space text-4e5 size-10 fw-600 uppercase icon-tag-xs">Booking code</p>
@@ -91,41 +86,18 @@
         </p>
       </div>
       <div class="receipt-actions">
-        <a href="" class="btn-40 font-space fw-600 text-202 bg-a27 icon-tag">My Tickets</a>
-        <a href="" class="btn-40 font-space fw-600 text-2c3 bg-c9c icon-print">Print tickets</a>
-        <a href="" class="btn-40 font-space fw-600 text-dcd icon-arrow-left-light">Back to movies</a>
+        <a href="" class="btn btn-40 gap-0 text-with-icon font-space fw-600 text-202 bg-a27">
+          <span class="icon icon-tag"></span>
+          My Tickets</a>
+        <a href="" class="btn btn-40 gap-0 text-with-icon font-space fw-600 text-2c3 bg-c9c">
+          <span class="icon icon-printer"></span>
+          Print tickets</a>
+        <a href="" class="btn btn-40 gap-0 text-with-icon font-space fw-600 text-dcd">
+          <span class="icon icon-arrow-left"></span>
+          Back to movies</a>
       </div>
     </section>
   </main>
-  <footer>
-    <div class="info">
-      <div>
-        <a href="/index.html" class="brand-logo">
-          <img src="/assets/icons/logo-header.svg" alt="logo">
-          <span>CinePop</span>
-        </a>
-        <p>Pick tonight's movie, choose your seat, and walk in <br>
-          with a ticket already in your pocket.</p>
-      </div>
-      <div>
-        <div class="footer-menu">
-          <h4>EXPLORE</h4>
-          <a href="">Now Showing</a>
-          <a href="">Browse all movies</a>
-          <a href="">Log In</a>
-          <a href="">Sign Up</a>
-        </div>
-        <div class="footer-menu">
-          <h4>BOX OFFICE</h4>
-          <a href="">Admin Panel</a>
-          <a href="">Schedules</a>
-        </div>
-      </div>
-    </div>
-    <span class="copyright">
-      @ 2026 CinePop.
-    </span>
-  </footer>
 </body>
 
 </html>

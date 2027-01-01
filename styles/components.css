@@ -786,6 +786,14 @@
   border-top: 1px dashed rgba(44, 54, 57, 0.28);
 }
 
+.receipt-actions {
+  margin-top: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
 @media (width < 1024px) {
   .user-tickets-main .ticket-list {
     grid-template-columns: repeat(2, 1fr);
@@ -1684,6 +1692,14 @@ td > div {
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+
+.check-icon {
+  width: 7.4rem;
+  height: 7.4rem;
+  background-color: var(--A27);
+  border-radius: 50%;
+  padding: 1.8rem;
 }
 
 @media (width < 1024px) {

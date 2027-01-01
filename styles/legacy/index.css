@@ -1047,12 +1047,6 @@ form .promo-offer {
   padding: 5px 10px;
 }
 
-.receipt-actions {
-  margin-top: 22px;
-  display: flex;
-  gap: 10px;
-}
-
 .text-d36-light {
   font-family: var(--font-baloo);
   font-size: 36px;

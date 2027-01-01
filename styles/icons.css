@@ -98,6 +98,10 @@
   mask-image: url(/assets/dollar-sign.svg);
 }
 
+.icon.icon-check {
+  mask-image: url(/assets/check.svg);
+}
+
 .icon.icon-check-circle {
   mask-image: url(/assets/check-circle.svg);
 }
