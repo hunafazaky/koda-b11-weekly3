@@ -478,7 +478,7 @@ td > div {
   height: fit-content;
 }
 
-.poster-preview-box {
+.preview-container {
   background-color: var(--C9C);
   border-radius: 14px;
   padding: 1.2rem;
@@ -523,6 +523,16 @@ td > div {
   border: 2px solid var(--2C3x20);
 }
 
+.box-seat {
+  width: 2.4rem;
+  aspect-ratio: 1/1;
+  border-radius: 7px 7px 4px 4px;
+  border: 1px solid var(--6F5);
+  background-color: var(--A27);
+  /* padding: 1rem;
+  color: var(--2C3); */
+}
+
 .box-icon.selected {
   color: var(--D9C);
   background-color: var(--2C3);
@@ -533,7 +543,7 @@ td > div {
   outline-offset: 2px;
 }
 
-.poster-preview-box > img {
+.preview-container > img {
   border-radius: 12px;
   height: 10.2rem;
   object-fit: contain;

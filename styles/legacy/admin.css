@@ -470,7 +470,7 @@ td > div {
   height: fit-content;
 }
 
-.poster-preview-box {
+.preview-container {
   background-color: var(--C9C);
   border-radius: 14px;
   padding: 1.2rem;
@@ -512,7 +512,7 @@ td > div {
   border-radius: 10px;
 }
 
-.poster-preview-box > img {
+.preview-container > img {
   border-radius: 12px;
   height: 10.2rem;
   object-fit: contain;

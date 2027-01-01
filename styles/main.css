@@ -533,10 +533,6 @@ footer {
 
 .flex-justify-start {
   justify-content: start;
-  /* display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 6px; */
 }
 
 .flex-justify-end {
@@ -552,6 +548,10 @@ footer {
   width: 100%;
   display: flex;
   justify-content: space-between;
+}
+
+.flex-align-start {
+  align-items: start !important;
 }
 
 .flex-align-center {
