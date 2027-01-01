@@ -542,7 +542,7 @@ td > div {
   object-fit: contain;
 }
 
-.form-schedule-filter {
+.horizontal-filter {
   display: flex;
   flex-direction: row;
   width: 100%;
@@ -552,34 +552,34 @@ td > div {
   margin: 0;
 }
 
-.form-schedule-filter > div {
+.horizontal-filter > div {
   flex: 1;
 }
 
-.form-schedule-filter > div:last-child {
+.horizontal-filter > div:last-child {
   /* background-color: blue; */
   margin-top: auto;
   max-width: fit-content;
   flex: content;
 }
 
-.form-schedule-filter {
+.horizontal-filter {
   margin-bottom: 1.6rem;
 }
 
-.form-schedule-filter > div:has(> button) {
+.horizontal-filter > div:has(> button) {
   width: fit-content;
 }
 
-.form-schedule-filter select,
-.form-schedule-filter input {
+.horizontal-filter select,
+.horizontal-filter input {
   height: 3.8rem;
   line-height: 1.4;
   font-size: 1.3rem;
   padding: 0.8rem 1.2rem;
 }
 
-.form-schedule-filter button {
+.horizontal-filter button {
   margin: 0;
   padding: 0;
   height: 3rem;
@@ -603,7 +603,6 @@ td > div {
   font-weight: 600;
   font-size: 1.3rem;
   color: var(--5E2);
-
   display: flex;
   align-items: center;
 }

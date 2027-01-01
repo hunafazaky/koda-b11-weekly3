@@ -594,6 +594,8 @@
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
+
+  border-bottom: 1px solid color-mix(in srgb, var(--2C3) 16%, transparent);
 }
 
 .dialog-popup .popup-footer {
@@ -639,4 +641,348 @@
   height: 38px;
   aspect-ratio: 1/1;
   border-radius: 50%;
+}
+
+/* =================================== */
+/* FROM USERS.CSS */
+/* =================================== */
+.user-tickets-header {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 22px;
+}
+
+.user-tickets-header > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.user-tickets-header img[alt="tag-icon"] {
+  margin-top: 2px;
+}
+
+.filter-tickets {
+  display: flex;
+  justify-content: end;
+  gap: 0;
+}
+
+.filter-tickets > button {
+  border: 1px solid rgba(220, 215, 201, 0.22);
+  height: 36px;
+  padding: 8px 16px;
+}
+
+.filter-tickets > button:nth-child(1) {
+  border-radius: 50px 0 0 50px;
+}
+
+.filter-tickets > button:nth-child(2) {
+  background-color: rgba(220, 215, 201, 0.07);
+}
+
+.filter-tickets > button:nth-child(3) {
+  background-color: rgba(220, 215, 201, 0.07);
+  border-radius: 0 50px 50px 0;
+}
+
+.user-tickets-main {
+  width: 100%;
+}
+
+.user-tickets-main .ticket-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.user-tickets-main .ticket-list > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-tickets-main .card.bg-green-light,
+.user-tickets-main .card.bg-dcd {
+  display: flex;
+  padding: 12px 16px;
+}
+
+.user-tickets-main .card.bg-green-light {
+  border-radius: 0;
+  border-radius: 20px 20px 0 0;
+  justify-content: space-between;
+  /* height: 46px; */
+}
+
+.user-tickets-main .card.bg-dcd {
+  border-radius: 0;
+  border-radius: 0 0 20px 20px;
+  flex-direction: column;
+  flex: auto;
+  justify-content: space-between;
+}
+
+.seat-selected-list {
+  margin: 10px 0;
+}
+
+.seat-selected-list {
+  margin-bottom: 10px;
+  font-family: var(--font-space);
+}
+
+.seat-selected-list > span {
+  padding: 5px 10px;
+}
+
+.user-tickets-main .action,
+.user-profile-main .action {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 13px;
+  border-top: 1px dashed rgba(44, 54, 57, 0.24);
+}
+
+.user-tickets-main .action p,
+.user-profile-main .action p {
+  text-wrap: nowrap;
+}
+
+.user-tickets-main .action > div:has(.btn) {
+  display: flex;
+  gap: 6px;
+}
+
+.user-tickets-main .btn {
+  text-wrap: nowrap;
+  padding: 8px;
+  border-radius: 50px;
+  box-shadow: 0 2px 6px 0 rgba(32, 40, 42, 0.18);
+}
+
+.user-tickets-main .confirmed-pill {
+  background-color: rgba(220, 215, 201, 0.92);
+  width: fit-content;
+}
+
+.receipt-info {
+  display: grid;
+  row-gap: 1.4rem;
+  column-gap: 6.2rem;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  grid-auto-flow: column;
+}
+
+.receipt-total {
+  height: 40px;
+  padding-top: 1.4rem;
+  border-top: 1px dashed rgba(44, 54, 57, 0.28);
+}
+
+@media (width < 1024px) {
+  .user-tickets-main .ticket-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (width < 768px) {
+  .user-tickets-main .ticket-list {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+@media (width < 640px) {
+  .user-tickets-header {
+    flex-direction: column;
+    align-items: start;
+  }
+}
+
+.icon-profile::before {
+  content: url(/assets/icons/profile-popup-profile.svg);
+  position: relative;
+  top: 3px;
+  margin-right: 8px;
+}
+
+.icon-logout::before {
+  content: url(/assets/icons/profile-popup-logout.svg);
+  position: relative;
+  top: 3px;
+  margin-right: 8px;
+}
+
+.user-profile-main {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 4fr 9fr;
+  gap: 24px;
+}
+
+.user-profile-main > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.user-profile-main .personal-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.user-profile-main .personal-info {
+  gap: 20px;
+}
+
+.user-profile-main .action {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 4px;
+}
+
+.profile-picture-manager {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  justify-content: start;
+  padding: 26px 16px;
+  background-color: var(--E9E);
+  border: 1px solid rgba(44, 54, 57, 0.16);
+  border-radius: 16px;
+  margin: 18px 0;
+}
+
+.profile-picture-manager > div {
+  flex: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.flex-row {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  padding: 12px 0;
+}
+
+form input[disabled] {
+  background-color: var(--C9C);
+}
+
+.personal-info img[alt="show-password-icon"] {
+  left: 96%;
+}
+
+.payment-receipt {
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+  align-self: center;
+  width: 50%;
+}
+
+.payment-receipt .font-mono {
+  margin-bottom: 16px;
+}
+
+.payment-receipt .card {
+  width: 100%;
+  padding: 18px 22px;
+}
+
+.payment-receipt .card.bg-green-light {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(220, 215, 201, 0.16);
+  corner-bottom-left-shape: scoop;
+  corner-bottom-right-shape: scoop;
+}
+
+.payment-receipt .card.bg-dcd {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+  border-top: 2px dashed rgba(44, 54, 57, 0.35);
+  corner-top-left-shape: scoop;
+  corner-top-right-shape: scoop;
+
+  .icon-tag-sm {
+    color: var(--4E5);
+    font-family: var(--font-space);
+    font-weight: 600;
+    font-size: 10px;
+    line-height: 16px;
+    letter-spacing: 0.96px;
+    text-transform: uppercase;
+  }
+}
+
+.payment-receipt .check-icon {
+  padding: 20px;
+  background-color: var(--A27);
+  border-radius: 50%;
+}
+
+.payment-receipt .barcode {
+  width: 100%;
+  padding-top: 16px;
+  padding-bottom: 8px;
+}
+
+.payment-receipt h1,
+h2 {
+  color: var(--DCD);
+  font-weight: 700;
+  vertical-align: middle;
+}
+
+.payment-receipt h2 {
+  font-family: var(--font-baloo);
+  font-size: 22px;
+  line-height: 24px;
+  letter-spacing: 0.1px;
+}
+
+.payment-receipt p.date {
+  font-family: var(--font-space);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0.95px;
+  text-transform: uppercase;
+  text-align: start;
+}
+
+@media (width < 1024px) {
+  .payment-receipt {
+    width: 70%;
+  }
+}
+
+@media (width < 768px) {
+  .payment-receipt {
+    width: 90%;
+  }
+}
+
+@media (width < 640px) {
+  .payment-receipt {
+    width: 100%;
+  }
 }

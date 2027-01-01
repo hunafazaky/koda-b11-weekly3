@@ -165,3 +165,7 @@
 .icon.icon-pause {
   mask-image: url(/assets/pause.svg);
 }
+
+.icon.icon-printer {
+  mask-image: url(/assets/printer.svg);
+}

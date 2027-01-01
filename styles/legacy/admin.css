@@ -435,7 +435,7 @@ td > div {
   cursor: default;
 }
 
-.form-schedule-filter {
+.horizontal-filter {
   flex-direction: row;
   justify-content: space-between;
   align-items: end;
@@ -523,27 +523,27 @@ td > div {
   outline-offset: 2px;
 }
 
-form.form-schedule-filter > div {
+form.horizontal-filter > div {
   width: 100%;
 }
 
-form.form-schedule-filter {
+form.horizontal-filter {
   margin-bottom: 1.6rem;
 }
 
-form.form-schedule-filter > div:has(> button) {
+form.horizontal-filter > div:has(> button) {
   width: fit-content;
 }
 
-form.form-schedule-filter select,
-form.form-schedule-filter input {
+form.horizontal-filter select,
+form.horizontal-filter input {
   height: 3.8rem;
   line-height: 1.4;
   font-size: 1.3rem;
   padding: 0.8rem 1.2rem;
 }
 
-form.form-schedule-filter button {
+form.horizontal-filter button {
   margin: 0;
   padding: 0;
   height: 3rem;
