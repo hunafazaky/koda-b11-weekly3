@@ -302,6 +302,10 @@ form.payment-option > div {
   border-bottom: 1px solid rgba(44, 54, 57, 0.32);
 }
 
+.order-seat-total.no-bottom {
+  border-bottom: 0;
+}
+
 form .input-promo {
   display: flex;
   flex-direction: row;
