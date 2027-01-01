@@ -491,9 +491,7 @@ td > div {
 .category-preview {
   padding: 0.6rem 0.8rem;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 0.6rem;
 
   font-family: var(--font-space);
   font-weight: 600;
