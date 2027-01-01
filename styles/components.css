@@ -504,7 +504,8 @@
   z-index: 2;
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: start;
+  padding-top: 10rem;
 }
 
 .dialog-popup > div {
@@ -539,6 +540,26 @@
     width: 100%;
     padding: 2rem;
   }
+}
+
+.dialog-popup.dialog-confirmation > div {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30%;
+
+  /* @media (width < 1024px) {
+    width: 80%;
+  }
+
+  @media (width < 768px) {
+    width: 90%;
+  }
+
+  @media (width < 640px) {
+    width: 100%;
+    padding: 2rem;
+  } */
 }
 
 .dialog-popup .icon-tag::before,

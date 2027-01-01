@@ -24,11 +24,35 @@
 </head>
 
 <body class="position-relative">
-  <div class="dialog-popup dialog-form">
+  <div class="dialog-popup dialog-confirmation hide">
     <div>
-      <div class="popup-header card card-solid card-1 bg-dcd">
+      <div class="popup-header card card-2 bg-dcd">
+        <p class="font-baloo fw-700 size-20 text-2c3">Delete category?</p>
+        <button type="button" href="/pages/users/tickets.html"
+          class="btn exit-popup hide-dialog-confirmation bg-c9c p-10">
+          <span class="icon icon-x icon-mono"></span>
+        </button>
+      </div>
+      <div class="popup-main card card-solid card-1 bg-dcd">
+        <p class="font-space size-16 text-2c3">Delete the category <span class="fw-700">Anime</span>? This cannot be
+          undone.</p>
+      </div>
+      <div class="popup-footer card card-solid card-2 bg-e9e">
+        <button type="button" form="add-movie"
+          class="btn bg-c9c font-space fw-600 size-14 text-2c3 hide-dialog-confirmation">
+          Cancel
+        </button>
+        <button type="submit" form="add-movie" class="btn bg-8a4 font-space fw-600 size-14 text-dcd">
+          Delete category
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="dialog-popup dialog-form hide">
+    <div>
+      <div class="popup-header card card-2 bg-dcd">
         <p class="font-baloo fw-700 size-20 text-2c3">Add category</p>
-        <button type="button" href="/pages/users/tickets.html" class="btn exit-popup hide-popup bg-c9c p-10">
+        <button type="button" href="/pages/users/tickets.html" class="btn exit-popup hide-dialog-form bg-c9c p-10">
           <span class="icon icon-x icon-mono"></span>
         </button>
       </div>
@@ -69,8 +93,9 @@
           </div>
         </form>
       </div>
-      <div class="popup-footer card card-solid card-1 bg-e9e">
-        <button type="button" form="add-category" class="btn bg-c9c font-space fw-600 size-14 text-2c3 hide-popup">
+      <div class="popup-footer card card-solid card-2 bg-e9e">
+        <button type="button" form="add-category"
+          class="btn bg-c9c font-space fw-600 size-14 text-2c3 hide-dialog-form">
           Cancel
         </button>
         <button type="submit" form="add-category" class="btn bg-a27 font-space fw-600 size-14 text-202">
@@ -91,7 +116,7 @@
           </div>
           <div class="mt-auto d-flex flex-justify-end gap-10">
             <button type="button"
-              class="btn show-popup btn-1 py-8 px-14 font-space fw-600 size-13 text-202 bg-a27 text-with-icon">
+              class="btn show-dialog-form btn-1 py-8 px-14 font-space fw-600 size-13 text-202 bg-a27 text-with-icon">
               <span class="icon icon-plus"></span>
               Add category</button>
           </div>
@@ -131,7 +156,7 @@
                           <button type="button" class="btn btn-edit">
                             <img src="/assets/svg/edit-dark-14.svg" alt="svg-icon">
                             Edit</button>
-                          <button type="button" class="btn btn-delete">
+                          <button type="button" class="btn btn-delete show-dialog-confirmation">
                             <img src="/assets/svg/trash-light-14.svg" alt="svg-icon">
                             Delete</button>
                         </div>
@@ -155,7 +180,7 @@
                           <button type="button" class="btn btn-edit">
                             <img src="/assets/svg/edit-dark-14.svg" alt="svg-icon">
                             Edit</button>
-                          <button type="button" class="btn btn-delete">
+                          <button type="button" class="btn btn-delete show-dialog-confirmation">
                             <img src="/assets/svg/trash-light-14.svg" alt="svg-icon">
                             Delete</button>
                         </div>
