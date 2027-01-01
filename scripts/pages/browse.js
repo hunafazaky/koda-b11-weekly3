@@ -44,7 +44,7 @@ async function genres() {
 
   cleanData.moviesGenre.genres.forEach((element) => {
     const temp = movieFilterGenre.cloneNode(true);
-    temp.classList.remove("active");
+    temp.classList.remove("selected");
     temp.querySelector("input").setAttribute("id", element.id);
     temp.querySelector("label").setAttribute("for", element.id);
     temp.querySelector("label").textContent = element.name;

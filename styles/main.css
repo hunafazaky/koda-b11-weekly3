@@ -212,6 +212,15 @@ fieldset .genre-option {
   margin-bottom: 0.6rem;
 }
 
+fieldset .genre-option.selected {
+  background-color: var(--2C3);
+  border: 1px solid transparent;
+}
+
+fieldset .genre-option.selected > label {
+  color: var(--DCD);
+}
+
 fieldset .genre-option label {
   line-height: 1.4rem;
 }
