@@ -1,6 +1,6 @@
 const credential = JSON.parse(window.localStorage.getItem("credential"));
 
-const logo = "/assets/icons/logo-header.svg";
+const logo = "/assets/images/brand-logo.png";
 const menus = [
   {
     icon: "film",

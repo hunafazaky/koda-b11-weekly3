@@ -3,7 +3,7 @@
   <div class="foot-info">
     <div>
       <a href="/index.html" class="brand-logo">
-        <img src="/assets/icons/logo-header.svg" alt="logo">
+        <img src="/assets/images/brand-logo.png" alt="logo">
         <span>CinePop</span>
       </a>
       <p>Pick tonight's movie, choose your seat, and walk in <br>
@@ -30,7 +30,7 @@
 </footer> */
 }
 
-const logo = "/assets/icons/logo-header.svg";
+const logo = "/assets/images/brand-logo.png";
 const menus = {
   explore: [
     {
