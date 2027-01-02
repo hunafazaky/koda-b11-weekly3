@@ -190,6 +190,70 @@
   mask-image: url(/assets/credit-card.svg);
 }
 
-.icon.icon-smartphone {
-  mask-image: url(/assets/smartphone.svg);
+.icon.icon-star {
+  mask-image: url(/assets/star.svg);
+}
+
+.icon.icon-smile {
+  mask-image: url(/assets/smile.svg);
+}
+
+.icon.icon-camera {
+  mask-image: url(/assets/camera.svg);
+}
+
+.icon.icon-feather {
+  mask-image: url(/assets/feather.svg);
+}
+
+.icon.icon-home {
+  mask-image: url(/assets/home.svg);
+}
+
+.icon.icon-sun {
+  mask-image: url(/assets/sun.svg);
+}
+
+.icon.icon-moon {
+  mask-image: url(/assets/moon.svg);
+}
+
+.icon.icon-book-open {
+  mask-image: url(/assets/book-open.svg);
+}
+
+.icon.icon-music {
+  mask-image: url(/assets/music.svg);
+}
+
+.icon.icon-heart {
+  mask-image: url(/assets/heart.svg);
+}
+
+.icon.icon-tv {
+  mask-image: url(/assets/tv.svg);
+}
+
+.icon.icon-target {
+  mask-image: url(/assets/target.svg);
+}
+
+.icon.icon-map {
+  mask-image: url(/assets/map.svg);
+}
+
+.icon.icon-cloud {
+  mask-image: url(/assets/cloud.svg);
+}
+
+.icon.icon-award {
+  mask-image: url(/assets/award.svg);
+}
+
+.icon.icon-headphones {
+  mask-image: url(/assets/headphones.svg);
+}
+
+.icon.icon-anchor {
+  mask-image: url(/assets/anchor.svg);
 }

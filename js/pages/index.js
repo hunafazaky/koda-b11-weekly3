@@ -1,11 +1,6 @@
 requirejs(
-  [
-    "../config/require",
-    "../config/api.config",
-    "../services/genres",
-    "../services/movies"
-  ],
-  function (config, token, fetchGenres, fetchMovies) {
+  ["../config/require", "../services/genres", "../services/movies"],
+  function (config, fetchGenres, fetchMovies) {
     requirejs(["navbar"]);
     requirejs(["footer"]);
 
@@ -13,7 +8,7 @@ requirejs(
     const temp = document.querySelector("#movie-card");
     const container = document.querySelector("#movie-container");
 
-    const render = async function (params) {
+    const main = async function () {
       const movies = await fetchMovies();
       // const genres = await fetchGenres();
 
@@ -43,6 +38,9 @@ requirejs(
         // Display only 2 genres
         item.genres.slice(0, 2).forEach((element) => {
           const genreTemp = genreOriginal.cloneNode(true);
+          genreTemp
+            .querySelector(".icon")
+            .classList.add(`icon-${element.icon}`);
           genreTemp.append(element.name);
 
           genreContainer.append(genreTemp);
@@ -56,9 +54,7 @@ requirejs(
         }
 
         // Display the rating
-        movieCard.querySelector("#movie-rating").textContent = item.adult
-          ? "R"
-          : "PG-13";
+        movieCard.querySelector("#movie-rating").textContent = item.rating;
 
         // Display the Poster
         movieCard.querySelector("#movie-poster").src =
@@ -87,6 +83,6 @@ requirejs(
       });
     };
 
-    render();
+    main();
   }
 );

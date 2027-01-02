@@ -12,14 +12,17 @@
     "genres": [
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       }
     ],
@@ -93,14 +96,17 @@
     "genres": [
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       }
     ],
@@ -167,14 +173,17 @@
     "genres": [
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       },
       {
         "id": 53,
+        "icon": "activity",
         "name": "Thriller"
       },
       {
         "id": 80,
+        "icon": "shield",
         "name": "Crime"
       }
     ],
@@ -236,14 +245,17 @@
     "genres": [
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       }
     ],
@@ -327,14 +339,17 @@
     "genres": [
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       }
     ],
@@ -414,18 +429,22 @@
     "genres": [
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       }
     ],
@@ -511,10 +530,12 @@
     "genres": [
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       },
       {
         "id": 80,
+        "icon": "shield",
         "name": "Crime"
       }
     ],
@@ -588,10 +609,12 @@
     "genres": [
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 53,
+        "icon": "activity",
         "name": "Thriller"
       }
     ],
@@ -682,14 +705,17 @@
     "genres": [
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       }
     ],
@@ -756,14 +782,17 @@
     "genres": [
       {
         "id": 9648,
+        "icon": "eye",
         "name": "Mystery"
       },
       {
         "id": 53,
+        "icon": "activity",
         "name": "Thriller"
       },
       {
         "id": 80,
+        "icon": "shield",
         "name": "Crime"
       }
     ],
@@ -830,10 +859,12 @@
     "genres": [
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       }
     ],
@@ -890,10 +921,12 @@
     "genres": [
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       },
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       }
     ],
@@ -982,10 +1015,12 @@
     "genres": [
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       },
       {
         "id": 10751,
+        "icon": "home",
         "name": "Family"
       }
     ],
@@ -1058,10 +1093,12 @@
     "genres": [
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 53,
+        "icon": "activity",
         "name": "Thriller"
       }
     ],
@@ -1139,10 +1176,12 @@
     "genres": [
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       }
     ],
@@ -1215,10 +1254,12 @@
     "genres": [
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       },
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       }
     ],
@@ -1303,6 +1344,7 @@
     "genres": [
       {
         "id": 27,
+        "icon": "moon",
         "name": "Horror"
       }
     ],
@@ -1385,14 +1427,17 @@
     "genres": [
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       }
     ],
@@ -1478,14 +1523,17 @@
     "genres": [
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       }
     ],
@@ -1547,14 +1595,17 @@
     "genres": [
       {
         "id": 27,
+        "icon": "moon",
         "name": "Horror"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       }
     ],
@@ -1655,14 +1706,17 @@
     "genres": [
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       }
     ],
@@ -1740,14 +1794,17 @@
     "genres": [
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       }
     ],
@@ -1831,14 +1888,17 @@
     "genres": [
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 80,
+        "icon": "shield",
         "name": "Crime"
       }
     ],
@@ -1931,14 +1991,17 @@
     "genres": [
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       }
     ],
@@ -2007,6 +2070,7 @@
     "genres": [
       {
         "id": 99,
+        "icon": "camera",
         "name": "Documentary"
       }
     ],
@@ -2080,14 +2144,17 @@
     "genres": [
       {
         "id": 27,
+        "icon": "moon",
         "name": "Horror"
       },
       {
         "id": 53,
+        "icon": "activity",
         "name": "Thriller"
       },
       {
         "id": 9648,
+        "icon": "eye",
         "name": "Mystery"
       }
     ],
@@ -2150,14 +2217,17 @@
     "genres": [
       {
         "id": 16,
+        "icon": "star",
         "name": "Animation"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       }
     ],
@@ -2219,10 +2289,12 @@
     "genres": [
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       },
       {
         "id": 36,
+        "icon": "book-open",
         "name": "History"
       }
     ],
@@ -2312,14 +2384,17 @@
     "genres": [
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 53,
+        "icon": "activity",
         "name": "Thriller"
       },
       {
         "id": 80,
+        "icon": "shield",
         "name": "Crime"
       }
     ],
@@ -2403,10 +2478,12 @@
     "genres": [
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       },
       {
         "id": 80,
+        "icon": "shield",
         "name": "Crime"
       }
     ],
@@ -2468,14 +2545,17 @@
     "genres": [
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       }
     ],
@@ -2491,6 +2571,7 @@
     "production_companies": [
       {
         "id": 12,
+        "icon": "compass",
         "logo_path": "/2ycs64eqV5rqKYHyQK0GVoKGvfX.png",
         "name": "New Line Cinema",
         "origin_country": "US"
@@ -2553,14 +2634,17 @@
     "genres": [
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       }
     ],
@@ -2639,10 +2723,12 @@
     "genres": [
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       },
       {
         "id": 80,
+        "icon": "shield",
         "name": "Crime"
       }
     ],
@@ -2726,18 +2812,22 @@
     "genres": [
       {
         "id": 16,
+        "icon": "star",
         "name": "Animation"
       },
       {
         "id": 10751,
+        "icon": "home",
         "name": "Family"
       },
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       }
     ],
@@ -2799,10 +2889,12 @@
     "genres": [
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       },
       {
         "id": 10752,
+        "icon": "target",
         "name": "War"
       }
     ],
@@ -2903,10 +2995,12 @@
     "genres": [
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       },
       {
         "id": 53,
+        "icon": "activity",
         "name": "Thriller"
       }
     ],
@@ -2991,14 +3085,17 @@
     "genres": [
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 9648,
+        "icon": "eye",
         "name": "Mystery"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       }
     ],
@@ -3072,10 +3169,12 @@
     "genres": [
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       }
     ],
@@ -3144,14 +3243,17 @@
     "genres": [
       {
         "id": 27,
+        "icon": "moon",
         "name": "Horror"
       },
       {
         "id": 9648,
+        "icon": "eye",
         "name": "Mystery"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       }
     ],
@@ -3261,10 +3363,12 @@
     "genres": [
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       }
     ],
@@ -3343,14 +3447,17 @@
     "genres": [
       {
         "id": 53,
+        "icon": "activity",
         "name": "Thriller"
       },
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       },
       {
         "id": 80,
+        "icon": "shield",
         "name": "Crime"
       }
     ],
@@ -3425,18 +3532,22 @@
     "genres": [
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 10751,
+        "icon": "home",
         "name": "Family"
       },
       {
         "id": 16,
+        "icon": "star",
         "name": "Animation"
       }
     ],
@@ -3516,10 +3627,12 @@
     "genres": [
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       }
     ],
@@ -3644,18 +3757,22 @@
     "genres": [
       {
         "id": 16,
+        "icon": "star",
         "name": "Animation"
       },
       {
         "id": 10751,
+        "icon": "home",
         "name": "Family"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       }
     ],
@@ -3753,14 +3870,17 @@
     "genres": [
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 27,
+        "icon": "moon",
         "name": "Horror"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       }
     ],
@@ -3839,14 +3959,17 @@
     "genres": [
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       }
     ],
@@ -3938,18 +4061,22 @@
     "genres": [
       {
         "id": 10751,
+        "icon": "home",
         "name": "Family"
       },
       {
         "id": 16,
+        "icon": "star",
         "name": "Animation"
       },
       {
         "id": 10402,
+        "icon": "music",
         "name": "Music"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       }
     ],
@@ -4016,14 +4143,17 @@
     "genres": [
       {
         "id": 80,
+        "icon": "shield",
         "name": "Crime"
       },
       {
         "id": 9648,
+        "icon": "eye",
         "name": "Mystery"
       },
       {
         "id": 53,
+        "icon": "activity",
         "name": "Thriller"
       }
     ],
@@ -4103,14 +4233,17 @@
     "genres": [
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       }
     ],
@@ -4167,14 +4300,17 @@
     "genres": [
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       }
     ],
@@ -4252,14 +4388,17 @@
     "genres": [
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       }
     ],
@@ -4275,6 +4414,7 @@
     "production_companies": [
       {
         "id": 12,
+        "icon": "compass",
         "logo_path": "/2ycs64eqV5rqKYHyQK0GVoKGvfX.png",
         "name": "New Line Cinema",
         "origin_country": "US"
@@ -4332,6 +4472,7 @@
     "genres": [
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       }
     ],
@@ -4398,10 +4539,12 @@
     "genres": [
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       }
     ],
@@ -4473,10 +4616,12 @@
     "genres": [
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       }
     ],
@@ -4550,18 +4695,22 @@
     "genres": [
       {
         "id": 16,
+        "icon": "star",
         "name": "Animation"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       }
     ],
@@ -4658,6 +4807,7 @@
     "genres": [
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       }
     ],
@@ -4719,18 +4869,22 @@
     "genres": [
       {
         "id": 16,
+        "icon": "star",
         "name": "Animation"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 10751,
+        "icon": "home",
         "name": "Family"
       },
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       }
     ],
@@ -4792,18 +4946,22 @@
     "genres": [
       {
         "id": 10751,
+        "icon": "home",
         "name": "Family"
       },
       {
         "id": 16,
+        "icon": "star",
         "name": "Animation"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       }
     ],
@@ -4860,10 +5018,12 @@
     "genres": [
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       },
       {
         "id": 10749,
+        "icon": "heart",
         "name": "Romance"
       }
     ],
@@ -4980,10 +5140,12 @@
     "genres": [
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 53,
+        "icon": "activity",
         "name": "Thriller"
       }
     ],
@@ -5050,14 +5212,17 @@
     "genres": [
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       },
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       },
       {
         "id": 10749,
+        "icon": "heart",
         "name": "Romance"
       }
     ],
@@ -5132,14 +5297,17 @@
     "genres": [
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 80,
+        "icon": "shield",
         "name": "Crime"
       },
       {
         "id": 53,
+        "icon": "activity",
         "name": "Thriller"
       }
     ],
@@ -5241,10 +5409,12 @@
     "genres": [
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       }
     ],
@@ -5318,10 +5488,12 @@
     "genres": [
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       }
     ],
@@ -5388,18 +5560,22 @@
     "genres": [
       {
         "id": 10751,
+        "icon": "home",
         "name": "Family"
       },
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       }
     ],
@@ -5467,14 +5643,17 @@
     "genres": [
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       }
     ],
@@ -5543,6 +5722,7 @@
     "genres": [
       {
         "id": 99,
+        "icon": "camera",
         "name": "Documentary"
       }
     ],
@@ -5599,14 +5779,17 @@
     "genres": [
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       }
     ],
@@ -5684,10 +5867,12 @@
     "genres": [
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       }
     ],
@@ -5759,14 +5944,17 @@
     "genres": [
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       }
     ],
@@ -5844,14 +6032,17 @@
     "genres": [
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       }
     ],
@@ -5944,14 +6135,17 @@
     "genres": [
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       }
     ],
@@ -6045,18 +6239,22 @@
     "genres": [
       {
         "id": 16,
+        "icon": "star",
         "name": "Animation"
       },
       {
         "id": 10751,
+        "icon": "home",
         "name": "Family"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       }
     ],
@@ -6118,18 +6316,22 @@
     "genres": [
       {
         "id": 10751,
+        "icon": "home",
         "name": "Family"
       },
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       },
       {
         "id": 16,
+        "icon": "star",
         "name": "Animation"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       }
     ],
@@ -6191,14 +6393,17 @@
     "genres": [
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       }
     ],
@@ -6261,14 +6466,17 @@
     "genres": [
       {
         "id": 16,
+        "icon": "star",
         "name": "Animation"
       },
       {
         "id": 10749,
+        "icon": "heart",
         "name": "Romance"
       },
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       }
     ],
@@ -6366,10 +6574,12 @@
     "genres": [
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       }
     ],
@@ -6436,6 +6646,7 @@
     "genres": [
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       }
     ],
@@ -6503,10 +6714,12 @@
     "genres": [
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       },
       {
         "id": 36,
+        "icon": "book-open",
         "name": "History"
       }
     ],
@@ -6654,14 +6867,17 @@
     "genres": [
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       }
     ],
@@ -6730,14 +6946,17 @@
     "genres": [
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       },
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 9648,
+        "icon": "eye",
         "name": "Mystery"
       }
     ],
@@ -6821,14 +7040,17 @@
     "genres": [
       {
         "id": 878,
+        "icon": "cpu",
         "name": "Science Fiction"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       }
     ],
@@ -6917,22 +7139,27 @@
     "genres": [
       {
         "id": 16,
+        "icon": "star",
         "name": "Animation"
       },
       {
         "id": 10751,
+        "icon": "home",
         "name": "Family"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       },
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       }
     ],
@@ -6994,10 +7221,12 @@
     "genres": [
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       },
       {
         "id": 80,
+        "icon": "shield",
         "name": "Crime"
       }
     ],
@@ -7086,22 +7315,27 @@
     "genres": [
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 16,
+        "icon": "star",
         "name": "Animation"
       },
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       },
       {
         "id": 9648,
+        "icon": "eye",
         "name": "Mystery"
       },
       {
         "id": 10751,
+        "icon": "home",
         "name": "Family"
       }
     ],
@@ -7173,18 +7407,22 @@
     "genres": [
       {
         "id": 16,
+        "icon": "star",
         "name": "Animation"
       },
       {
         "id": 12,
+        "icon": "compass",
         "name": "Adventure"
       },
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       },
       {
         "id": 10751,
+        "icon": "home",
         "name": "Family"
       }
     ],
@@ -7241,14 +7479,17 @@
     "genres": [
       {
         "id": 10749,
+        "icon": "heart",
         "name": "Romance"
       },
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       },
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       }
     ],
@@ -7317,14 +7558,17 @@
     "genres": [
       {
         "id": 80,
+        "icon": "shield",
         "name": "Crime"
       },
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       },
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       }
     ],
@@ -7404,18 +7648,22 @@
     "genres": [
       {
         "id": 16,
+        "icon": "star",
         "name": "Animation"
       },
       {
         "id": 35,
+        "icon": "smile",
         "name": "Comedy"
       },
       {
         "id": 10751,
+        "icon": "home",
         "name": "Family"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       }
     ],
@@ -7483,18 +7731,22 @@
     "genres": [
       {
         "id": 16,
+        "icon": "star",
         "name": "Animation"
       },
       {
         "id": 28,
+        "icon": "zap",
         "name": "Action"
       },
       {
         "id": 14,
+        "icon": "sun",
         "name": "Fantasy"
       },
       {
         "id": 18,
+        "icon": "feather",
         "name": "Drama"
       }
     ],
