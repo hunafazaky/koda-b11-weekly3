@@ -1,0 +1,101 @@
+define(function (params) {
+  const logo = "/assets/images/brand-logo.png";
+  const menus = {
+    explore: [
+      {
+        name: "Now showing",
+        path: "/index.html"
+      },
+      {
+        name: "Browse all movies",
+        path: "/pages/movies/browse.html"
+      },
+      {
+        name: "Log in",
+        path: "/pages/auth/login.html"
+      },
+      {
+        name: "Sign up",
+        path: "/pages/auth/register.html"
+      }
+    ],
+    "box office": [
+      {
+        name: "Admin panel",
+        path: "/pages/admin/dashboard.html"
+      },
+      {
+        name: "Schedules",
+        path: "/pages/admin/schedules.html"
+      }
+    ]
+  };
+
+  const footer = document.createElement("footer");
+  const body = document.querySelector("body");
+  const span = document.createElement("span");
+  const div = document.createElement("div");
+  const img = document.createElement("img");
+  const p = document.createElement("p");
+  const a = document.createElement("a");
+
+  // ==============================
+  // Creating Foot Info
+  // ==============================
+  const footInfo = div.cloneNode();
+  footInfo.classList.add("foot-info");
+
+  // ==============================
+  // Creating Brand Logo
+  // ==============================
+  const brand = a.cloneNode();
+  brand.href = "/index.html";
+  brand.classList.add("brand-logo");
+  const brandImg = img.cloneNode();
+  brandImg.src = logo;
+  brandImg.alt = "brand-logo";
+  const brandSpn = span.cloneNode();
+  brandSpn.textContent = "CinePop";
+
+  brand.append(brandImg, brandSpn);
+
+  // Creating the 1st Div
+  const div1 = div.cloneNode();
+  div1.append(
+    brand,
+    (p.cloneNode().textContent =
+      "Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.")
+  );
+
+  // Creating the 2nd Div
+  const div2 = div.cloneNode();
+
+  for (const key in menus) {
+    const footMenuList = div.cloneNode();
+    footMenuList.classList.add("foot-menulist");
+
+    const title = span.cloneNode();
+    title.textContent = key.toUpperCase();
+
+    footMenuList.append(title);
+
+    menus[key].forEach((item) => {
+      const temp = a.cloneNode();
+      temp.textContent = item.name;
+      temp.href = item.path;
+
+      footMenuList.append(temp);
+    });
+
+    div2.append(footMenuList);
+  }
+
+  footInfo.append(div1, div2);
+
+  const footCopy = span.cloneNode();
+  footCopy.classList.add("foot-copy");
+  footCopy.textContent = `@ ${new Date().getFullYear()} CinePop`;
+
+  footer.append(footInfo, footCopy);
+  body.append(footer);
+});
