@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "film"
+  },
+  {
+    "id": 2,
+    "name": "zap"
+  },
+  {
+    "id": 3,
+    "name": "smile"
+  },
+  {
+    "id": 4,
+    "name": "heart"
+  },
+  {
+    "id": 5,
+    "name": "compass"
+  },
+  {
+    "id": 6,
+    "name": "moon"
+  },
+  {
+    "id": 7,
+    "name": "star"
+  },
+  {
+    "id": 8,
+    "name": "eye"
+  },
+  {
+    "id": 9,
+    "name": "map"
+  },
+  {
+    "id": 10,
+    "name": "home"
+  },
+  {
+    "id": 11,
+    "name": "cloud"
+  },
+  {
+    "id": 12,
+    "name": "music"
+  },
+  {
+    "id": 13,
+    "name": "book-open"
+  },
+  {
+    "id": 14,
+    "name": "search"
+  },
+  {
+    "id": 15,
+    "name": "award"
+  },
+  {
+    "id": 16,
+    "name": "feather"
+  },
+  {
+    "id": 17,
+    "name": "cpu"
+  },
+  {
+    "id": 18,
+    "name": "camera"
+  },
+  {
+    "id": 19,
+    "name": "clock"
+  },
+  {
+    "id": 20,
+    "name": "headphones"
+  },
+  {
+    "id": 21,
+    "name": "activity"
+  },
+  {
+    "id": 22,
+    "name": "anchor"
+  },
+  {
+    "id": 23,
+    "name": "sun"
+  },
+  {
+    "id": 24,
+    "name": "target"
+  }
+]
