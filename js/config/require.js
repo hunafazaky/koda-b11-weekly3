@@ -1,6 +1,7 @@
 requirejs.config({
-  baseUrl: "js/",
+  baseUrl: "/js",
   paths: {
-    // components: "./components"
+    navbar: "./components/navbar",
+    footer: "./components/footer"
   }
 });

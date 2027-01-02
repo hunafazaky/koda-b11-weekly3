@@ -76,8 +76,8 @@
     "vote_average": 6.472,
     "vote_count": 1845,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -155,8 +155,8 @@
     "vote_average": 7.397,
     "vote_count": 1160,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -219,8 +219,8 @@
     "vote_average": 5.652,
     "vote_count": 23,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -310,8 +310,8 @@
     "vote_average": 7.561,
     "vote_count": 1054,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -397,8 +397,8 @@
     "vote_average": 8.4,
     "vote_count": 8080,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -494,8 +494,8 @@
     "vote_average": 6.9,
     "vote_count": 175,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -576,8 +576,8 @@
     "vote_average": 7.246,
     "vote_count": 601,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -670,8 +670,8 @@
     "vote_average": 7.455,
     "vote_count": 232,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -744,8 +744,8 @@
     "vote_average": 8.045,
     "vote_count": 6537,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -813,8 +813,8 @@
     "vote_average": 7.759,
     "vote_count": 534,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -878,8 +878,8 @@
     "vote_average": 8.146,
     "vote_count": 9601,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -965,8 +965,8 @@
     "vote_average": 7.3,
     "vote_count": 758,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -1041,8 +1041,8 @@
     "vote_average": 7.495,
     "vote_count": 13592,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -1122,8 +1122,8 @@
     "vote_average": 6,
     "vote_count": 21,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -1203,8 +1203,8 @@
     "vote_average": 7.901,
     "vote_count": 31006,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -1291,8 +1291,8 @@
     "vote_average": 7.448,
     "vote_count": 537,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -1373,8 +1373,8 @@
     "vote_average": 7.5,
     "vote_count": 96,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -1461,8 +1461,8 @@
     "vote_average": 8.593,
     "vote_count": 9590,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -1535,8 +1535,8 @@
     "vote_average": 8.247,
     "vote_count": 33854,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -1643,8 +1643,8 @@
     "vote_average": 7.489,
     "vote_count": 3231,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -1723,8 +1723,8 @@
     "vote_average": 8.495,
     "vote_count": 42512,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -1819,8 +1819,8 @@
     "vote_average": 7.67,
     "vote_count": 29615,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -1914,8 +1914,8 @@
     "vote_average": 8.372,
     "vote_count": 41241,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -1995,8 +1995,8 @@
     "vote_average": 0,
     "vote_count": 0,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -2063,8 +2063,8 @@
     "vote_average": 8.244,
     "vote_count": 718,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -2138,8 +2138,8 @@
     "vote_average": 7.8,
     "vote_count": 5,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -2207,8 +2207,8 @@
     "vote_average": 8.208,
     "vote_count": 649,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -2295,8 +2295,8 @@
     "vote_average": 8.2,
     "vote_count": 434,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -2391,8 +2391,8 @@
     "vote_average": 8.542,
     "vote_count": 37875,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -2451,8 +2451,8 @@
     "vote_average": 8.7,
     "vote_count": 32280,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -2536,8 +2536,8 @@
     "vote_average": 8.454,
     "vote_count": 29309,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -2622,8 +2622,8 @@
     "vote_average": 7.941,
     "vote_count": 23915,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -2709,8 +2709,8 @@
     "vote_average": 8.692,
     "vote_count": 24325,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -2787,8 +2787,8 @@
     "vote_average": 8.173,
     "vote_count": 3111,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -2891,8 +2891,8 @@
     "vote_average": 7.791,
     "vote_count": 471,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -2979,8 +2979,8 @@
     "vote_average": 8.438,
     "vote_count": 33756,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -3055,8 +3055,8 @@
     "vote_average": 7.132,
     "vote_count": 1203,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -3132,8 +3132,8 @@
     "vote_average": 6.926,
     "vote_count": 27,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -3244,8 +3244,8 @@
     "vote_average": 6.96,
     "vote_count": 4477,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -3331,8 +3331,8 @@
     "vote_average": 8,
     "vote_count": 24292,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -3413,8 +3413,8 @@
     "vote_average": 6.637,
     "vote_count": 681,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -3499,8 +3499,8 @@
     "vote_average": 8.039,
     "vote_count": 1852,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -3632,8 +3632,8 @@
     "vote_average": 7.618,
     "vote_count": 16362,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -3736,8 +3736,8 @@
     "vote_average": 8.536,
     "vote_count": 19527,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -3822,8 +3822,8 @@
     "vote_average": 7.629,
     "vote_count": 398,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -3921,8 +3921,8 @@
     "vote_average": 7.575,
     "vote_count": 10152,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -3999,8 +3999,8 @@
     "vote_average": 8.205,
     "vote_count": 22122,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -4086,8 +4086,8 @@
     "vote_average": 7.674,
     "vote_count": 13211,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -4155,8 +4155,8 @@
     "vote_average": 7.277,
     "vote_count": 25681,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -4235,8 +4235,8 @@
     "vote_average": 6.91,
     "vote_count": 4479,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -4320,8 +4320,8 @@
     "vote_average": 8.511,
     "vote_count": 28251,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -4381,8 +4381,8 @@
     "vote_average": 7.669,
     "vote_count": 121,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -4456,8 +4456,8 @@
     "vote_average": 8.078,
     "vote_count": 23028,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -4533,8 +4533,8 @@
     "vote_average": 8.147,
     "vote_count": 12167,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -4646,8 +4646,8 @@
     "vote_average": 8.404,
     "vote_count": 18558,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -4702,8 +4702,8 @@
     "vote_average": 6.3,
     "vote_count": 10,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -4775,8 +4775,8 @@
     "vote_average": 7.764,
     "vote_count": 18996,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -4848,8 +4848,8 @@
     "vote_average": 8.299,
     "vote_count": 7035,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -4968,8 +4968,8 @@
     "vote_average": 7.571,
     "vote_count": 77,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -5038,8 +5038,8 @@
     "vote_average": 7.463,
     "vote_count": 1295,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -5120,8 +5120,8 @@
     "vote_average": 8.46,
     "vote_count": 31307,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -5224,8 +5224,8 @@
     "vote_average": 8.15,
     "vote_count": 993,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -5301,8 +5301,8 @@
     "vote_average": 7.365,
     "vote_count": 22086,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -5376,8 +5376,8 @@
     "vote_average": 7.729,
     "vote_count": 21314,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -5450,8 +5450,8 @@
     "vote_average": 6.42,
     "vote_count": 621,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -5531,8 +5531,8 @@
     "vote_average": 7.331,
     "vote_count": 24538,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -5587,8 +5587,8 @@
     "vote_average": 6.799,
     "vote_count": 102,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -5667,8 +5667,8 @@
     "vote_average": 7.274,
     "vote_count": 4644,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -5742,8 +5742,8 @@
     "vote_average": 7.668,
     "vote_count": 21739,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -5827,8 +5827,8 @@
     "vote_average": 7.208,
     "vote_count": 11432,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -5927,8 +5927,8 @@
     "vote_average": 7.455,
     "vote_count": 25154,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": false
   },
   {
@@ -6028,8 +6028,8 @@
     "vote_average": 7.381,
     "vote_count": 18180,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -6101,8 +6101,8 @@
     "vote_average": 7.248,
     "vote_count": 18274,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -6174,8 +6174,8 @@
     "vote_average": 7.992,
     "vote_count": 21101,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -6249,8 +6249,8 @@
     "vote_average": 8.3,
     "vote_count": 23104,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -6349,8 +6349,8 @@
     "vote_average": 8.491,
     "vote_count": 13378,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -6424,8 +6424,8 @@
     "vote_average": 7.679,
     "vote_count": 21706,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -6491,8 +6491,8 @@
     "vote_average": 6.307,
     "vote_count": 342,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -6637,8 +6637,8 @@
     "vote_average": 7.188,
     "vote_count": 170,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -6718,8 +6718,8 @@
     "vote_average": 7.618,
     "vote_count": 4915,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -6804,8 +6804,8 @@
     "vote_average": 7.639,
     "vote_count": 20520,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -6900,8 +6900,8 @@
     "vote_average": 7.612,
     "vote_count": 35351,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -6977,8 +6977,8 @@
     "vote_average": 7.904,
     "vote_count": 24434,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -7069,8 +7069,8 @@
     "vote_average": 8.575,
     "vote_count": 14853,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -7156,8 +7156,8 @@
     "vote_average": 7.642,
     "vote_count": 3851,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -7229,8 +7229,8 @@
     "vote_average": 7.529,
     "vote_count": 7336,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -7305,8 +7305,8 @@
     "vote_average": 6.9,
     "vote_count": 2340,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -7392,8 +7392,8 @@
     "vote_average": 8.026,
     "vote_count": 27317,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -7466,8 +7466,8 @@
     "vote_average": 6.869,
     "vote_count": 4697,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   },
   {
@@ -7551,8 +7551,8 @@
     "vote_average": 8.781,
     "vote_count": 2463,
     "rating": "PG-13",
-    "icon_id": 1,
-    "gradient_id": 1,
+    "icon": "film",
+    "gradient": "#DCD7C9",
     "showing": true
   }
 ]

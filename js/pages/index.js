@@ -1,5 +1,3 @@
-// import { token } from "/script/api.config.js";
-
 requirejs(
   [
     "../config/require",
@@ -8,8 +6,8 @@ requirejs(
     "../services/movies"
   ],
   function (config, token, fetchGenres, fetchMovies) {
-    requirejs(["components/nav"]);
-    requirejs(["components/footer"]);
+    requirejs(["navbar"]);
+    requirejs(["footer"]);
 
     // Get elements
     const temp = document.querySelector("#movie-card");
