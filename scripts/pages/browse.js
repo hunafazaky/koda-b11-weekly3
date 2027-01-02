@@ -111,7 +111,7 @@ async function movieShowing() {
   movies = movies
     .filter((item) => item.status === "fulfilled")
     .map((item) => item.value);
-
+  console.log(movies);
   movies.forEach((item) => {
     // Clone
     const movieCard = temp.content.cloneNode(true);

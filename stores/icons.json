@@ -94,5 +94,13 @@
   {
     "id": 24,
     "name": "target"
+  },
+  {
+    "id": 25,
+    "name": "tv"
+  },
+  {
+    "id": 26,
+    "name": "shield"
   }
 ]
